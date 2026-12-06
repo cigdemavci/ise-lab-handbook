@@ -4,18 +4,18 @@ Bu atölyede sentetik video üzerinde meyve takibi yapan bir Python pilotunu ça
 
 ## Başlangıç dosyaları
 
-- [Kaynak kodu, testler, mimari raporlar ve demo kanıtları (Drive)](https://drive.google.com/drive/folders/1xNXI49pTDUujXl4DRQYRta8DaU8e66Ej)
-- [Pilot uygulama ve doğrulama raporu (Google Docs)](https://docs.google.com/document/d/1GYQ-RQWo95hEbs2HE-eobv7ycvjLrmDjp-MhTI0QhCo/edit)
+- [Kaynak kodu](video-tracking/src/tracking.py) · [Testler](video-tracking/tests/test_tracking.py)
+- [Demo betiği](video-tracking/demo.py) · [Bağımlılıklar](video-tracking/requirements.txt)
 - [Öğrenci Hızlı Başlangıç Kartı](../docs/student-quickstart.md)
 
-Drive dosyaları için ders kapsamında yetkilendirilmiş hesabınızı kullanın. Erişim gerekiyorsa eğitmene bildirin.
+Bu dosyalar depodan doğrudan indirilebilir. Ders kapsamında ek raporlar ve pilot logları için [Drive arşivini](https://drive.google.com/drive/folders/1xNXI49pTDUujXl4DRQYRta8DaU8e66Ej) kullanabilirsiniz.
 
 ## 1. Pilotu çalıştırın
 
-Drive’daki **Kaynak kodu ve testler** klasöründen dosyaları alıp aşağıdaki klasör düzenine yerleştirin. Python 3.12 ile doğrulanan pilotta bağımlılık sürümleri `requirements.txt` içinde sabitlenmiştir.
+Depoyu klonlayıp `labs/video-tracking/` klasörüne girin veya dört dosyayı aşağıdaki düzenle indirin. Python 3.12 ile doğrulanan pilotta bağımlılık sürümleri `requirements.txt` içinde sabitlenmiştir.
 
 ```text
-video-tracking/
+labs/video-tracking/
 ├── demo.py
 ├── requirements.txt
 ├── src/
@@ -34,7 +34,19 @@ python demo.py --algorithm canny --frames 12 --output out/canny.mp4 --events out
 python demo.py --algorithm sobel --frames 12 --output out/sobel.mp4 --events out/sobel.jsonl
 ```
 
+Windows PowerShell’de ortamı `.venv\Scripts\Activate.ps1` ile etkinleştirin. Çıktı klasörünü `mkdir out` ile oluşturun ve aynı test ve demo komutlarını çalıştırın.
+
 Her MP4’ü OpenCV ile geri okuyup kareleri sayın. JSONL olaylarının kare numaralarını, olay türlerini ve iz kimliklerini doğrulayın. Referans koşuda her algoritmada 12 okunabilir kare, 36 olay ve 1–3 iz kimlikleri gözlendi.
+
+## Kodla final başlıklarını eşleştirin
+
+| Kavram | Kodda nerede? | Testte neye bakmalı? |
+| --- | --- | --- |
+| **Strategy** | `TrackingFacade.change_algorithm`, Canny ile Sobel arasında seçim yapar. | `test_p1_003_switch_preserves_tracks` algoritma değişse de iz kimliklerinin korunduğunu kontrol eder. |
+| **Flyweight** | `DescriptorPool.get`, aynı meyve türü için aynı tanımlayıcıyı döndürür. | `test_p2_001_flyweight_identity`, aynı türün nesneyi paylaştığını ve farklı türlerin paylaşmadığını kontrol eder. |
+| **Observer** | `EventBus.publish` abonelere bildirim yapar. `TrackingFacade.unsubscribe` aboneliği kaldırır. | `test_p3_002_unsubscribe_stops_delivery`, abonelik kaldırılmadan önce olay geldiğini ve sonrasında gelmediğini kontrol eder. |
+
+**Bir örneği baştan sona izleyin.** Önce Canny demosunu çalıştırın. Ardından, atölye klasöründen `python -m unittest discover -s tests -k unsubscribe -v` komutuyla abonelik testini tek başına çalıştırın. Gereksinim, abonelik kaldırıldıktan sonra yeni olay gelmemesidir. Karar, kaldırma işlemini facade üzerinden olay dağıtıcısına iletmektir. Kanıt, ikinci kare işlendiğinde kaldırılan abonenin olay sayısının artmamasıdır. Sağlanan sürüm düzeltmeyi içerdiği için test yeşil çalışır.
 
 ## 2. Mimariden değişikliğe ilerleyin
 
