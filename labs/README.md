@@ -14,6 +14,10 @@ Bu klasör, kılavuzun 1–5. bölümlerindeki uygulamalı alıştırmaları TOB
 | **4** | **Stokastik Güvenilirlik (`pass@1` vs `pass^5`) & ADR Trade-off** | Bölüm 4 (s. 9) | 10 görev × 5 tekrar çalıştırarak varyans ölçme ve `pass^5` regresyon kapısı kurma | [lab-04-pass-k-eval.md](lab-04-pass-k-eval.md) |
 | **5** | **Agent'sız Debug Tatbikatı & Yönetişim Denetimi** | Bölüm 5 (s. 10) | Beceri körelmesine karşı agent'sız hata ayıklama + PII maskeleme ve lisans taraması | [lab-05-agentless-debug-and-governance.md](lab-05-agentless-debug-and-governance.md) |
 
+### Ek atölye
+
+[Video Tracking Workshop](video-tracking-workshop.md) sentetik video takibini, mimari değişiklik yönetimini ve PR kanıtını bir araya getirir.
+
 ### Eğitmen / Asistan İçin Hızlı Kullanım Notu
 - Her öğrenci kendi `ise-project-template` kopyasında her hafta için ayrı bir dal (`lab/week-01` … `lab/week-05`) açıp PR gönderir.
 - Her PR sonunda **3–5 dakikalık agent'sız sözlü savunma** yapılır ve [Bölüm 8 Davranışsal Yetkinlik Rubriği](../rubric/competency-rubric-tr.md) ile puanlanır.

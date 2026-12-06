@@ -1,7 +1,7 @@
 # Dr. Çiğdem Avcı Research Lab — Dokümantasyon Wiki & İçindekiler (Master Table of Contents)
 
 > **TOBB Ekonomi ve Teknoloji Üniversitesi** · Bilgisayar Mühendisliği Bölümü  
-> **Kapsam:** `github.com/cigdemavci` altındaki **6 açık depoda yer alan tüm 37 Markdown (`.md`) belgesi** tek dizinde.  
+> **Kapsam:** `github.com/cigdemavci` altındaki **6 açık depoda yer alan Markdown (`.md`) belgeleri** tek dizinde.
 > **Hızlı Gezinme:** [Role Göre Okuma Yolu](#role-göre-okuma-yolu) · [1. Başlangıç & Mimari](#1-başlangıç-mimari-ve-profil-belgeleri) · [2. 5 Haftalık Lablar](#2-5-haftalık-uygulamalı-lab-paketi) · [3. Rubrikler](#3-değerlendirme-ve-yetkinlik-rubrikleri) · [4. Şablon, Kurallar & Politikalar](#4-proje-şablonu--agent-kuralları-politikalar-adr-ve-şablonlar) · [5. Araştırma & Deneyler](#5-araştırma-ve-ampirik-deney-belgeleri) · [6. Canlı Demonstratörler](#6-canlı-web-demonstratör-dokümantasyonları)
 
 ---
@@ -10,7 +10,7 @@
 
 ```mermaid
 flowchart LR
-    WIKI["WIKI_TOC.md - Ana Dizin (37 Belge)"]
+    WIKI["WIKI_TOC.md - Ana Dizin"]
     WIKI --> START["1. Baslangic & UML Mimari"]
     WIKI --> LABS["2. 5 Haftalik Lab Paketi"]
     WIKI --> RUB["3. Bolum 8 Rubrikleri"]
@@ -37,7 +37,7 @@ flowchart LR
 
 | Belge | Repo | Dil | Açıklama |
 | :--- | :--- | :---: | :--- |
-| [**`WIKI_TOC.md`**](WIKI_TOC.md) | `ise-lab-handbook` | TR | Bu ana Wiki içindekiler dizini (tüm 34 `.md` belgesi) |
+| [**`WIKI_TOC.md`**](WIKI_TOC.md) | `ise-lab-handbook` | TR | Bu ana Wiki içindekiler dizini |
 | [**`README.md`**](README.md) | `ise-lab-handbook` | TR | Öğrenci başlangıç rehberi, 20 dk kurulum, 5 AI aracı, günlük PR kuralları ve danışman paylaşım şablonu |
 | [**`README.en.md`**](README.en.md) | `ise-lab-handbook` | EN | Student onboarding & usage handbook (full English mirror) |
 | [**`docs/student-quickstart.md`**](docs/student-quickstart.md) | `ise-lab-handbook` | TR | Tek sayfalık öğrenci hızlı başlangıç kartı (5 dk kurulum, karar ağacı, günlük 6 komut, 60 sn kontrol listesi) |
@@ -57,6 +57,7 @@ flowchart LR
 | [**`labs/lab-03-comprehension-debt.md`**](labs/lab-03-comprehension-debt.md) | `ise-lab-handbook` | Bölüm 3 (s. 8) | Anlama borcu, Spec sözleşmesi ve kör akran açıklaması testi |
 | [**`labs/lab-04-pass-k-eval.md`**](labs/lab-04-pass-k-eval.md) | `ise-lab-handbook` | Bölüm 4 (s. 9) | 10 görev × 5 tekrar `pass@1` vs `pass^5` eval harness ve ADR trade-off |
 | [**`labs/lab-05-agentless-debug-and-governance.md`**](labs/lab-05-agentless-debug-and-governance.md) | `ise-lab-handbook` | Bölüm 5–6 (s. 10–11) | 60 dk agent'sız debug tatbikatı, maskeleme/lisans/EU AI Act denetimi ve dönem metrikleri |
+| [**`labs/video-tracking-workshop.md`**](labs/video-tracking-workshop.md) | `ise-lab-handbook` | Ek atölye | Video takibi, mimari değişiklik, test ve PR kanıtı |
 
 ---
 
