@@ -25,7 +25,7 @@ cp docs/ci/assurance-gates.yml .github/workflows/assurance-gates.yml
 # 5) İsteğe bağlı: Otomatik köken trailer hook'unu aç
 git config core.hooksPath .githooks
 
-# 6) 49 testin geçtiğini doğrula
+# 6) 55 testin geçtiğini doğrula
 python3 -m unittest discover -s tests -v
 ```
 

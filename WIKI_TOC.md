@@ -1,7 +1,7 @@
 # Dr. Çiğdem Avcı Research Lab — Dokümantasyon Wiki & İçindekiler (Master Table of Contents)
 
 > **TOBB Ekonomi ve Teknoloji Üniversitesi** · Bilgisayar Mühendisliği Bölümü  
-> **Kapsam:** `github.com/cigdemavci` altındaki **6 açık depoda yer alan tüm 31 Markdown (`.md`) belgesi** tek dizinde.  
+> **Kapsam:** `github.com/cigdemavci` altındaki **6 açık depoda yer alan tüm 34 Markdown (`.md`) belgesi** tek dizinde.  
 > **Hızlı Gezinme:** [Role Göre Okuma Yolu](#role-göre-okuma-yolu) · [1. Başlangıç & Mimari](#1-başlangıç-mimari-ve-profil-belgeleri) · [2. 5 Haftalık Lablar](#2-5-haftalık-uygulamalı-lab-paketi) · [3. Rubrikler](#3-değerlendirme-ve-yetkinlik-rubrikleri) · [4. Şablon, Kurallar & Politikalar](#4-proje-şablonu--agent-kuralları-politikalar-adr-ve-şablonlar) · [5. Araştırma & Deneyler](#5-araştırma-ve-ampirik-deney-belgeleri) · [6. Canlı Demonstratörler](#6-canlı-web-demonstratör-dokümantasyonları)
 
 ---
@@ -10,7 +10,7 @@
 
 ```mermaid
 flowchart LR
-    WIKI["WIKI_TOC.md - Ana Dizin (31 Belge)"]
+    WIKI["WIKI_TOC.md - Ana Dizin (34 Belge)"]
     WIKI --> START["1. Baslangic & UML Mimari"]
     WIKI --> LABS["2. 5 Haftalik Lab Paketi"]
     WIKI --> RUB["3. Bolum 8 Rubrikleri"]
@@ -37,7 +37,7 @@ flowchart LR
 
 | Belge | Repo | Dil | Açıklama |
 | :--- | :--- | :---: | :--- |
-| [**`WIKI_TOC.md`**](WIKI_TOC.md) | `ise-lab-handbook` | TR | Bu ana Wiki içindekiler dizini (tüm 31 `.md` belgesi) |
+| [**`WIKI_TOC.md`**](WIKI_TOC.md) | `ise-lab-handbook` | TR | Bu ana Wiki içindekiler dizini (tüm 34 `.md` belgesi) |
 | [**`README.md`**](README.md) | `ise-lab-handbook` | TR | Öğrenci başlangıç rehberi, 20 dk kurulum, 5 AI aracı, günlük PR kuralları ve danışman paylaşım şablonu |
 | [**`README.en.md`**](README.en.md) | `ise-lab-handbook` | EN | Student onboarding & usage handbook (full English mirror) |
 | [**`docs/student-quickstart.md`**](docs/student-quickstart.md) | `ise-lab-handbook` | TR | Tek sayfalık öğrenci hızlı başlangıç kartı (5 dk kurulum, karar ağacı, günlük 6 komut, 60 sn kontrol listesi) |
@@ -80,6 +80,8 @@ flowchart LR
 | [**`GEMINI.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/GEMINI.md) | `ise-project-template` | CODEOWNERS · HIGH | Google Antigravity adaptörü (`@AGENTS.md`, Ek E) |
 | [**`docs/setup-smoke-test.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/setup-smoke-test.md) | `ise-project-template` | — | Yerel hook + bağlayıcı CI kilidini doğrulayan 5 adımlı kurulum testi |
 | [**`docs/adr/ADR-001-mutation-threshold.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adr/ADR-001-mutation-threshold.md) | `ise-project-template` | CODEOWNERS · HIGH | Diff tabanlı AST mutation eşiği (`0.80`) ve gerekçe kararı (`Sn2`) |
+| [**`docs/adr/ADR-002-egs-cc-ecss-profile.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adr/ADR-002-egs-cc-ecss-profile.md) | `ise-project-template` | CODEOWNERS · HIGH | EGS-CC / ECSS (Kat. A–D) modüler uydu yer segmenti alan profili kararı |
+| [**`profiles/egs-cc-ecss/AGENTS-egs-cc.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/profiles/egs-cc-ecss/AGENTS-egs-cc.md) | `ise-project-template` | CODEOWNERS · HIGH | EGS-CC katmanlı mimari, TM/TC verisi ve telekomut/operatör onayı kuralları |
 | [**`docs/policy/excluded-mutants.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/policy/excluded-mutants.md) | `ise-project-template` | CODEOWNERS · HIGH | İnsan onaylı eşdeğer mutant dışlama kaydı (`D2`) |
 | [**`.github/PULL_REQUEST_TEMPLATE.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/.github/PULL_REQUEST_TEMPLATE.md) | `ise-project-template` | CODEOWNERS · HIGH | Risk sınıfı, köken etiketi, anlama borcu ve Yüksek Risk GSN/Defeater (`D1–D5`) PR şablonu |
 | [**`docs/templates/spec-template.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/templates/spec-template.md) | `ise-project-template` | — | Kodlama öncesi kabul kriterleri, sınır koşulları ve veri şeması sözleşme şablonu |
@@ -93,6 +95,7 @@ flowchart LR
 | Belge | Repo | Kapsam | Açıklama |
 | :--- | :--- | :---: | :--- |
 | [**`experiments/appendix_h/protocol.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/experiments/appendix_h/protocol.md) | `ise-project-template` | Ek H (s. 28–29) | 3 kollu çapraz model ailesi doğrulama ampirik deney protokolü (Q1 yayın / tez çerçevesi) |
+| [**`experiments/egs_cc_procedures/protocol.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/experiments/egs_cc_procedures/protocol.md) | `ise-project-template` | EGS-CC · Q1 | Uydu telekomut prosedürlerinin biçimsel ön/son koşul doğrulaması 3 kollu deney protokolü + NOS3/cFS/YAMCS açık lab rehberi |
 
 ---
 
