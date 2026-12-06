@@ -1,6 +1,6 @@
 # Video Tracking Workshop
 
-Bu atölyede sentetik video üzerinde meyve takibi yapan bir Python pilotunu çalıştıracak, bir mimari değişikliği testle doğrulayacak ve sonucu PR kanıtı olarak kaydedeceksiniz. Kamera veya kişisel veri gerekmez. Pilot, atölye ölçütlerinden türetilen bir referans uygulamadır.
+Bu atölyede hazır bir Python projesi üzerinde **agent destekli bir değişikliği nasıl yöneteceğinizi** öğreneceksiniz. Beklenen davranışı tanımlayacak, agent’ın planını inceleyecek, değişikliği test edecek ve PR’da kanıt sunacaksınız. Örnek proje sentetik videoda meyve takibi yapar. Kamera veya kişisel veri gerekmez.
 
 ## Başlangıç dosyaları
 
@@ -54,21 +54,28 @@ Bir **kare**, videodaki tek bir görüntüdür. Abonelik testinde, ilk kare işl
 
 **Bir örneği baştan sona izleyin.** Önce Canny demosunu çalıştırın. Ardından, atölye klasöründen `python -m unittest discover -s tests -k unsubscribe -v` komutuyla abonelik testini tek başına çalıştırın. Gereksinim, abonelik kaldırıldıktan sonra yeni olay gelmemesidir. Karar, kaldırma işlemini facade üzerinden olay dağıtıcısına iletmektir. Kanıt, ikinci kare işlendiğinde kaldırılan abonenin olay sayısının artmamasıdır. Sağlanan sürüm düzeltmeyi içerdiği için test yeşil çalışır.
 
-## 2. Mimariden değişikliğe ilerleyin
+## 2. Framework’ü bir değişiklik üzerinde uygulayın
 
-| Adım | Öğrenci çıktısı |
-| --- | --- |
-| Mimariyi okuyun | Kaynak ve tespit (P1), kimlik ve sahne (P2), olay ve çıktı (P3) sorumluluklarını mantıksal, bağımlılık, bileşen ve dağıtım görünümlerinde eşleştirin. |
-| Değişiklik seçin | CR-01 için facade üzerinden abonelik kaldırmayı, CR-02 için olay kaydının değiştirilemezliğini inceleyin. Drive’daki delta raporu referans çözümü ve sınırlarını gösterir. |
-| Kanıt oluşturun | Seçtiğiniz yeni değişikliği bir issue’ya yazın. Kabul ölçütünü testle bağlayın. Bir regresyon değişikliği için testin önce beklenen nedenle kırmızı, düzeltmeden sonra yeşil olduğunu kaydedin. Sağlanan pilot CR-01 çözümünü içeriyor. |
-| PR hazırlayın | Issue bağlantısını, gereksinim → karar → kanıt izini, değişen dosyaları ve test çıktısını yazın. CI ya da insan incelemesi henüz gerçekleşmediyse durumunu açık bırakın. |
+**Örnek görev** — Kullanıcı `--frames 0` verdiğinde demo anlaşılır bir hata göstermeli ve yeni çıktı dosyası oluşturmamalı. Pozitif kare sayısıyla mevcut çalışma korunmalı. Başlangıç sürümünde sıfır kare isteği başarı koduyla dönüyor ve çıktı dosyaları oluşuyor. Bu davranışı kendi kopyanızda gözlemleyin.
+
+| Adım | Öğrencinin kararı | Agent ile yapılacak iş |
+| --- | --- | --- |
+| **1. Tanımla** | Issue veya lab notuna beklenen davranışı, kabul ölçütünü ve değişikliğin sınırını yaz. | Agent’tan mevcut kod ve testlerin nerede olduğunu göstermesini iste. |
+| **2. Planı incele** | Yaklaşımı, etkilenen dosyaları ve doğrulama adımlarını gözden geçir. Düzenlemeye ne zaman başlanacağına karar ver. | Agent, değişiklik yapmadan önce küçük bir plan ve sınır durumu testleri önersin. |
+| **3. Uygula ve doğrula** | Negatif testin önce beklenen nedenle başarısız olduğunu, sonra geçtiğini ve normal demo koşusunun çalıştığını kontrol et. | Onaylanan değişikliği ve yeni testi uygulat. Testi geçsin diye mevcut testleri gevşetme. Testleri kendin yeniden çalıştır ve Git diff’ini oku. |
+| **4. Kanıtı paylaş** | PR veya lab notuna gereksinimi, kararını, test sonucunu ve eksik kanıt varsa onu yaz. Yayımlama ve birleştirme kararını ekip incelemesiyle ver. | Agent’tan taslak bir özet isteyebilirsin. Yalnızca gerçekten gözlediğin sonuçları kaydet. |
+
+İlk agent istemi örneği:
+
+> Şimdilik dosyaları düzenleme. `--frames 0` girildiğinde demoda ne olduğunu incele. Bu girdinin uyarıyla reddedilmesi ve yeni MP4 veya JSONL oluşturmaması için küçük bir plan öner. Hangi dosyaları etkileyeceğini ve pozitif bir örnekle birlikte nasıl test edeceğini söyle.
+
+Abonelik testi, **gereksinim → karar → kanıt** ilişkisinin tamamlanmış örneğidir. Sıfır kare görevi ise aynı akışı baştan uygulamanız için açık bırakılmıştır. [Proje şablonunun agent kuralları](https://github.com/cigdemavci/ise-project-template/blob/main/AGENTS.md)
 
 ## 3. Teslim edin
 
-1. Dört görünüm ve değişiklik gerekçesi.
-2. İlgili gereksinim, kod ve test eşlemesi.
-3. Test komutları, çıktı doğrulama kaydı ve sürüm bilgisi.
-4. Açık doğrulamalar ve varsa ertelenen değişiklik için gerekçe.
+1. Issue veya lab notundaki kısa gereksinim ve kabul ölçütü.
+2. Agent’ın ilk planından bir karar ve bunu neden kabul ettiğiniz veya değiştirdiğiniz.
+3. Test komutları ve gözlenen sonuç. Bir PR açtıysanız bağlantısını ekleyin.
 
 Test kapsamı ile açıklanabilirlik kapsamını ayrı raporlayın. Örneğin, abonelik iptalinin kanıtı ilgili testin sonucu ve çağrı zinciridir. Pilotun kapsama yüzdesi bu karara tek başına kanıt oluşturmaz.
 
