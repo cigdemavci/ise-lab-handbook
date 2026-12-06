@@ -14,7 +14,7 @@ This handbook explains step by step how undergraduate, MSc, and PhD students in 
 
 | Component | Purpose | Direct Links |
 | :--- | :--- | :--- |
-| **Master Wiki & All `.md` Table of Contents** | One-click index of all 37 Markdown documents across all 6 public repos + role-based reading paths | [**Master Wiki TOC (`WIKI_TOC.md`)**](WIKI_TOC.md) |
+| **Master Wiki & All `.md` Table of Contents** | Lab documents and role-based reading paths | [English table of contents](WIKI_TOC.en.md) · [Turkish master index](WIKI_TOC.md) |
 | **Visual Architecture, UML Diagrams & Workflows** | Ecosystem dependency graph, end-to-end Activity, Sequence, State, and Class UML diagrams (rendered natively on GitHub) | [UML & Visual Architecture](docs/visual-architecture-uml.md) |
 | **1-Page Student Quick-Start Card** | 5-minute copy-paste setup, decision table, 6 daily commands, and 60-sec pre-PR checklist | [Quick-Start Cheat Sheet](docs/student-quickstart.md) |
 | **Project Template Repo (`ise-project-template`)** | One-click assurance baseline for every student/research repo (`AGENTS.md`, `bootstrap.sh`, reusable CI, `D1–D4`, mutation, `pass^k`, App. H & EGS-CC/ECSS, 60 tests) | [View Repo](https://github.com/cigdemavci/ise-project-template) · [**Create Repo from Template**](https://github.com/cigdemavci/ise-project-template/generate) |
@@ -107,6 +107,8 @@ The template uses a **single-source `AGENTS.md`** design covering 5 major AI cod
 ---
 
 ## 3. Daily Workflow & PR Rules (Risk–Gate Matrix)
+
+For a hands-on example, see the [Video Tracking Workshop](labs/video-tracking-workshop.en.md) and its [assigned SDLC readings](docs/video-tracking-sdlc-readings.en.md).
 
 Always start each task on a **dedicated branch** (`git checkout -b feat/<short-name>`) and follow **one task = one clean agent session** (context hygiene).
 

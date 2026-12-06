@@ -6,6 +6,8 @@
 
 ---
 
+[English table of contents](WIKI_TOC.en.md)
+
 ## Dokümantasyon Haritası
 
 ```mermaid
@@ -57,7 +59,7 @@ flowchart LR
 | [**`labs/lab-03-comprehension-debt.md`**](labs/lab-03-comprehension-debt.md) | `ise-lab-handbook` | Bölüm 3 (s. 8) | Anlama borcu, Spec sözleşmesi ve kör akran açıklaması testi |
 | [**`labs/lab-04-pass-k-eval.md`**](labs/lab-04-pass-k-eval.md) | `ise-lab-handbook` | Bölüm 4 (s. 9) | 10 görev × 5 tekrar `pass@1` vs `pass^5` eval harness ve ADR trade-off |
 | [**`labs/lab-05-agentless-debug-and-governance.md`**](labs/lab-05-agentless-debug-and-governance.md) | `ise-lab-handbook` | Bölüm 5–6 (s. 10–11) | 60 dk agent'sız debug tatbikatı, maskeleme/lisans/EU AI Act denetimi ve dönem metrikleri |
-| [**`labs/video-tracking-workshop.md`**](labs/video-tracking-workshop.md) | `ise-lab-handbook` | Ek atölye | Video takibi, mimari değişiklik, test ve PR kanıtı |
+| [**`labs/video-tracking-workshop.md`**](labs/video-tracking-workshop.md) · [English](labs/video-tracking-workshop.en.md) | `ise-lab-handbook` | Ek atölye | Video takibi, mimari değişiklik, test ve PR kanıtı |
 
 ---
 

@@ -1,5 +1,7 @@
 # Video Tracking Workshop
 
+[English version](video-tracking-workshop.en.md)
+
 Bu atölyede hazır bir Python projesi üzerinde **agent destekli bir değişikliği nasıl yöneteceğinizi** öğreneceksiniz. Beklenen davranışı tanımlayacak, agent’ın planını inceleyecek, değişikliği test edecek ve PR’da kanıt sunacaksınız. Örnek proje sentetik videoda meyve takibi yapar. Kamera veya kişisel veri gerekmez.
 
 ## Başlangıç dosyaları
