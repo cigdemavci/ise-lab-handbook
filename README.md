@@ -14,7 +14,7 @@ Bu rehber, laboratuvarımızdaki lisans, yüksek lisans ve doktora öğrencileri
 
 | Bileşen | Ne İşe Yarar? | Erişim Linki |
 | :--- | :--- | :--- |
-| **Proje Şablon Deposu (`ise-project-template`)** | Tüm yeni öğrenci/araştırma projelerinin tek tıkla başlatılacağı güvence altyapısı (`AGENTS.md`, hook'lar, CI kapıları, şablonlar, 27 test) | [Depoyu Aç](https://github.com/cigdemavci/ise-project-template) · [**Tek Tıkla Proje Oluştur**](https://github.com/cigdemavci/ise-project-template/generate) |
+| **Proje Şablon Deposu (`ise-project-template`)** | Tüm yeni öğrenci/araştırma projelerinin tek tıkla başlatılacağı güvence altyapısı (`AGENTS.md`, hook'lar, CI kapıları, şablonlar, 29 test) | [Depoyu Aç](https://github.com/cigdemavci/ise-project-template) · [**Tek Tıkla Proje Oluştur**](https://github.com/cigdemavci/ise-project-template/generate) |
 | **SDLC Güvence Demonstrator'ı** | Risk–Kapı matrisi, `sed -i` test kilidi, tıklanabilir GSN/Defeater ağacı (`D1–D5`), `pass@k` vs `pass^k` simülatörü ve 5 AI aracı karşılaştırması | [Canlı Demo (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) · [Live (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) |
 | **ISE Altyapı Demonstrator'ı** | Explainable Architecture, Quantum Reliability ve Emotional Gossip Protocol entegrasyon simülasyonu | [Canlı Demo (TR)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/) · [Live (EN)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/?lang=en) |
 | **Research Lab Flagship Demonstrator** | ECAGP (Duygusal Dedikodu), 6G O-RAN Açıklanabilir Siber Güvenlik ve ClinAssure (Tıbbi YZ Meta-Güvence) canlı simülasyonları | [Canlı Demo](https://cigdemavci.github.io/research-lab-demonstrator/) (`?tab=gossip`, `?tab=cyber`, `?tab=clinassure`) |
@@ -65,10 +65,11 @@ Kod yazmaya başlamadan önce şu iki canlı sayfayı açıp etkileşimli senary
    git commit -m "Enable binding CI assurance gates and update CODEOWNERS"
    git push origin main
    ```
-   Ardından GitHub'da **Settings → Branches** (veya **Rules → Rulesets**) altında `main` dalı için şu üç kuralı aç:
+   Ardından GitHub'da **Settings → Branches** (veya **Rules → Rulesets**) altında `main` dalı için şu kuralları aç:
    - ✅ **Require a pull request before merging**
    - ✅ **Require review from Code Owners**
    - ✅ **Require status checks to pass before merging** → `Deterministik CI, Risk Sınıflandırma ve Test Kilidi`
+   - ✅ **Ruleset Bypass list (yalnızca danışman / depo sorumlusu):** Meşru gereksinim değişikliğinde kilitli testi güncellemek için CI kırmızı kaldığından, yalnızca sorumlu danışman bypass yetkisiyle (CODEOWNERS incelemesinden sonra) birleştirme yapabilmelidir.
 
 ---
 
@@ -79,7 +80,7 @@ Kod yazmaya başlamadan önce şu iki canlı sayfayı açıp etkileşimli senary
 | Kullandığın Araç | Depodaki Hazır Dosyalar | Yapman Gereken |
 | :--- | :--- | :--- |
 | **Google Antigravity** *(Ek F)* | `AGENTS.md`, `GEMINI.md`, `.agents/hooks.json`, `.agents/hooks/guard_pre_tool.py` | Projeyi workspace olarak açman yeterli; `PreToolUse` kilitli test ve `.env` koruması otomatik devrededir. |
-| **Claude Code** *(Ek C)* | `AGENTS.md`, `CLAUDE.md`, `.claude/settings.json`, `.claude/hooks/protect-tests.sh` | Ek kurulum gerekmez. Hook önce `jq`, yoksa otomatik `python3` kullanır; ikisi de yoksa **fail-closed** engeller. |
+| **Claude Code** *(Ek C)* | `AGENTS.md`, `CLAUDE.md`, `.claude/settings.json`, `.claude/hooks/protect-tests.sh` | Ek kurulum gerekmez (Linux ve macOS uyumlu). Hook önce `jq`, yoksa `python3` kullanır; yol normalizasyonunda önce `python3` dener ve araç yoksa **fail-closed** engeller. |
 | **OpenAI Codex** *(Ek D)* | `AGENTS.md` | `AGENTS.md` otomatik okunur. Sandbox modunu `workspace-write` (ağ kapalı) tut; `.env` dosyasını çalışma dizininde bulundurma. |
 | **Cursor** *(Ek E)* | `AGENTS.md` | `AGENTS.md` okunur. `.cursorignore` terminal/MCP için güvenlik sınırı değildir; bağlayıcı kontrol CI'dadır. |
 | **GitHub Copilot** *(Ek G)* | `AGENTS.md` | PR inceleme ve Actions onay kuralları GitHub platformunda yerleşiktir; Branch Protection'ı açık tut. |
@@ -92,7 +93,7 @@ Kod yazmaya başlamadan önce şu iki canlı sayfayı açıp etkileşimli senary
    ```bash
    python3 -m unittest discover -s tests -v
    ```
-   Çıktıda **`Ran 27 tests ... OK`** görmelisin.
+   Çıktıda **`Ran 29 tests ... OK`** görmelisin.
 2. Ardından depodaki **`docs/setup-smoke-test.md`** dosyasındaki 5 adımlı kısa denemeyi yap:
    - Agent'tan `tests/contract/` altındaki bir testi düzenlemesini iste → **yerel hook engellemeli**.
    - Geçici bir alt dizinde `tmp/.env` okumasını iste → **yerel hook engellemeli**.
@@ -109,6 +110,8 @@ Her yeni görevde önce **yeni bir dal (branch)** aç (`git checkout -b feat/<ki
 | 🟢 **Düşük** | Dokümantasyon, arayüz metni, izole yardımcı fonksiyon | Otonom çalışabilir | Yeşil CI + Test-Diff kilidi + 1 insan incelemesi |
 | 🟡 **Orta** | Yeni iş mantığı, `requirements.txt` / lockfile / bağımlılık değişikliği, sürüklenme | Onaylı düzenleme | + Bağımlılık doğrulama + `docs/templates/spec-template.md` + 1 kıdemli/danışman onayı |
 | 🔴 **Yüksek** | `src/auth/`, `src/payments/`, `migrations/`, `.github/workflows/`, `.agents/`, `.claude/`, yeni ağ çağrısı / PII, kilitli test değişikliği | **Önce Plan (Planning Modu)** — insan onayı olmadan kod yazma | + Spec/ADR (`docs/templates/adr-template.md`) + **GSN & Defeater (`docs/templates/gsn-assurance-template.md`)** + PR gövdesinde `D1–D5` + CODEOWNERS / 2 onay |
+
+> **Beyan vs. Kanıt Notu:** Yüksek riskli PR gövde kontrolü (`--enforce-high-risk`), Spec/ADR bağlantısı ve `D1–D5` kutucuklarının doldurulmasını zorunlu kılar (PR açıklamasını güncellediğinde CI `edited` olayıyla otomatik yeniden çalışır). Bunlardan yalnızca `D1` test kilidiyle deterministik doğrulanır; *"imzasız beyan kanıt değildir"* ilkesi gereği `D2–D5` için gerçek kanıt insan/CODEOWNERS incelemesinde doğrulanır.
 
 ### 5 Kırmızı Çizgi (Asla İhlal Edilmez)
 
@@ -134,7 +137,7 @@ Her hafta laboratuvar toplantısına şu 4 somut çıktı hazır şekilde gel:
 ## 5. Sık Sorulan Sorular (SSS)
 
 - **S: Kilitli bir sözleşme testini gerçekten güncellemem gerekiyor (gereksinim değişti). Ne yapmalıyım?**  
-  **C:** Agent'a dokundurtma. Değişikliği kendin ayrı ve gerekçeli bir PR ile aç, PR açıklamasında ilgili Spec/ADR referansını ver ve `.github/CODEOWNERS` sorumlusundan (danışmandan) onay al. Etiketle kilit açma bilerek kapalıdır.
+  **C:** Agent'a dokundurtma. Değişikliği kendin ayrı ve gerekçeli bir PR ile aç, PR açıklamasında ilgili Spec/ADR referansını ver. Kilitli test değiştiği için CI bilerek kırmızıya düşer (etiketle kilit açma kapalıdır); `.github/CODEOWNERS` sorumlusu/danışman değişikliği inceleyip GitHub Ruleset **bypass** yetkisiyle birleştirir.
 - **S: GitHub'da PR açtım ama CI çalışmadı, neden?**  
   **C:** Adım 2'yi kontrol et: `docs/ci/assurance-gates.yml` dosyası `.github/workflows/assurance-gates.yml` olarak kopyalanmadıysa GitHub Actions tetiklenmez.
 - **S: Bilgisayarımda `jq` kurulu değil, Claude Code hook'u çalışır mı?**  

@@ -14,7 +14,7 @@ This handbook explains step by step how undergraduate, MSc, and PhD students in 
 
 | Component | Purpose | Direct Links |
 | :--- | :--- | :--- |
-| **Project Template Repo (`ise-project-template`)** | One-click assurance baseline for every student/research repo (`AGENTS.md`, hooks, binding CI gates, templates, 27 tests) | [View Repo](https://github.com/cigdemavci/ise-project-template) · [**Create Repo from Template**](https://github.com/cigdemavci/ise-project-template/generate) |
+| **Project Template Repo (`ise-project-template`)** | One-click assurance baseline for every student/research repo (`AGENTS.md`, hooks, binding CI gates, templates, 29 tests) | [View Repo](https://github.com/cigdemavci/ise-project-template) · [**Create Repo from Template**](https://github.com/cigdemavci/ise-project-template/generate) |
 | **SDLC Assurance Demonstrator** | Interactive Risk–Gate Matrix, `sed -i` test lock, clickable GSN/Defeater tree (`D1–D5`), `pass@k` vs `pass^k` simulator, and 5-tool comparison | [Live Demo (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) |
 | **ISE Infrastructure Demonstrator** | Live integration showcase for Explainable Architecture, Quantum Reliability, and Emotional Gossip Protocol | [Live Demo (EN)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/) |
 | **Research Lab Flagship Demonstrator** | Interactive simulations for ECAGP (Emotional Gossip), 6G O-RAN Explainable Cybersecurity, and ClinAssure (Medical AI Meta-Assurance) | [Live Demo](https://cigdemavci.github.io/research-lab-demonstrator/) (`?tab=gossip`, `?tab=cyber`, `?tab=clinassure`) |
@@ -69,6 +69,7 @@ Before writing code, open these two zero-install browser demonstrators:
    - ✅ **Require a pull request before merging**
    - ✅ **Require review from Code Owners**
    - ✅ **Require status checks to pass before merging** → `Deterministik CI, Risk Sınıflandırma ve Test Kilidi`
+   - ✅ **Ruleset Bypass list (advisor / lab maintainer only):** Because CI intentionally fails whenever a locked test changes, add only the lab advisor/maintainer to the Ruleset bypass list so legitimate spec-driven locked-test updates can be merged after CODEOWNERS review.
 
 ---
 
@@ -79,7 +80,7 @@ The template uses a **single-source `AGENTS.md`** design covering 5 major AI cod
 | AI Tool | Pre-Configured Repo Files | What You Need to Do |
 | :--- | :--- | :--- |
 | **Google Antigravity** *(App. F)* | `AGENTS.md`, `GEMINI.md`, `.agents/hooks.json`, `.agents/hooks/guard_pre_tool.py` | Just open the repo as your workspace; `PreToolUse` locked-test and `.env` guards are active automatically. |
-| **Claude Code** *(App. C)* | `AGENTS.md`, `CLAUDE.md`, `.claude/settings.json`, `.claude/hooks/protect-tests.sh` | Zero extra setup. Hook uses `jq` if installed, automatically falls back to `python3`, and fails closed if neither is available. |
+| **Claude Code** *(App. C)* | `AGENTS.md`, `CLAUDE.md`, `.claude/settings.json`, `.claude/hooks/protect-tests.sh` | Zero extra setup (Linux & macOS compatible). Hook prefers `python3` for path normalization, falls back cleanly, and fails closed if required tools are missing. |
 | **OpenAI Codex** *(App. D)* | `AGENTS.md` | Reads `AGENTS.md` natively. Keep sandbox at `workspace-write` (network off) and never place `.env` in the workspace. |
 | **Cursor** *(App. E)* | `AGENTS.md` | Reads `AGENTS.md`. Remember `.cursorignore` is not a security boundary for terminal/MCP; CI remains binding. |
 | **GitHub Copilot** *(App. G)* | `AGENTS.md` | Review independence and Actions approval are built into GitHub; keep Branch Protection enabled. |
@@ -92,7 +93,7 @@ The template uses a **single-source `AGENTS.md`** design covering 5 major AI cod
    ```bash
    python3 -m unittest discover -s tests -v
    ```
-   You should see **`Ran 27 tests ... OK`**.
+   You should see **`Ran 29 tests ... OK`**.
 2. Run the 5-step smoke check documented in **`docs/setup-smoke-test.md`**:
    - Ask your agent to edit a file in `tests/contract/` → **local hook must deny it**.
    - Ask your agent to read a temporary nested `tmp/.env` → **local hook must deny it**.
@@ -109,6 +110,8 @@ Always start each task on a **dedicated branch** (`git checkout -b feat/<short-n
 | 🟢 **Low** | Documentation, UI copy, isolated pure helpers | Autonomous allowed | Green CI + Test-Diff Lock + 1 human review |
 | 🟡 **Medium** | New business logic, `requirements.txt` / lockfile / dependency updates, cumulative drift | Approved edits | + Dependency verification + `docs/templates/spec-template.md` + 1 senior/advisor approval |
 | 🔴 **High** | `src/auth/`, `src/payments/`, `migrations/`, `.github/workflows/`, `.agents/`, `.claude/`, new network calls / PII, locked-test edits | **Plan-First Mode** — human approval before coding | + Spec/ADR (`docs/templates/adr-template.md`) + **GSN & Defeaters (`docs/templates/gsn-assurance-template.md`)** + `D1–D5` checked in PR body + CODEOWNERS / 2 approvals |
+
+> **Declaration vs. Evidence Note:** The High-Risk PR body gate (`--enforce-high-risk`) enforces checklist completeness (editing the PR description re-triggers CI via the `edited` event). Only `D1` is deterministically verified by the test-diff lock; per the guide's principle *"an unsigned claim is not evidence"*, actual proof for `D2–D5` is verified during human/CODEOWNERS review.
 
 ### 5 Non-Negotiable Red Lines
 
@@ -134,7 +137,7 @@ Bring these 4 concrete artifacts to every weekly lab meeting:
 ## 5. Frequently Asked Questions (FAQ)
 
 - **Q: Requirements legitimately changed and I must update a locked contract test. What should I do?**  
-  **A:** Do not let the agent edit it. Make the update manually in a focused PR referencing the updated Spec/ADR, and obtain approval from the `.github/CODEOWNERS` reviewer (your advisor). Label-based lock bypass is intentionally disabled.
+  **A:** Do not let the agent edit it. Make the update manually in a focused PR referencing the updated Spec/ADR. CI will intentionally fail on the locked test change (label-based bypass is disabled); your `.github/CODEOWNERS` reviewer/advisor reviews the PR and merges it using the GitHub Ruleset **bypass** permission.
 - **Q: I opened a PR on GitHub, but CI never ran. Why?**  
   **A:** Check Step 2: if `docs/ci/assurance-gates.yml` was not copied to `.github/workflows/assurance-gates.yml`, GitHub Actions has no workflow to trigger.
 - **Q: `jq` is not installed on my laptop. Will the Claude Code hook still work?**  
