@@ -22,8 +22,8 @@ Bu rehber, laboratuvarımızdaki lisans, yüksek lisans ve doktora öğrencileri
 | **Video Tracking Workshop** | Sentetik video takibi, mimari değişiklik ve test kanıtı | [Atölye kılavuzu](labs/video-tracking-workshop.md) |
 | **Bölüm 8 Davranışsal Yetkinlik Rubriği** | 6 boyutlu puanlama matrisi + 5 dakikalık agent'sız sözlü savunma protokolü | [Türkçe Rubrik](rubric/competency-rubric-tr.md) · [English Rubric](rubric/competency-rubric-en.md) |
 | **SDLC Güvence Demonstrator'ı** | Risk–Kapı matrisi, `sed -i` test kilidi, tıklanabilir GSN/Defeater ağacı (`D1–D5`), `pass@k` vs `pass^k` simülatörü ve 5 AI aracı karşılaştırması | [Canlı Demo (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) · [Live (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) |
-| **ISE Altyapı Demonstrator'ı** | Explainable Architecture, Quantum Reliability ve Emotional Gossip Protocol entegrasyon simülasyonu | [Canlı Demo (TR)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/) · [Live (EN)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/?lang=en) |
-| **Research Lab Flagship Demonstrator** | ECAGP (Duygusal Dedikodu), 6G O-RAN Açıklanabilir Siber Güvenlik ve ClinAssure (Tıbbi YZ Meta-Güvence) canlı simülasyonları | [Canlı Demo](https://cigdemavci.github.io/research-lab-demonstrator/) (`?tab=gossip`, `?tab=cyber`, `?tab=clinassure`) |
+| **ISE Altyapı Demonstrator'ı** | Explainable Architecture, Quantum Reliability ve Emotional Gossip Protocol entegrasyon simülasyonu | [Canlı Demo (TR)](https://cigdemavci.github.io/ise-infrastructure-demo/) · [Live (EN)](https://cigdemavci.github.io/ise-infrastructure-demo/?lang=en) |
+| **Research Lab Flagship Demonstrator** | ECAGP (Duygusal Dedikodu), 6G O-RAN Açıklanabilir Siber Güvenlik ve ClinAssure (Tıbbi YZ Meta-Güvence) canlı simülasyonları | [Canlı Demo](https://cigdemavci.github.io/research-lab-demo/) (`?tab=gossip`, `?tab=cyber`, `?tab=clinassure`) |
 
 ---
 
@@ -37,7 +37,7 @@ Kod yazmaya başlamadan önce şu iki canlı sayfayı açıp etkileşimli senary
    - *Prompt Injection + `.env`*, *Slopsquatting*, *`sed -i` Test Manipülasyonu* ve *MCP Rug Pull + Aynı Aile Eleştirmen* senaryolarının neden engellendiğini izle.
    - GSN ağacındaki **`D1–D5`** kutularına tıklayıp tek bir açık defeater'ın `G0` birleştirme kararını nasıl kilitlediğini gör.
    - `pass@k` vs `pass^k` kaydırıcılarını oynat (`p = %85, k = 5` için `pass^k = %44,4`).
-2. **[ISE Altyapı Demonstrator'ı](https://cigdemavci.github.io/ise-infrastructure-demonstrator/)** → Laboratuvarın 3 araştırma hattının ortak metodolojik akışını incele.
+2. **[ISE Altyapı Demonstrator'ı](https://cigdemavci.github.io/ise-infrastructure-demo/)** → Laboratuvarın 3 araştırma hattının ortak metodolojik akışını incele.
 
 ---
 

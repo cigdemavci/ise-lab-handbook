@@ -108,8 +108,8 @@ flowchart LR
 | Belge | Repo | Canlı Web Sayfası | Açıklama |
 | :--- | :--- | :--- | :--- |
 | [**`README.md`**](https://github.com/cigdemavci/agent-sdlc-assurance-demonstrator/blob/main/README.md) | `agent-sdlc-assurance-demonstrator` | [Canlı Demo](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) | Agent Destekli SDLC Güvence Demonstrator'ı kullanım özeti (v2.9 / Ek C–H, sıfır CDN) |
-| [**`README.md`**](https://github.com/cigdemavci/ise-infrastructure-demonstrator/blob/main/README.md) | `ise-infrastructure-demonstrator` | [Canlı Demo](https://cigdemavci.github.io/ise-infrastructure-demonstrator/) | Explainable Architecture, Quantum Reliability ve Gossip Protocol ortak altyapı demonstratörü |
-| [**`README.md`**](https://github.com/cigdemavci/research-lab-demonstrator/blob/main/README.md) | `research-lab-demonstrator` | [Canlı Demo](https://cigdemavci.github.io/research-lab-demonstrator/) | ECAGP, 6G O-RAN Açıklanabilir Siber Güvenlik ve ClinAssure canlı simülatör kılavuzu (ADR-002 sıfır CDN) |
+| [**`README.md`**](https://github.com/cigdemavci/ise-infrastructure-demo/blob/main/README.md) | `ise-infrastructure-demonstrator` | [Canlı Demo](https://cigdemavci.github.io/ise-infrastructure-demo/) | Explainable Architecture, Quantum Reliability ve Gossip Protocol ortak altyapı demonstratörü |
+| [**`README.md`**](https://github.com/cigdemavci/research-lab-demo/blob/main/README.md) | `research-lab-demonstrator` | [Canlı Demo](https://cigdemavci.github.io/research-lab-demo/) | ECAGP, 6G O-RAN Açıklanabilir Siber Güvenlik ve ClinAssure canlı simülatör kılavuzu (ADR-002 sıfır CDN) |
 
 ---
 
