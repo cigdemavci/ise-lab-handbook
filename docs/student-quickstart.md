@@ -15,17 +15,11 @@
 git clone https://github.com/<kullanici-adin>/<proje-adin>.git
 cd <proje-adin>
 
-# 3) ZORUNLU: Bağlayıcı CI iş akışını aktifleştir
-mkdir -p .github/workflows
-cp docs/ci/assurance-gates.yml .github/workflows/assurance-gates.yml
+# 3) ZORUNLU: Tek komutla CI iş akışı, CODEOWNERS, köken hook'u ve 60 testi kur & doğrula:
+./scripts/bootstrap.sh --owner "@cigdemavci @takim-lideri" --with-optional-workflows
+# (Alternatif olarak kontrol düzlemi ayrımı için: --mode reusable)
 
-# 4) ZORUNLU: .github/CODEOWNERS içindeki kullanıcı adını danışman/sorumlu ile güncelle
-#    (GitHub -> Settings -> Collaborators'a danışmanı eklemeyi unutma!)
-
-# 5) İsteğe bağlı: Otomatik köken trailer hook'unu aç
-git config core.hooksPath .githooks
-
-# 6) 55 testin geçtiğini doğrula
+# 4) İstediğin zaman 60 testi tek başına yeniden doğrula:
 python3 -m unittest discover -s tests -v
 ```
 

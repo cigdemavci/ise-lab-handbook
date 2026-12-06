@@ -1,7 +1,7 @@
 # Dr. Çiğdem Avcı Research Lab — Dokümantasyon Wiki & İçindekiler (Master Table of Contents)
 
 > **TOBB Ekonomi ve Teknoloji Üniversitesi** · Bilgisayar Mühendisliği Bölümü  
-> **Kapsam:** `github.com/cigdemavci` altındaki **6 açık depoda yer alan tüm 35 Markdown (`.md`) belgesi** tek dizinde.  
+> **Kapsam:** `github.com/cigdemavci` altındaki **6 açık depoda yer alan tüm 37 Markdown (`.md`) belgesi** tek dizinde.  
 > **Hızlı Gezinme:** [Role Göre Okuma Yolu](#role-göre-okuma-yolu) · [1. Başlangıç & Mimari](#1-başlangıç-mimari-ve-profil-belgeleri) · [2. 5 Haftalık Lablar](#2-5-haftalık-uygulamalı-lab-paketi) · [3. Rubrikler](#3-değerlendirme-ve-yetkinlik-rubrikleri) · [4. Şablon, Kurallar & Politikalar](#4-proje-şablonu--agent-kuralları-politikalar-adr-ve-şablonlar) · [5. Araştırma & Deneyler](#5-araştırma-ve-ampirik-deney-belgeleri) · [6. Canlı Demonstratörler](#6-canlı-web-demonstratör-dokümantasyonları)
 
 ---
@@ -10,7 +10,7 @@
 
 ```mermaid
 flowchart LR
-    WIKI["WIKI_TOC.md - Ana Dizin (35 Belge)"]
+    WIKI["WIKI_TOC.md - Ana Dizin (37 Belge)"]
     WIKI --> START["1. Baslangic & UML Mimari"]
     WIKI --> LABS["2. 5 Haftalik Lab Paketi"]
     WIKI --> RUB["3. Bolum 8 Rubrikleri"]
@@ -78,6 +78,8 @@ flowchart LR
 | [**`AGENTS.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/AGENTS.md) | `ise-project-template` | CODEOWNERS · HIGH | Tüm AI agent araçları için tek kaynak kurallar, yasak kalıplar ve durdurma kriterleri |
 | [**`CLAUDE.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/CLAUDE.md) | `ise-project-template` | CODEOWNERS · HIGH | Claude Code adaptörü (`@AGENTS.md`, Ek C) |
 | [**`GEMINI.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/GEMINI.md) | `ise-project-template` | CODEOWNERS · HIGH | Google Antigravity adaptörü (`@AGENTS.md`, Ek E) |
+| [**`docs/adoption-guide.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adoption-guide.md) | `ise-project-template` | — | Proje benimseme kılavuzu: `bootstrap.sh`, Reusable Workflow kontrol düzlemi, Org Ruleset ve günlük akış |
+| [**`docs/architecture/agent-sdlc-framework.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/architecture/agent-sdlc-framework.md) | `ise-project-template` | — | 7 katmanlı mimari, servis haritası, olay kataloğu, dağıtık sistem görünümü ve literatür konumlandırması |
 | [**`docs/setup-smoke-test.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/setup-smoke-test.md) | `ise-project-template` | — | Yerel hook + bağlayıcı CI kilidini doğrulayan 5 adımlı kurulum testi |
 | [**`docs/adr/ADR-001-mutation-threshold.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adr/ADR-001-mutation-threshold.md) | `ise-project-template` | CODEOWNERS · HIGH | Diff tabanlı AST mutation eşiği (`0.80`) ve gerekçe kararı (`Sn2`) |
 | [**`docs/adr/ADR-002-egs-cc-ecss-alignment.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adr/ADR-002-egs-cc-ecss-alignment.md) | `ise-project-template` | CODEOWNERS · HIGH | EGS-CC / ECSS (Kat. A–D) modüler uydu yer segmenti alan profili kararı ve literatür analizi |
