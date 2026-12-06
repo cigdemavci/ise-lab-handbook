@@ -56,26 +56,51 @@ Bir **kare**, videodaki tek bir görüntüdür. Abonelik testinde, ilk kare işl
 
 ## 2. Framework’ü bir değişiklik üzerinde uygulayın
 
-**Örnek görev** — Kullanıcı `--frames 0` verdiğinde demo anlaşılır bir hata göstermeli ve yeni çıktı dosyası oluşturmamalı. Pozitif kare sayısıyla mevcut çalışma korunmalı. Başlangıç sürümünde sıfır kare isteği başarı koduyla dönüyor ve çıktı dosyaları oluşuyor. Bu davranışı kendi kopyanızda gözlemleyin.
+Bir **kare**, videoyu oluşturan tek bir görüntüdür. Normal demo komutundaki `--frames 12`, programa 12 görüntü işlemesini söyler. Program işlenen görüntüleri bir MP4 dosyasına, takip sırasında oluşan bildirimleri ise bir JSONL dosyasına yazar.
 
-| Adım | Öğrencinin kararı | Agent ile yapılacak iş |
-| --- | --- | --- |
-| **1. Tanımla** | Issue veya lab notuna beklenen davranışı, kabul ölçütünü ve değişikliğin sınırını yaz. | Agent’tan mevcut kod ve testlerin nerede olduğunu göstermesini iste. |
-| **2. Planı incele** | Yaklaşımı, etkilenen dosyaları ve doğrulama adımlarını gözden geçir. Düzenlemeye ne zaman başlanacağına karar ver. | Agent, değişiklik yapmadan önce küçük bir plan ve sınır durumu testleri önersin. |
-| **3. Uygula ve doğrula** | Negatif testin önce beklenen nedenle başarısız olduğunu, sonra geçtiğini ve normal demo koşusunun çalıştığını kontrol et. | Onaylanan değişikliği ve yeni testi uygulat. Testi geçsin diye mevcut testleri gevşetme. Testleri kendin yeniden çalıştır ve Git diff’ini oku. |
-| **4. Kanıtı paylaş** | PR veya lab notuna gereksinimi, kararını, test sonucunu ve eksik kanıt varsa onu yaz. Yayımlama ve birleştirme kararını ekip incelemesiyle ver. | Agent’tan taslak bir özet isteyebilirsin. Yalnızca gerçekten gözlediğin sonuçları kaydet. |
+**Göreviniz:** Program hiç görüntü işlemeden bir video üretmeye çalışırsa ne olacağını kontrol edin. `--frames 0` seçeneği, programa sıfır görüntü işlemesini söyler. Bu isteği, program dosya oluşturmadan önce reddedecek küçük bir değişikliği agent’la birlikte yapacaksınız.
 
-İlk agent istemi örneği:
+### 1. Önce hatayı gözlemleyin
 
-> Şimdilik dosyaları düzenleme. `--frames 0` girildiğinde demoda ne olduğunu incele. Bu girdinin uyarıyla reddedilmesi ve yeni MP4 veya JSONL oluşturmaması için küçük bir plan öner. Hangi dosyaları etkileyeceğini ve pozitif bir örnekle birlikte nasıl test edeceğini söyle.
+Kurulum bölümündeki komutları çalıştırdıktan sonra, aynı klasörde şu denemeyi yapın:
 
-Abonelik testi, **gereksinim → karar → kanıt** ilişkisinin tamamlanmış örneğidir. Sıfır kare görevi ise aynı akışı baştan uygulamanız için açık bırakılmıştır. [Proje şablonunun agent kuralları](https://github.com/cigdemavci/ise-project-template/blob/main/AGENTS.md)
+```bash
+python demo.py --algorithm canny --frames 0 --output out/ilk-sifir.mp4 --events out/ilk-sifir.jsonl
+```
+
+Başlangıç sürümü isteği kabul eder ve iki dosya oluşturur. Bunu not edin. Ardından beklediğiniz sonucu yazın: **Program anlaşılır bir hata vermeli, başarısızlık durumuyla kapanmalı ve iki dosyadan hiçbirini oluşturmamalı.** `--frames 12` ile normal çalışma korunmalı.
+
+### 2. Agent’a önce inceleme görevi verin
+
+`labs/video-tracking/` klasörünü kodlama agent’ınızda açın. İlk mesajınız şu olabilir:
+
+> Şimdilik dosyaları değiştirme. `demo.py` dosyasını oku. Kare sayısının nerede alındığını ve MP4 ile JSONL dosyalarının nerede oluşturulduğunu göster. Sıfır kare isteğini dosyalar oluşmadan reddetmek için küçük bir değişiklik ve bir test planı öner.
+
+Planı okuyun. Agent’ın yalnızca bu hatayı hedeflediğini, kontrolü dosyalar oluşmadan önce yapacağını ve geçerli bir girdiyi de deneyeceğini kontrol edin.
+
+### 3. Önce testi, sonra düzeltmeyi yaptırın
+
+Agent’a önce **sıfır kare için bir test** eklemesini söyleyin. Test hem programın başarısızlık durumunu hem de iki dosyanın oluşmadığını kontrol etmeli. Bu testin başlangıçta neden başarısız olduğunu görün. Sonra küçük düzeltmeyi uygulamasına izin verin ve kod farkını gözden geçirin. Agent’ın yeni test eklemesi, mevcut beklentileri değiştirmesini gerektirmez.
+
+### 4. İki koşuyu kendiniz tekrar edin
+
+Daha önce kullanılmamış çıktı adları seçin. Sonra testleri ve iki denemeyi çalıştırın:
+
+```bash
+python -m unittest discover -s tests -v
+python demo.py --algorithm canny --frames 0 --output out/kontrol-sifir.mp4 --events out/kontrol-sifir.jsonl
+python demo.py --algorithm canny --frames 12 --output out/kontrol-oniki.mp4 --events out/kontrol-oniki.jsonl
+```
+
+İkinci komutta **hata mesajı görünmeli ve `kontrol-sifir` dosyaları oluşmamalı**. Üçüncü komutta normal video ve olay dosyası oluşmalı. Sıfır kare koşusunda programın hata vermesi tek başına yeterli kanıt değildir. Sonucun diğer yarısı, iki dosyanın da oluşmadığını gözlemlemektir.
+
+Abonelik testi, **gereksinim → karar → kanıt** ilişkisinin tamamlanmış örneğidir. Sıfır kare görevi aynı akışı sizin uygulamanız için açık bırakılmıştır. [Proje şablonunun agent kuralları](https://github.com/cigdemavci/ise-project-template/blob/main/AGENTS.md)
 
 ## 3. Teslim edin
 
-1. Issue veya lab notundaki kısa gereksinim ve kabul ölçütü.
-2. Agent’ın ilk planından bir karar ve bunu neden kabul ettiğiniz veya değiştirdiğiniz.
-3. Test komutları ve gözlenen sonuç. Bir PR açtıysanız bağlantısını ekleyin.
+- Küçük kod değişikliği ve eklediğiniz test.
+- Agent’a verdiğiniz ilk mesaj ve planında kabul ettiğiniz veya değiştirdiğiniz bir karar.
+- Düzeltme öncesi ve sonrası gözleminiz. Hangi komutu çalıştırdığınızı ve sonucu nasıl kontrol ettiğinizi yazın.
 
 Test kapsamı ile açıklanabilirlik kapsamını ayrı raporlayın. Örneğin, abonelik iptalinin kanıtı ilgili testin sonucu ve çağrı zinciridir. Pilotun kapsama yüzdesi bu karara tek başına kanıt oluşturmaz.
 
