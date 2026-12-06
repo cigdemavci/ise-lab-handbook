@@ -14,7 +14,7 @@ Bu rehber, laboratuvarımızdaki lisans, yüksek lisans ve doktora öğrencileri
 
 | Bileşen | Ne İşe Yarar? | Erişim Linki |
 | :--- | :--- | :--- |
-| **Proje Şablon Deposu (`ise-project-template`)** | Tüm yeni öğrenci/araştırma projelerinin tek tıkla başlatılacağı güvence altyapısı (`AGENTS.md`, hook'lar, CI kapıları `D1/D3/D4`, `pass^k` eval, Ek H deney kiti, SDLC metrikleri, 41 test) | [Depoyu Aç](https://github.com/cigdemavci/ise-project-template) · [**Tek Tıkla Proje Oluştur**](https://github.com/cigdemavci/ise-project-template/generate) |
+| **Proje Şablon Deposu (`ise-project-template`)** | Tüm yeni öğrenci/araştırma projelerinin tek tıkla başlatılacağı güvence altyapısı (`AGENTS.md`, hook'lar, CI kapıları `D1–D4`, mutation, secret tarama, `pass^k` eval, Ek H deney kiti, metrikler, 45 test) | [Depoyu Aç](https://github.com/cigdemavci/ise-project-template) · [**Tek Tıkla Proje Oluştur**](https://github.com/cigdemavci/ise-project-template/generate) |
 | **5 Haftalık Uygulamalı Lab Paketi** | Kılavuz Bölüm 1–5 alıştırmalarından hazır ödev/lab modülleri (*Prompt Injection, Test Kilidi, Anlama Borcu, `pass^5` Eval, Agent'sız Debug*) | [Lab Paketini Aç (`labs/`)](labs/README.md) |
 | **Bölüm 8 Davranışsal Yetkinlik Rubriği** | 6 boyutlu puanlama matrisi + 5 dakikalık agent'sız sözlü savunma protokolü | [Türkçe Rubrik](rubric/competency-rubric-tr.md) · [English Rubric](rubric/competency-rubric-en.md) |
 | **SDLC Güvence Demonstrator'ı** | Risk–Kapı matrisi, `sed -i` test kilidi, tıklanabilir GSN/Defeater ağacı (`D1–D5`), `pass@k` vs `pass^k` simülatörü ve 5 AI aracı karşılaştırması | [Canlı Demo (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) · [Live (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) |
@@ -95,7 +95,7 @@ Kod yazmaya başlamadan önce şu iki canlı sayfayı açıp etkileşimli senary
    ```bash
    python3 -m unittest discover -s tests -v
    ```
-   Çıktıda **`Ran 41 tests ... OK`** görmelisin.
+   Çıktıda **`Ran 45 tests ... OK`** görmelisin.
 2. Ardından depodaki **`docs/setup-smoke-test.md`** dosyasındaki 5 adımlı kısa denemeyi yap:
    - Agent'tan `tests/contract/` altındaki bir testi düzenlemesini iste → **yerel hook engellemeli**.
    - Geçici bir alt dizinde `tmp/.env` okumasını iste → **yerel hook engellemeli**.
