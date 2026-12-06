@@ -46,6 +46,12 @@ Her MP4’ü OpenCV ile geri okuyup kareleri sayın. JSONL olaylarının kare nu
 | **Flyweight** | `DescriptorPool.get`, aynı meyve türü için aynı tanımlayıcıyı döndürür. | `test_p2_001_flyweight_identity`, aynı türün nesneyi paylaştığını ve farklı türlerin paylaşmadığını kontrol eder. |
 | **Observer** | `EventBus.publish` abonelere bildirim yapar. `TrackingFacade.unsubscribe` aboneliği kaldırır. | `test_p3_002_unsubscribe_stops_delivery`, abonelik kaldırılmadan önce olay geldiğini ve sonrasında gelmediğini kontrol eder. |
 
+### Abonelik nasıl çalışır?
+
+**Abone**, bir olay olduğunda çağrılmak üzere sisteme kaydedilen fonksiyondur. Örneğin demoda olayları JSONL dosyasına yazan fonksiyon, `TrackingFacade.subscribe` ile kaydedilir. Takipçi bir meyveyi ilk kez gördüğünde veya konumunu güncellediğinde bir olay üretir. `EventBus`, olayı kayıtlı fonksiyonlara iletir. `unsubscribe` bir fonksiyonu listeden çıkarır. Takip devam eder ve o fonksiyona sonraki olaylar iletilmez.
+
+Bir **kare**, videodaki tek bir görüntüdür. Abonelik testinde, ilk kare işlenince kayıtçı üç olay alır. Kayıtçı abonelikten çıkarılır ve ikinci kare takip koduna verilir. Kayıtçının listesinde hâlâ üç olay varsa test geçer.
+
 **Bir örneği baştan sona izleyin.** Önce Canny demosunu çalıştırın. Ardından, atölye klasöründen `python -m unittest discover -s tests -k unsubscribe -v` komutuyla abonelik testini tek başına çalıştırın. Gereksinim, abonelik kaldırıldıktan sonra yeni olay gelmemesidir. Karar, kaldırma işlemini facade üzerinden olay dağıtıcısına iletmektir. Kanıt, ikinci kare işlendiğinde kaldırılan abonenin olay sayısının artmamasıdır. Sağlanan sürüm düzeltmeyi içerdiği için test yeşil çalışır.
 
 ## 2. Mimariden değişikliğe ilerleyin
