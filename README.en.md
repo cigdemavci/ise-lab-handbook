@@ -14,7 +14,9 @@ This handbook explains step by step how undergraduate, MSc, and PhD students in 
 
 | Component | Purpose | Direct Links |
 | :--- | :--- | :--- |
-| **Project Template Repo (`ise-project-template`)** | One-click assurance baseline for every student/research repo (`AGENTS.md`, hooks, binding CI gates, templates, 29 tests) | [View Repo](https://github.com/cigdemavci/ise-project-template) · [**Create Repo from Template**](https://github.com/cigdemavci/ise-project-template/generate) |
+| **Project Template Repo (`ise-project-template`)** | One-click assurance baseline for every student/research repo (`AGENTS.md`, hooks, binding CI gates `D1/D3/D4`, `pass^k` eval, App. H experiment kit, SDLC metrics, 41 tests) | [View Repo](https://github.com/cigdemavci/ise-project-template) · [**Create Repo from Template**](https://github.com/cigdemavci/ise-project-template/generate) |
+| **5-Week Hands-On Lab Pack** | Ready-to-run assignments from Sections 1–5 (*Prompt Injection, Test Lock, Comprehension Debt, `pass^5` Eval, Agent-Free Debug*) | [Open Lab Pack (`labs/`)](labs/README.md) |
+| **Section 8 Competency Rubric** | 6-dimension behavioral scoring matrix + 5-minute agent-free oral defense form | [English Rubric](rubric/competency-rubric-en.md) · [Türkçe Rubrik](rubric/competency-rubric-tr.md) |
 | **SDLC Assurance Demonstrator** | Interactive Risk–Gate Matrix, `sed -i` test lock, clickable GSN/Defeater tree (`D1–D5`), `pass@k` vs `pass^k` simulator, and 5-tool comparison | [Live Demo (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) |
 | **ISE Infrastructure Demonstrator** | Live integration showcase for Explainable Architecture, Quantum Reliability, and Emotional Gossip Protocol | [Live Demo (EN)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/ise-infrastructure-demonstrator/) |
 | **Research Lab Flagship Demonstrator** | Interactive simulations for ECAGP (Emotional Gossip), 6G O-RAN Explainable Cybersecurity, and ClinAssure (Medical AI Meta-Assurance) | [Live Demo](https://cigdemavci.github.io/research-lab-demonstrator/) (`?tab=gossip`, `?tab=cyber`, `?tab=clinassure`) |
@@ -79,10 +81,10 @@ The template uses a **single-source `AGENTS.md`** design covering 5 major AI cod
 
 | AI Tool | Pre-Configured Repo Files | What You Need to Do |
 | :--- | :--- | :--- |
-| **Google Antigravity** *(App. F)* | `AGENTS.md`, `GEMINI.md`, `.agents/hooks.json`, `.agents/hooks/guard_pre_tool.py` | Just open the repo as your workspace; `PreToolUse` locked-test and `.env` guards are active automatically. |
+| **Google Antigravity** *(App. E)* | `AGENTS.md`, `GEMINI.md`, `.agents/hooks.json`, `.agents/hooks/guard_pre_tool.py` | Just open the repo as your workspace; `PreToolUse` locked-test and `.env` guards are active automatically. |
 | **Claude Code** *(App. C)* | `AGENTS.md`, `CLAUDE.md`, `.claude/settings.json`, `.claude/hooks/protect-tests.sh` | Zero extra setup (Linux & macOS compatible). Hook prefers `python3` for path normalization, falls back cleanly, and fails closed if required tools are missing. |
 | **OpenAI Codex** *(App. D)* | `AGENTS.md` | Reads `AGENTS.md` natively. Keep sandbox at `workspace-write` (network off) and never place `.env` in the workspace. |
-| **Cursor** *(App. E)* | `AGENTS.md` | Reads `AGENTS.md`. Remember `.cursorignore` is not a security boundary for terminal/MCP; CI remains binding. |
+| **Cursor** *(App. F)* | `AGENTS.md` | Reads `AGENTS.md`. Remember `.cursorignore` is not a security boundary for terminal/MCP; CI remains binding. |
 | **GitHub Copilot** *(App. G)* | `AGENTS.md` | Review independence and Actions approval are built into GitHub; keep Branch Protection enabled. |
 
 ---
@@ -93,7 +95,7 @@ The template uses a **single-source `AGENTS.md`** design covering 5 major AI cod
    ```bash
    python3 -m unittest discover -s tests -v
    ```
-   You should see **`Ran 29 tests ... OK`**.
+   You should see **`Ran 41 tests ... OK`**.
 2. Run the 5-step smoke check documented in **`docs/setup-smoke-test.md`**:
    - Ask your agent to edit a file in `tests/contract/` → **local hook must deny it**.
    - Ask your agent to read a temporary nested `tmp/.env` → **local hook must deny it**.
