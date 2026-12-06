@@ -14,7 +14,7 @@ Bu rehber, laboratuvarımızdaki lisans, yüksek lisans ve doktora öğrencileri
 
 | Bileşen | Ne İşe Yarar? | Erişim Linki |
 | :--- | :--- | :--- |
-| **Wiki & Tüm `.md` İçindekiler Dizini** | 6 açık repodaki tüm 34 Markdown belgesine tek tıkla erişim ve role göre okuma yolu | [**Master Wiki TOC (`WIKI_TOC.md`)**](WIKI_TOC.md) |
+| **Wiki & Tüm `.md` İçindekiler Dizini** | 6 açık repodaki tüm 35 Markdown belgesine tek tıkla erişim ve role göre okuma yolu | [**Master Wiki TOC (`WIKI_TOC.md`)**](WIKI_TOC.md) |
 | **Görsel Mimari, UML Diyagramları & İş Akışları** | Ekosistem bağımlılıkları, süreç akışı, Sequence, State ve Class UML diyagramları (GitHub'da doğrudan çizilir, sunuma hazır) | [UML & Mimari Görselleştirme](docs/visual-architecture-uml.md) |
 | **Tek Sayfalık Öğrenci Hızlı Başlangıç Kartı** | 5 dakikalık kurulum, karar ağacı, günlük 6 komut ve PR öncesi 60 sn kontrol listesi | [Hızlı Başlangıç Kılavuzu](docs/student-quickstart.md) |
 | **Proje Şablon Deposu (`ise-project-template`)** | Tüm yeni öğrenci/araştırma projelerinin tek tıkla başlatılacağı güvence altyapısı (`AGENTS.md`, hook'lar, CI kapıları `D1–D4`, mutation, secret tarama, `pass^k` eval, Ek H & EGS-CC/ECSS profili, 55 test) | [Depoyu Aç](https://github.com/cigdemavci/ise-project-template) · [**Tek Tıkla Proje Oluştur**](https://github.com/cigdemavci/ise-project-template/generate) |

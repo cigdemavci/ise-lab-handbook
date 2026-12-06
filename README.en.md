@@ -14,7 +14,7 @@ This handbook explains step by step how undergraduate, MSc, and PhD students in 
 
 | Component | Purpose | Direct Links |
 | :--- | :--- | :--- |
-| **Master Wiki & All `.md` Table of Contents** | One-click index of all 34 Markdown documents across all 6 public repos + role-based reading paths | [**Master Wiki TOC (`WIKI_TOC.md`)**](WIKI_TOC.md) |
+| **Master Wiki & All `.md` Table of Contents** | One-click index of all 35 Markdown documents across all 6 public repos + role-based reading paths | [**Master Wiki TOC (`WIKI_TOC.md`)**](WIKI_TOC.md) |
 | **Visual Architecture, UML Diagrams & Workflows** | Ecosystem dependency graph, end-to-end Activity, Sequence, State, and Class UML diagrams (rendered natively on GitHub) | [UML & Visual Architecture](docs/visual-architecture-uml.md) |
 | **1-Page Student Quick-Start Card** | 5-minute copy-paste setup, decision table, 6 daily commands, and 60-sec pre-PR checklist | [Quick-Start Cheat Sheet](docs/student-quickstart.md) |
 | **Project Template Repo (`ise-project-template`)** | One-click assurance baseline for every student/research repo (`AGENTS.md`, hooks, binding CI gates `D1–D4`, mutation, secret scan, `pass^k` eval, App. H & EGS-CC/ECSS profile, 55 tests) | [View Repo](https://github.com/cigdemavci/ise-project-template) · [**Create Repo from Template**](https://github.com/cigdemavci/ise-project-template/generate) |
