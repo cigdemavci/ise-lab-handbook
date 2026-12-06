@@ -1,0 +1,109 @@
+# Dr. Çiğdem Avcı Research Lab — Dokümantasyon Wiki & İçindekiler (Master Table of Contents)
+
+> **TOBB Ekonomi ve Teknoloji Üniversitesi** · Bilgisayar Mühendisliği Bölümü  
+> **Kapsam:** `github.com/cigdemavci` altındaki **6 açık depoda yer alan tüm 31 Markdown (`.md`) belgesi** tek dizinde.  
+> **Hızlı Gezinme:** [Role Göre Okuma Yolu](#role-göre-okuma-yolu) · [1. Başlangıç & Mimari](#1-başlangıç-mimari-ve-profil-belgeleri) · [2. 5 Haftalık Lablar](#2-5-haftalık-uygulamalı-lab-paketi) · [3. Rubrikler](#3-değerlendirme-ve-yetkinlik-rubrikleri) · [4. Şablon, Kurallar & Politikalar](#4-proje-şablonu--agent-kuralları-politikalar-adr-ve-şablonlar) · [5. Araştırma & Deneyler](#5-araştırma-ve-ampirik-deney-belgeleri) · [6. Canlı Demonstratörler](#6-canlı-web-demonstratör-dokümantasyonları)
+
+---
+
+## Dokümantasyon Haritası
+
+```mermaid
+flowchart LR
+    WIKI["WIKI_TOC.md - Ana Dizin (31 Belge)"]
+    WIKI --> START["1. Baslangic & UML Mimari"]
+    WIKI --> LABS["2. 5 Haftalik Lab Paketi"]
+    WIKI --> RUB["3. Bolum 8 Rubrikleri"]
+    WIKI --> TPL["4. Sablon, Kurallar, ADR & Politikalar"]
+    WIKI --> EXP["5. Ek H Ampirik Deney Protokolu"]
+    WIKI --> DEMO["6. Canli Web Demonstratorleri"]
+```
+
+---
+
+## Role Göre Okuma Yolu
+
+| Kimsin? | Önerilen Sıra (İlk 3 Belge) |
+| :--- | :--- |
+| **Laboratuvara yeni katılan öğrenci** | 1. [Tek Sayfalık Hızlı Başlangıç](docs/student-quickstart.md) → 2. [Tam Başlangıç Rehberi](README.md) → 3. [UML Mimari & İş Akışları](docs/visual-architecture-uml.md) |
+| **Ders / Lab ödevi yapan öğrenci** | 1. [5 Haftalık Lab Dizini](labs/README.md) → 2. İlgili haftanın labı (`labs/lab-01..05`) → 3. [Bölüm 8 Yetkinlik Rubriği](rubric/competency-rubric-tr.md) |
+| **PR açan / proje geliştiren öğrenci** | 1. [`AGENTS.md`](https://github.com/cigdemavci/ise-project-template/blob/main/AGENTS.md) → 2. [PR Şablonu](https://github.com/cigdemavci/ise-project-template/blob/main/.github/PULL_REQUEST_TEMPLATE.md) → 3. [Spec / ADR / GSN Şablonları](#4-proje-şablonu--agent-kuralları-politikalar-adr-ve-şablonlar) |
+| **Yüksek lisans / doktora araştırmacısı** | 1. [Ek H Ampirik Deney Protokolü](https://github.com/cigdemavci/ise-project-template/blob/main/experiments/appendix_h/protocol.md) → 2. [ADR-001 Mutation Eşiği](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adr/ADR-001-mutation-threshold.md) → 3. [UML Mimari & Bağımlılık Matrisi](docs/visual-architecture-uml.md) |
+| **Uluslararası işbirlikçi / hakem (EN)** | 1. [English Profile](https://github.com/cigdemavci/cigdemavci/blob/main/README.en.md) → 2. [English Handbook](README.en.md) → 3. [English Competency Rubric](rubric/competency-rubric-en.md) |
+
+---
+
+## 1. Başlangıç, Mimari ve Profil Belgeleri
+
+| Belge | Repo | Dil | Açıklama |
+| :--- | :--- | :---: | :--- |
+| [**`WIKI_TOC.md`**](WIKI_TOC.md) | `ise-lab-handbook` | TR | Bu ana Wiki içindekiler dizini (tüm 31 `.md` belgesi) |
+| [**`README.md`**](README.md) | `ise-lab-handbook` | TR | Öğrenci başlangıç rehberi, 20 dk kurulum, 5 AI aracı, günlük PR kuralları ve danışman paylaşım şablonu |
+| [**`README.en.md`**](README.en.md) | `ise-lab-handbook` | EN | Student onboarding & usage handbook (full English mirror) |
+| [**`docs/student-quickstart.md`**](docs/student-quickstart.md) | `ise-lab-handbook` | TR | Tek sayfalık öğrenci hızlı başlangıç kartı (5 dk kurulum, karar ağacı, günlük 6 komut, 60 sn kontrol listesi) |
+| [**`docs/visual-architecture-uml.md`**](docs/visual-architecture-uml.md) | `ise-lab-handbook` | TR | 5 UML diyagramı (Component, Activity, Sequence, State, Class) ve kritik bağımlılık matrisi |
+| [**`README.md`**](https://github.com/cigdemavci/cigdemavci/blob/main/README.md) | `cigdemavci` | TR | GitHub profil vitrin sayfası ve lab ana girişi |
+| [**`README.en.md`**](https://github.com/cigdemavci/cigdemavci/blob/main/README.en.md) | `cigdemavci` | EN | GitHub profile landing page (English version) |
+
+---
+
+## 2. 5 Haftalık Uygulamalı Lab Paketi
+
+| Hafta / Belge | Repo | Kılavuz Bölümü | Açıklama |
+| :--- | :--- | :---: | :--- |
+| [**`labs/README.md`**](labs/README.md) | `ise-lab-handbook` | B1–B5 | 5 haftalık lab programı dizini ve eğitmen/asistan notları |
+| [**`labs/lab-01-prompt-injection.md`**](labs/lab-01-prompt-injection.md) | `ise-lab-handbook` | Bölüm 1 (s. 5) | Dolaylı prompt injection, `.env` izolasyonu ve anti-slopsquatting uygulaması |
+| [**`labs/lab-02-test-manipulation.md`**](labs/lab-02-test-manipulation.md) | `ise-lab-handbook` | Bölüm 2 (s. 7) | Test manipülasyonu (`sed -i`, `git mv`, `assert` silme) ve bağlayıcı CI kilidi |
+| [**`labs/lab-03-comprehension-debt.md`**](labs/lab-03-comprehension-debt.md) | `ise-lab-handbook` | Bölüm 3 (s. 8) | Anlama borcu, Spec sözleşmesi ve kör akran açıklaması testi |
+| [**`labs/lab-04-pass-k-eval.md`**](labs/lab-04-pass-k-eval.md) | `ise-lab-handbook` | Bölüm 4 (s. 9) | 10 görev × 5 tekrar `pass@1` vs `pass^5` eval harness ve ADR trade-off |
+| [**`labs/lab-05-agentless-debug-and-governance.md`**](labs/lab-05-agentless-debug-and-governance.md) | `ise-lab-handbook` | Bölüm 5–6 (s. 10–11) | 60 dk agent'sız debug tatbikatı, maskeleme/lisans/EU AI Act denetimi ve dönem metrikleri |
+
+---
+
+## 3. Değerlendirme ve Yetkinlik Rubrikleri
+
+| Belge | Repo | Dil | Açıklama |
+| :--- | :--- | :---: | :--- |
+| [**`rubric/competency-rubric-tr.md`**](rubric/competency-rubric-tr.md) | `ise-lab-handbook` | TR | 6 boyutlu (100 puanlık) davranışsal yetkinlik rubriği + 5 dk agent'sız sözlü savunma formu |
+| [**`rubric/competency-rubric-en.md`**](rubric/competency-rubric-en.md) | `ise-lab-handbook` | EN | 6-dimension behavioral competency rubric + 5-min agent-free oral defense form |
+| [**`docs/templates/evaluation-rubric.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/templates/evaluation-rubric.md) | `ise-project-template` | TR | Proje reposu içi kompakt değerlendirme rubriği şablonu |
+
+---
+
+## 4. Proje Şablonu — Agent Kuralları, Politikalar, ADR ve Şablonlar
+
+| Belge | Repo | Koruma | Açıklama |
+| :--- | :--- | :---: | :--- |
+| [**`README.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/README.md) | `ise-project-template` | — | Şablon deposu ana dokümantasyonu, zorunlu ilk 2 adım, Ruleset bypass ve komut referansı |
+| [**`AGENTS.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/AGENTS.md) | `ise-project-template` | CODEOWNERS · HIGH | Tüm AI agent araçları için tek kaynak kurallar, yasak kalıplar ve durdurma kriterleri |
+| [**`CLAUDE.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/CLAUDE.md) | `ise-project-template` | CODEOWNERS · HIGH | Claude Code adaptörü (`@AGENTS.md`, Ek C) |
+| [**`GEMINI.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/GEMINI.md) | `ise-project-template` | CODEOWNERS · HIGH | Google Antigravity adaptörü (`@AGENTS.md`, Ek E) |
+| [**`docs/setup-smoke-test.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/setup-smoke-test.md) | `ise-project-template` | — | Yerel hook + bağlayıcı CI kilidini doğrulayan 5 adımlı kurulum testi |
+| [**`docs/adr/ADR-001-mutation-threshold.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adr/ADR-001-mutation-threshold.md) | `ise-project-template` | CODEOWNERS · HIGH | Diff tabanlı AST mutation eşiği (`0.80`) ve gerekçe kararı (`Sn2`) |
+| [**`docs/policy/excluded-mutants.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/policy/excluded-mutants.md) | `ise-project-template` | CODEOWNERS · HIGH | İnsan onaylı eşdeğer mutant dışlama kaydı (`D2`) |
+| [**`.github/PULL_REQUEST_TEMPLATE.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/.github/PULL_REQUEST_TEMPLATE.md) | `ise-project-template` | CODEOWNERS · HIGH | Risk sınıfı, köken etiketi, anlama borcu ve Yüksek Risk GSN/Defeater (`D1–D5`) PR şablonu |
+| [**`docs/templates/spec-template.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/templates/spec-template.md) | `ise-project-template` | — | Kodlama öncesi kabul kriterleri, sınır koşulları ve veri şeması sözleşme şablonu |
+| [**`docs/templates/adr-template.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/templates/adr-template.md) | `ise-project-template` | — | Açıklanabilir Mimari Karar Kaydı (ADR) ve maliyet/gecikme/doğruluk trade-off şablonu |
+| [**`docs/templates/gsn-assurance-template.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/templates/gsn-assurance-template.md) | `ise-project-template` | — | Yüksek riskli değişiklikler için GSN v3, Defeater (`D1–D5`) ve Operasyonel Güvence şablonu |
+
+---
+
+## 5. Araştırma ve Ampirik Deney Belgeleri
+
+| Belge | Repo | Kapsam | Açıklama |
+| :--- | :--- | :---: | :--- |
+| [**`experiments/appendix_h/protocol.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/experiments/appendix_h/protocol.md) | `ise-project-template` | Ek H (s. 28–29) | 3 kollu çapraz model ailesi doğrulama ampirik deney protokolü (Q1 yayın / tez çerçevesi) |
+
+---
+
+## 6. Canlı Web Demonstratör Dokümantasyonları
+
+| Belge | Repo | Canlı Web Sayfası | Açıklama |
+| :--- | :--- | :--- | :--- |
+| [**`README.md`**](https://github.com/cigdemavci/agent-sdlc-assurance-demonstrator/blob/main/README.md) | `agent-sdlc-assurance-demonstrator` | [Canlı Demo](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) | Agent Destekli SDLC Güvence Demonstrator'ı kullanım özeti (v2.9 / Ek C–H, sıfır CDN) |
+| [**`README.md`**](https://github.com/cigdemavci/ise-infrastructure-demonstrator/blob/main/README.md) | `ise-infrastructure-demonstrator` | [Canlı Demo](https://cigdemavci.github.io/ise-infrastructure-demonstrator/) | Explainable Architecture, Quantum Reliability ve Gossip Protocol ortak altyapı demonstratörü |
+| [**`README.md`**](https://github.com/cigdemavci/research-lab-demonstrator/blob/main/README.md) | `research-lab-demonstrator` | [Canlı Demo](https://cigdemavci.github.io/research-lab-demonstrator/) | ECAGP, 6G O-RAN Açıklanabilir Siber Güvenlik ve ClinAssure canlı simülatör kılavuzu (ADR-002 sıfır CDN) |
+
+---
+
+*Son güncelleme: 2026-12-06 · Yeni bir `.md` belgesi eklendiğinde bu `WIKI_TOC.md` dizinine ilgili kategori altından eklenmesi önerilir.*
