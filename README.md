@@ -14,6 +14,8 @@ Bu rehber, laboratuvarımızdaki lisans, yüksek lisans ve doktora öğrencileri
 
 | Bileşen | Ne İşe Yarar? | Erişim Linki |
 | :--- | :--- | :--- |
+| **Görsel Mimari, UML Diyagramları & İş Akışları** | Ekosistem bağımlılıkları, süreç akışı, Sequence, State ve Class UML diyagramları (GitHub'da doğrudan çizilir, sunuma hazır) | [UML & Mimari Görselleştirme](docs/visual-architecture-uml.md) |
+| **Tek Sayfalık Öğrenci Hızlı Başlangıç Kartı** | 5 dakikalık kurulum, karar ağacı, günlük 6 komut ve PR öncesi 60 sn kontrol listesi | [Hızlı Başlangıç Kılavuzu](docs/student-quickstart.md) |
 | **Proje Şablon Deposu (`ise-project-template`)** | Tüm yeni öğrenci/araştırma projelerinin tek tıkla başlatılacağı güvence altyapısı (`AGENTS.md`, hook'lar, CI kapıları `D1–D4`, mutation, secret tarama, `pass^k` eval, Ek H deney kiti, metrikler, 45 test) | [Depoyu Aç](https://github.com/cigdemavci/ise-project-template) · [**Tek Tıkla Proje Oluştur**](https://github.com/cigdemavci/ise-project-template/generate) |
 | **5 Haftalık Uygulamalı Lab Paketi** | Kılavuz Bölüm 1–5 alıştırmalarından hazır ödev/lab modülleri (*Prompt Injection, Test Kilidi, Anlama Borcu, `pass^5` Eval, Agent'sız Debug*) | [Lab Paketini Aç (`labs/`)](labs/README.md) |
 | **Bölüm 8 Davranışsal Yetkinlik Rubriği** | 6 boyutlu puanlama matrisi + 5 dakikalık agent'sız sözlü savunma protokolü | [Türkçe Rubrik](rubric/competency-rubric-tr.md) · [English Rubric](rubric/competency-rubric-en.md) |
