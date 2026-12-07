@@ -144,3 +144,7 @@ Do not launch scheduled workflows until project-specific commands and finite bud
 - Brief agent-free defense: why these capabilities and permissions for each role? What changes when the model changes?
 
 Use synthetic or explicitly approved material only. This module proposes a capability-based agent design exercise; model performance and runtime enforcement have not yet been validated.
+
+## Next tutorial — End-to-end example
+
+[Multi-Agent SDLC Case Study: Video Tracking](multi-agent-sdlc-case-study.en.md) — apply the capability matrix to a development task, artifact handoffs and CI workflows.

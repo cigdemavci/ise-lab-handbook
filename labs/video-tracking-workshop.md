@@ -107,3 +107,7 @@ Abonelik testi, **gereksinim → karar → kanıt** ilişkisinin tamamlanmış �
 Test kapsamı ile açıklanabilirlik kapsamını ayrı raporlayın. Örneğin, abonelik iptalinin kanıtı ilgili testin sonucu ve çağrı zinciridir. Pilotun kapsama yüzdesi bu karara tek başına kanıt oluşturmaz.
 
 [Açıklanabilirlik grafı](https://github.com/cigdemavci/ise-project-template/blob/docs/explainability-graph/docs/architecture/explainability-graph-kilavuzu.md) · [Ana İçindekiler Dizini](../WIKI_TOC.md)
+
+## İleri seviye tutorial
+
+[End-to-End Multi-Agent SDLC Case Study](../docs/multi-agent-sdlc-case-study.md) — geçici örtülme sonrası nesne kimliği koruma için ayrı, önerilen tasarım egzersizi.

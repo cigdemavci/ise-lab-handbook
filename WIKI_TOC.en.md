@@ -14,6 +14,8 @@
 
 ## Hands-on labs
 
+- [End-to-End Multi-Agent SDLC Case Study (English)](docs/multi-agent-sdlc-case-study.en.md) · [Turkish](docs/multi-agent-sdlc-case-study.md)
+
 - [Capability-Based Agent Design & Skill Matrix Tutorial (English)](docs/capability-based-agent-design-tutorial.en.md) · [Turkish](docs/capability-based-agent-design-tutorial.md)
 
 - [Portable Agent Skills & Cross-Model Assurance Tutorial (English)](docs/portable-agent-skills-tutorial.en.md) · [Turkish](docs/portable-agent-skills-tutorial.md)

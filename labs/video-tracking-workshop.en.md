@@ -101,3 +101,7 @@ The zero-frame command should show an error and create neither `check-zero` file
 - Your observations before and after the fix, including the commands you ran and how you checked the results.
 
 Report code coverage and explainability coverage as separate measures. Code coverage shows which code ran during testing. Explainability coverage concerns which decisions can be traced from a requirement to evidence. The unsubscribe test supports a specific behavioral claim.
+
+## Advanced tutorial
+
+[End-to-End Multi-Agent SDLC Case Study](../docs/multi-agent-sdlc-case-study.en.md) — a separate proposed design exercise for identity retention after temporary occlusion.

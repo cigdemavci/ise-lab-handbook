@@ -144,3 +144,7 @@ Projeye özgü test komutları ve süre/hesaplama bütçeleri belirlenmeden sche
 - Kısa agent'sız savunma: neden bu role bu skill ve yetkileri atadın? Model değişirse ne değişir?
 
 Yalnızca sentetik veya paylaşımı onaylanmış materyal kullan. Bu modül, kabiliyet temelli agent tasarımını öğretmek için önerilen bir protokoldür; model performansı veya çalışan runtime enforcement henüz doğrulanmamıştır.
+
+## Sonraki tutorial — Uçtan uca örnek
+
+[Multi-Agent SDLC Case Study: Video Tracking](multi-agent-sdlc-case-study.md) — kabiliyet matrisini gerçek bir geliştirme görevi, artifact handoff ve CI iş akışına uygula.
