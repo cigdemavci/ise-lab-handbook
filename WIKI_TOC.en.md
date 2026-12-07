@@ -14,6 +14,8 @@
 
 ## Hands-on labs
 
+- [Portable Agent Skills & Cross-Model Assurance Tutorial (English)](docs/portable-agent-skills-tutorial.en.md) · [Turkish](docs/portable-agent-skills-tutorial.md)
+
 - [Five-week lab pack (Turkish)](labs/README.md)
 - [Lab 1 — Prompt injection (Turkish)](labs/lab-01-prompt-injection.md)
 - [Lab 2 — Test integrity (Turkish)](labs/lab-02-test-manipulation.md)
