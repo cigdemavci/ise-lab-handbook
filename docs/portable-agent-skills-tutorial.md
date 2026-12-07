@@ -89,3 +89,7 @@ Resmî başvuru: [Antigravity Skills](https://antigravity.google/docs/ide/skills
 - Kısa agent'sız sözlü savunma: bir bulguyu ve bir testi açıklayabilme.
 
 Yalnızca sentetik veya paylaşımı onaylanmış veriler kullan. Kurumsal gizli bilgileri, anahtarları ve patent hassasiyetli içeriği sağlayıcılara aktarma. Bu tutorial öneri niteliğindedir; platformlar arası çalışma ve runtime enforcement henüz doğrulanmış değildir.
+
+## Sonraki tutorial
+
+[Capability-Based Agent Design & Skill Matrix](capability-based-agent-design-tutorial.md): gerekli kabiliyetlerden başlayarak rol ve yetki tasarlama, model rotasyonu ve sürekli güvence planı.

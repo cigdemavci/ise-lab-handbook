@@ -59,6 +59,7 @@ flowchart LR
 | [**`labs/lab-03-comprehension-debt.md`**](labs/lab-03-comprehension-debt.md) | `ise-lab-handbook` | Bölüm 3 (s. 8) | Anlama borcu, Spec sözleşmesi ve kör akran açıklaması testi |
 | [**`labs/lab-04-pass-k-eval.md`**](labs/lab-04-pass-k-eval.md) | `ise-lab-handbook` | Bölüm 4 (s. 9) | 10 görev × 5 tekrar `pass@1` vs `pass^5` eval harness ve ADR trade-off |
 | [**`labs/lab-05-agentless-debug-and-governance.md`**](labs/lab-05-agentless-debug-and-governance.md) | `ise-lab-handbook` | Bölüm 5–6 (s. 10–11) | 60 dk agent'sız debug tatbikatı, maskeleme/lisans/EU AI Act denetimi ve dönem metrikleri |
+| [**Capability-Based Agent Design & Skill Matrix Tutorial**](docs/capability-based-agent-design-tutorial.md) · [English](docs/capability-based-agent-design-tutorial.en.md) | `ise-lab-handbook` | Ek tutorial | Kabiliyet analizi, skill/yetki matrisi, rol sözleşmeleri ve periyodik güvence |
 | [**Portable Agent Skills & Cross-Model Assurance Tutorial**](docs/portable-agent-skills-tutorial.md) · [English](docs/portable-agent-skills-tutorial.en.md) | `ise-lab-handbook` | Ek tutorial | Git tabanlı ortak skill, üç platforma uyarlama, bağımsız review ve CI kanıtı |
 | [**`labs/video-tracking-workshop.md`**](labs/video-tracking-workshop.md) · [English](labs/video-tracking-workshop.en.md) | `ise-lab-handbook` | Ek atölye | Video takibi, mimari değişiklik, test ve PR kanıtı |
 

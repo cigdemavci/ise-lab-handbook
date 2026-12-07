@@ -14,6 +14,8 @@
 
 ## Hands-on labs
 
+- [Capability-Based Agent Design & Skill Matrix Tutorial (English)](docs/capability-based-agent-design-tutorial.en.md) · [Turkish](docs/capability-based-agent-design-tutorial.md)
+
 - [Portable Agent Skills & Cross-Model Assurance Tutorial (English)](docs/portable-agent-skills-tutorial.en.md) · [Turkish](docs/portable-agent-skills-tutorial.md)
 
 - [Five-week lab pack (Turkish)](labs/README.md)

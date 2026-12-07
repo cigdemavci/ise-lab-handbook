@@ -89,3 +89,7 @@ Official references: [Antigravity Skills](https://antigravity.google/docs/ide/sk
 - A brief agent-free oral defense explaining one finding and one test.
 
 Use synthetic or explicitly approved material only. Do not transmit credentials, confidential institutional information or patent-sensitive artifacts. This tutorial is a proposed training scaffold; cross-platform execution and runtime enforcement have not been validated.
+
+## Next tutorial
+
+[Capability-Based Agent Design & Skill Matrix](capability-based-agent-design-tutorial.en.md): design roles and permissions from required capabilities, rotate models and plan continuous assurance.
