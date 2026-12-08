@@ -67,22 +67,25 @@ flowchart LR
 | [**Human-on-the-Loop Workflow Tutorial**](docs/human-on-the-loop-tutorial.md) · [English](docs/human-on-the-loop-tutorial.en.md) | `ise-lab-handbook` | Ek tutorial | Ajanın otonom birleştirdiği, insanın sınır koyup izlediği iş akışı: A/B/C değişiklik sınıfları, veto penceresi, örneklem denetimi, tetikleyiciler ve alıştırma |
 | [**`labs/video-tracking-workshop.md`**](labs/video-tracking-workshop.md) · [English](labs/video-tracking-workshop.en.md) | `ise-lab-handbook` | Ek atölye | Video takibi, mimari değişiklik, test ve PR kanıtı |
 
-| [**AI-Native Test Engineering — Reference Guide v2.0 (PDF, EN)**](https://drive.google.com/file/d/14g4U__8PR5kE4HX9mAblOFahO_jCgJAv/view) | `ise-lab-handbook` (case study) / Google Drive (PDF) | Ek kılavuz | AI-native test yaşam döngüsü, bağımsız test oracle'ları, agentic testing, kalite kapıları ve [Video Object Tracking uygulaması](https://github.com/cigdemavci/ise-lab-handbook/tree/267afd19fe9a5b7e64802f3f68584d920b928491/labs/video-tracking); araştırma taslağı; [v2.1 inceleme ve düzeltme durumu](#ai-native-test-engineering--inceleme-durumu). |
+| [**AI-Native Test Engineering — Reference Guide v2.1 (PDF, EN)**](https://drive.google.com/file/d/1t8LEGllnkeiZJuvrgZ4U5RoLkG-GSLWr/view) | `ise-lab-handbook` (case study) / Google Drive (PDF) | Ek kılavuz | AI-native test yaşam döngüsü, bağımsız test oracle'ları, agentic testing, kalite kapıları ve [Video Object Tracking uygulaması](https://github.com/cigdemavci/ise-lab-handbook/tree/267afd19fe9a5b7e64802f3f68584d920b928491/labs/video-tracking); araştırma taslağı; [v2.1 inceleme ve düzeltme durumu](#ai-native-test-engineering--inceleme-durumu). |
 
 
 ### AI-Native Test Engineering — İnceleme Durumu
 
-**2026-12-08 — v2.0 review / v2.1 pending.** Kaynak kodu, mevcut dokuz test ve İngilizce workshop belgesi [sabitlenmiş commit](https://github.com/cigdemavci/ise-lab-handbook/tree/267afd19fe9a5b7e64802f3f68584d920b928491/labs/video-tracking) üzerinden yeniden incelendi. Aşağıdaki kayıt tamamlanmış bir revizyon veya deneysel doğrulama değildir.
+**2026-12-08 — v2.1 yayımlandı (Research Draft).** [İngilizce PDF v2.1](https://drive.google.com/file/d/1t8LEGllnkeiZJuvrgZ4U5RoLkG-GSLWr/view) · [Arşiv v2.0](https://drive.google.com/file/d/14g4U__8PR5kE4HX9mAblOFahO_jCgJAv/view) · [Sabitlenmiş kaynak](https://github.com/cigdemavci/ise-lab-handbook/tree/267afd19fe9a5b7e64802f3f68584d920b928491/labs/video-tracking).
 
-| Bulgu | Durum / sonraki düzeltme |
-| :--- | :--- |
-| AC01 / AC06 ve mutant eşleşmeleri | Açık; eksik testler eklenmeli, mutant sonuçları yürütme ile doğrulanmalı. |
-| AC03 | Açık; boş koleksiyon kontrolü dönüş tipinden bağımsız olmalı. |
-| AC05 | Açık; sözleşme olay sırası tanımlamıyorsa sırasız karşılaştırma kullanılmalı. |
-| AC10 | Workshop'ta 36 olay referans çalıştırma sonucu olarak kayıtlı; bağımsız oracle için nesne/kare başına olay sözleşmesi açıkça tanımlanmalı. |
-| Diğer review bulguları | AC09, sürüm altbilgileri, bağımsız doküman dili, ISTQB ve kaynakça, Python/Windows/erişim, mutation araçları, ATP-04 ve eğitim modülleri eşlemesi: açık. |
+| Review | Uygulanan doküman değişikliği | Kanıt / açık durum |
+| :--- | :--- | :--- |
+| REV-01 | AC01 ve AC06 test kodları eklendi; mutant eşlemesi düzeltildi. | Test ve mutant çalıştırmaları bekliyor. |
+| REV-02/03 | AC05 sırasız karşılaştırma; AC03 tipten bağımsız boşluk kontrolü. | Kod sözdizimi kontrolü yapıldı; runtime bekliyor. |
+| REV-04/13 | AC10 olay sayısı sözleşmesi ve AC09 kare/ID kriterleri açıklaştırıldı. | Önerilen AC'ler; maintainer onayı bekliyor. |
+| REV-05/06 | Sürüm ve altbilgiler v2.1; sohbet kalıntıları çıkarıldı. | PDF revize edildi. |
+| REV-07 | ISTQB v2.0 resmi açıklamasına göre CT-AI kapsamı netleştirildi; v1.0 ayrımı belirtildi. | [Resmi açıklama](https://istqb.org/help/ct-ai-v2/). |
+| REV-08/09 | Seçilmiş yayınların künye ve DOI'leri, Meta ve ASE oracle bulguları kontrol edildi. | ChatUniTest, Sakura ve bazı 2026 yayınlarının tam künye doğrulaması açık. |
+| REV-10/11/12/14 | Python 3.12, Windows ortamı, erişim, Python mutation araçları, ATP-04 ve 8 saatlik lab eşlemesi eklendi. | Doküman düzeyinde uygulandı. |
 
-**Kanıt sınırı:** Yeni testler ve mutantlar çalıştırılmadı; v2.1 PDF henüz yayımlanmadı. Mevcut v2.0 PDF bağlantısı geçerlidir. Kaynak kodu değiştirilmedi. Ayrı review ve çözüm matrisi henüz oluşturulmadı.
+**Kanıt sınırı:** Yeni test dosyası sözdizimi kontrolünden geçirildi; repository üzerinde test veya mutasyon çalıştırılmadı. Kaynak kodu değiştirilmedi. Deneysel sonuç ve tam akademik doğrulama iddiası yoktur.
+
 
 ---
 
