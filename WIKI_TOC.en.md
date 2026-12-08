@@ -127,3 +127,8 @@
 - [W38 — Validation bottleneck](docs/ai-native/w38-validation-bottleneck.en.md)
 - [W39 — Standardized agent telemetry](docs/ai-native/w39-telemetry.en.md)
 - [W40 — Continuous agent improvement](docs/ai-native/w40-improvement.en.md)
+
+
+## Visual pattern catalogue
+
+[54-pattern catalogue / Örüntü kataloğu (incremental publication)](docs/patterns/README.md)

@@ -205,3 +205,8 @@ flowchart LR
 - [W38 — Doğrulama darboğazı](docs/ai-native/w38-validation-bottleneck.md)
 - [W39 — Standartlaştırılmış ajan telemetrisi](docs/ai-native/w39-telemetry.md)
 - [W40 — Sürekli ajan iyileştirme](docs/ai-native/w40-improvement.md)
+
+
+## Görsel örüntü kataloğu
+
+[54-pattern catalogue / Örüntü kataloğu (incremental publication)](docs/patterns/README.md)
