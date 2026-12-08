@@ -11,3 +11,9 @@ Educational logical diagrams; not verified deployment or isolation. / Eğitim am
 - [DP-03 — Plan and Execute](DP-03.md): Planı doğrula, yürüt ve yeniden planlamayı sınırla.
 - [DP-04 — Task Decomposition](DP-04.md): Görevi bağımlılıkları belirli alt görevlere ayır.
 - [DP-05 — Prompt Chaining](DP-05.md): Sabit aşamalar arasında şema doğrulaması yap.
+
+- [DP-06 — Routing](DP-06.md): İsteği uzmanlığa göre yönlendir; belirsizlikte güvenli alternatife geç.
+- [DP-07 — Parallelization](DP-07.md): Bağımsız işleri paralel yürüt, sonuçları birleştir.
+- [DP-08 — Orchestrator–Workers](DP-08.md): Koordinatör dinamik olarak uzman görevlerini seçer.
+- [DP-09 — Handoff](DP-09.md): Sorumluluğu doğrulanmış sözleşmeyle devret.
+- [DP-10 — Group Chat](DP-10.md): Ortak konuşmayı moderatör ve sonlanma kurallarıyla yönet.
