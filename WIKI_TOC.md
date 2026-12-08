@@ -67,6 +67,8 @@ flowchart LR
 | [**Human-on-the-Loop Workflow Tutorial**](docs/human-on-the-loop-tutorial.md) · [English](docs/human-on-the-loop-tutorial.en.md) | `ise-lab-handbook` | Ek tutorial | Ajanın otonom birleştirdiği, insanın sınır koyup izlediği iş akışı: A/B/C değişiklik sınıfları, veto penceresi, örneklem denetimi, tetikleyiciler ve alıştırma |
 | [**`labs/video-tracking-workshop.md`**](labs/video-tracking-workshop.md) · [English](labs/video-tracking-workshop.en.md) | `ise-lab-handbook` | Ek atölye | Video takibi, mimari değişiklik, test ve PR kanıtı |
 
+| [**AI-Native Test Engineering — Reference Guide v2.0 (PDF, EN)**](https://drive.google.com/file/d/14g4U__8PR5kE4HX9mAblOFahO_jCgJAv/view) | `ise-lab-handbook` (case study) / Google Drive (PDF) | Ek kılavuz | AI-native test yaşam döngüsü, bağımsız test oracle'ları, agentic testing, kalite kapıları ve [Video Object Tracking uygulaması](https://github.com/cigdemavci/ise-lab-handbook/tree/267afd19fe9a5b7e64802f3f68584d920b928491/labs/video-tracking); araştırma taslağı, önerilen yeni testler henüz çalıştırılmadı. |
+
 ---
 
 ## 3. Değerlendirme ve Yetkinlik Rubrikleri
