@@ -7,6 +7,7 @@
 - [Student Handbook (English)](README.en.md)
 - [Student quick-start card (Turkish)](docs/student-quickstart.md)
 - [Video Tracking Workshop (English)](labs/video-tracking-workshop.en.md)
+- [Video Tracking — Quality Model and Test Justifications (English)](labs/video-tracking-quality-model.en.md)
 - [Agent-Assisted SDLC v3.4 — assigned workshop readings (English)](docs/video-tracking-sdlc-readings.en.md)
 - [Runnable workshop starter](labs/video-tracking/)
 - [Lab profile (English)](https://github.com/cigdemavci/cigdemavci/blob/main/README.en.md)

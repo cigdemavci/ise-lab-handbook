@@ -66,6 +66,7 @@ flowchart LR
 | [**Portable Agent Skills & Cross-Model Assurance Tutorial**](docs/portable-agent-skills-tutorial.md) · [English](docs/portable-agent-skills-tutorial.en.md) | `ise-lab-handbook` | Ek tutorial | Git tabanlı ortak skill, üç platforma uyarlama, bağımsız review ve CI kanıtı |
 | [**Human-on-the-Loop Workflow Tutorial**](docs/human-on-the-loop-tutorial.md) · [English](docs/human-on-the-loop-tutorial.en.md) | `ise-lab-handbook` | Ek tutorial | Ajanın otonom birleştirdiği, insanın sınır koyup izlediği iş akışı: A/B/C değişiklik sınıfları, veto penceresi, örneklem denetimi, tetikleyiciler ve alıştırma |
 | [**`labs/video-tracking-workshop.md`**](labs/video-tracking-workshop.md) · [English](labs/video-tracking-workshop.en.md) | `ise-lab-handbook` | Ek atölye | Video takibi, mimari değişiklik, test ve PR kanıtı |
+| [**`labs/video-tracking-quality-model.md`**](labs/video-tracking-quality-model.md) · [English](labs/video-tracking-quality-model.en.md) | `ise-lab-handbook` | Ek atölye | ISO/IEC 25010 tabanlı kalite modeli, gereksinim → test → kanıt gerekçeleri ve el ile mutasyon analizi |
 
 ---
 

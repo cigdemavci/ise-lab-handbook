@@ -40,9 +40,11 @@ Open each MP4 with OpenCV and count the decoded frames. Check the frame numbers,
 
 ## Connect the architecture patterns to the code
 
+The [Quality Model and Test Justifications](video-tracking-quality-model.en.md) and the test docstrings state, for each test, the quality requirement it supports, its oracle, and what it does not prove.
+
 | Pattern | Where to look | What the test checks |
 | --- | --- | --- |
-| Strategy | `TrackingFacade.change_algorithm` switches between Canny and Sobel. | `test_p1_003_switch_preserves_tracks` checks that the track IDs survive the switch. |
+| Strategy | `TrackingFacade.change_algorithm` switches between Canny and Sobel. | `test_p1_002_both_strategies_detect_three_objects` checks that both strategies find the scene. `test_p1_003_switch_preserves_tracks` checks that track IDs survive the call to switch. It does not show that the switch took effect: the test still passes if the call is ignored ([quality model](video-tracking-quality-model.en.md#5-open-findings-awaiting-a-human-decision), M07). |
 | Flyweight | `DescriptorPool.get` reuses one descriptor for a given fruit type. | `test_p2_001_flyweight_identity` checks sharing for the same type and distinct objects across types. |
 | Observer | `EventBus.publish` notifies registered callbacks. `TrackingFacade.unsubscribe` removes a callback. | `test_p3_002_unsubscribe_stops_delivery` checks delivery before removal and no further delivery after removal. |
 

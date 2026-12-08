@@ -42,9 +42,11 @@ Her MP4’ü OpenCV ile geri okuyup kareleri sayın. JSONL olaylarının kare nu
 
 ## Kodla final başlıklarını eşleştirin
 
+Her testin hangi kalite gereksinimini desteklediği, oracle'ı ve neyi kanıtlamadığı [Kalite Modeli ve Test Gerekçeleri](video-tracking-quality-model.md) belgesinde ve test docstring'lerinde yazılıdır.
+
 | Kavram | Kodda nerede? | Testte neye bakmalı? |
 | --- | --- | --- |
-| **Strategy** | `TrackingFacade.change_algorithm`, Canny ile Sobel arasında seçim yapar. | `test_p1_003_switch_preserves_tracks` algoritma değişse de iz kimliklerinin korunduğunu kontrol eder. |
+| **Strategy** | `TrackingFacade.change_algorithm`, Canny ile Sobel arasında seçim yapar. | `test_p1_002_both_strategies_detect_three_objects` iki stratejinin de sahneyi bulduğunu kontrol eder. `test_p1_003_switch_preserves_tracks`, değişim çağrısından sonra iz kimliklerinin korunduğunu kontrol eder. Değişimin gerçekten uygulandığını kanıtlamaz: çağrı yok sayılsa da geçer ([kalite modeli](video-tracking-quality-model.md#5-açık-bulgular-ve-insan-kararı-bekleyen-konular), M07). |
 | **Flyweight** | `DescriptorPool.get`, aynı meyve türü için aynı tanımlayıcıyı döndürür. | `test_p2_001_flyweight_identity`, aynı türün nesneyi paylaştığını ve farklı türlerin paylaşmadığını kontrol eder. |
 | **Observer** | `EventBus.publish` abonelere bildirim yapar. `TrackingFacade.unsubscribe` aboneliği kaldırır. | `test_p3_002_unsubscribe_stops_delivery`, abonelik kaldırılmadan önce olay geldiğini ve sonrasında gelmediğini kontrol eder. |
 
