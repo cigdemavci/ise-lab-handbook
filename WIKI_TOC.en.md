@@ -2,7 +2,11 @@
 
 [Turkish master index](WIKI_TOC.md)
 
+> **Educational scope:** Lab materials are illustrative educational and research examples, not declarations of industrial conformity or production readiness. [From Education to Industry — Standards and Open Guidance](docs/industry-guidance.en.md) · [Turkish](docs/industry-guidance.md).
+
 ## Student onboarding and workshop
+
+- [From Education to Industry — Software Engineering, AI-Native SDLC and Assurance Guidance (English)](docs/industry-guidance.en.md) · [Turkish](docs/industry-guidance.md)
 
 - [Student Handbook (English)](README.en.md)
 - [Student quick-start card (Turkish)](docs/student-quickstart.md)
