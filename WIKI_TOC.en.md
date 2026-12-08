@@ -20,6 +20,8 @@
 
 - [Portable Agent Skills & Cross-Model Assurance Tutorial (English)](docs/portable-agent-skills-tutorial.en.md) · [Turkish](docs/portable-agent-skills-tutorial.md)
 
+- [Human-on-the-Loop Workflow Tutorial (English)](docs/human-on-the-loop-tutorial.en.md) · [Turkish](docs/human-on-the-loop-tutorial.md)
+
 - [Five-week lab pack (Turkish)](labs/README.md)
 - [Lab 1 — Prompt injection (Turkish)](labs/lab-01-prompt-injection.md)
 - [Lab 2 — Test integrity (Turkish)](labs/lab-02-test-manipulation.md)
@@ -56,3 +58,13 @@
 - [Agent-Assisted SDLC Assurance](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/)
 - [Intelligent Software Engineering Infrastructure](https://cigdemavci.github.io/ise-infrastructure-demo/)
 - [Research Lab illustrative demonstrations](https://cigdemavci.github.io/research-lab-demo/)
+
+## Agentic pattern library
+
+- [Agentic Pattern Library — repository](https://github.com/cigdemavci/agentic-pattern-library)
+- [Pattern index (54 entries)](https://github.com/cigdemavci/agentic-pattern-library/blob/main/CATALOGUE.md)
+- [Assurance model L0–L4 (Turkish)](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/assurance-model.md)
+- [Human-on-the-loop workflow definition (Turkish)](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/process/human-on-the-loop.md)
+- [Autonomy policy `autonomy.json`](https://github.com/cigdemavci/agentic-pattern-library/blob/main/policy/autonomy.json)
+- [Roadmap (Turkish)](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/roadmap.md)
+- [Human-on-the-Loop Workflow Tutorial (English)](docs/human-on-the-loop-tutorial.en.md) · [Turkish](docs/human-on-the-loop-tutorial.md)
