@@ -34,4 +34,17 @@ Append-only record of agent work in this repository. Each entry: date, request, 
 - **Verification:** see the commit message; video-tracking tests and `hand_mutants.py` rerun; template suite rerun after its companion change.
 - **Reversal:** DEC-06 reverses my earlier proposal to split the video tracking tests into `tests/unit` and `tests/negative`.
 - **Not done:** no critical test written (student's work under DEC-01); no independent cross-family review (D4 open); industry sources are mostly vendor blogs and preprints.
-- **Human decision pending:** approve or change DEC-01..07; approve the template ruleset change to `pull_request`.
+- **Human decision pending:** see the single list in [the decision record, Section 6](../decisions/lab-rules-v2.md#6-bekleyen-insan-kararları) (not copied here, to avoid drift).
+
+## LOG-0003 — Process clean-up after a waste review
+
+- **Date:** 2026-12-08
+- **Request:** Identify inefficiencies and reduce waste; then "hallet" (apply the four proposed fixes).
+- **Risk:** Low (docs) and High for `AGENTS.md` / `docs/decisions/` (proposal only; nothing merged).
+- **Branch:** `claude/lab-rules-v2`.
+- **Done:**
+  - Read AI-Native Test Engineering v2.1 §13–§16 in full and rewrote quality model §7 (TR/EN). Corrections: AC definitions are in §14, not §13; AC01–AC05 belong to risk R2 (AC01/AC02 were wrongly tagged R1); AC07 and AC09 are now mapped; AC09 does **not** close finding 1 (M07), because it checks ID retention, not that the switch took effect.
+  - Made decision record Section 6 the single list of pending human decisions; LOG-0002 and the Drive to-do list link to it instead of copying it.
+  - Added `AGENTS.en.md` so the handbook's own TR/EN rule applies to its agent rules.
+  - Drive: the v2 to-do list is the single live copy (the user had already filed it in a folder); v1 is kept as the previous version.
+- **Verification:** relative links and anchors in touched files checked; video-tracking tests and hand mutants unchanged (docs only).

@@ -3,9 +3,9 @@
 [English version](lab-rules-v2.en.md) · [Ana İçindekiler Dizini](../../WIKI_TOC.md) · [Değişiklik günlüğü](../../CHANGELOG.md)
 
 - **Tarih:** 2026-12-08
-- **Durum:** Önerildi. İnsan onayı ve birleştirme bekliyor (dal `claude/lab-rules-v2`).
+- **Durum:** Önerildi. İnsan onayı ve birleştirme bekliyor (dal `claude/lab-rules-v2`). Bekleyen kararların tek listesi: [§6](#6-bekleyen-insan-kararları).
 - **Önceki sürüm:** `archive/v1.0` dalı (`main` @ `c2106b2`). `ise-project-template` için önceki sürüm `v1.1` etiketidir.
-- **Karar sahibi:** Lab sorumlusu (Dr. Çiğdem Avcı). Bu kayıt bir agent (Claude) tarafından hazırlandı. Aynı model ailesinden bağımsız inceleme yapılmadı (D4 açık).
+- **Karar sahibi:** Lab sorumlusu (Dr. Çiğdem Avcı). Bu kayıt bir agent (Claude) tarafından hazırlandı. Farklı model ailesinden bağımsız inceleme yapılmadı (D4 açık).
 
 ## 1. Sorun
 
@@ -187,3 +187,16 @@ Aday testler depoya **eklenmedi**. DEC-01'e göre bunlar kritik testler olduğu 
 - Sayısal bulgular (örn. %80,2, %41,2) arama özetlerinden alındı; makalelerin tam metni okunmadı.
 - DO-178C'deki bağımsızlık sayıları kaynaklar arasında farklıdır, bu yüzden sayı verilmedi.
 - GitHub'ın Mayıs 2026'daki bypass değişikliğinin içeriği doğrulanamadı.
+
+## 6. Bekleyen insan kararları
+
+Bu liste, Lab Kuralları v2 ve video tracking için bekleyen kararların **tek kaynağıdır**. Agent kaydı (LOG-0002) ve Drive'daki yapılacaklar listesi buraya bağlanır, kopyalamaz. Bir karar verildiğinde yalnızca bu bölüm güncellenir.
+
+| # | Karar | Sahibi | Durum |
+| --- | --- | --- | --- |
+| K1 | DEC-01..07'yi onayla veya değiştir; `ise-lab-handbook` ve `ise-project-template` içindeki `claude/lab-rules-v2` dallarını birleştir (şablonda ADR-004 için CODEOWNERS onayı) | Lab sorumlusu | Açık |
+| K2 | GitHub'daki gerçek ruleset'te bypass modunu `pull_request` yap (Settings → Rules → Rulesets → Bypass list) | Depo yöneticisi | Açık |
+| K3 | Kararları farklı model ailesinden bir araçla bağımsız incelet (D4) | Lab sorumlusu | Açık |
+| K4 | Şablonda `bypass_mode` alanını kilitleyen testi yaz (kontrol düzlemi, insan yazar) | Danışman | Açık |
+| K5 | Video tracking açık bulguları 1–7: [kalite modeli §5](../../labs/video-tracking-quality-model.md#5-açık-bulgular-ve-insan-kararı-bekleyen-konular). Kritik testler (AC01–AC09) öğrenci tarafından yazılır; AC09 bulgu 1'i (M07) kapatmaz, ek assert gerekir ([§7](../../labs/video-tracking-quality-model.md#7-ai-native-test-mühendisliği-v21-kabul-kriterleriyle-eşleme-lab-kuralları-v2)) | Lab sorumlusu / öğrenci | Açık |
+| K6 | Video tracking'i Python 3.12'de doğrula; kod kapsamını ölçüp ayrı raporla | Öğrenci | Açık |

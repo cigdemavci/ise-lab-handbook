@@ -3,7 +3,7 @@
 [Türkçe sürüm](lab-rules-v2.md) · [English index](../../WIKI_TOC.en.md) · [Changelog](../../CHANGELOG.md)
 
 - **Date:** 2026-12-08
-- **Status:** Proposed. Awaiting human approval and merge (branch `claude/lab-rules-v2`).
+- **Status:** Proposed. Awaiting human approval and merge (branch `claude/lab-rules-v2`). The single list of pending decisions is in the [Turkish record, Section 6](lab-rules-v2.md#6-bekleyen-insan-kararları).
 - **Previous version:** branch `archive/v1.0` (`main` @ `c2106b2`). For `ise-project-template`, the previous version is tag `v1.1`.
 - **Decision owner:** the lab lead (Dr. Çiğdem Avcı). This record was prepared by an agent (Claude). It has had no independent review from a different model family (D4 open).
 

@@ -108,18 +108,19 @@ Taslaktaki ilkeye göre üç ölçü birbirinin yerine geçmez:
 
 ## 7. AI-Native Test Mühendisliği v2.1 kabul kriterleriyle eşleme (Lab Kuralları v2)
 
-[Lab Kuralları v2](../docs/decisions/lab-rules-v2.md) DEC-01'e göre AC01–AC09 **kritiktir** (R1, R2, R3, R5 Yüksek öncelik): bu testleri öğrenci yazar, agent yalnızca önerir. AC10 (export, R4 Orta) ve sıfır kare görevi kritik değildir; agent yazabilir.
+[Lab Kuralları v2](../docs/decisions/lab-rules-v2.md) DEC-01'e göre AC01–AC09 **kritiktir** (bağlı oldukları R1, R2, R3 riskleri v2.1 §13.3'te Yüksek öncelikli): bu testleri öğrenci yazar, agent yalnızca önerir. AC10 (export, R4 Orta) ve sıfır kare görevi kritik değildir; agent yazabilir. AC tanımları v2.1 §14'ten alınmıştır.
 
-| v2.1 AC | Kontrol ettiği | İlgili QR | Hangi açık bulguyu kapatır |
+| v2.1 AC / risk | Kontrol ettiği | İlgili QR | Açık bulguya etkisi |
 | --- | --- | --- | --- |
-| AC01 | Tek karelik kayıptan sonra aynı ID ile dönüş | QR-F3, QR-R1 | — (mevcut `p2_003` ile örtüşür) |
-| AC02 | Süresi dolan iz silinir; geri gelen nesne yeni ID alır | QR-P2, QR-R1 | Bulgu 3 (M11) |
-| AC03 | Üç kare kayıp sonrası davranış | QR-F3, QR-R1 | — |
-| AC04 | Eşik yarıçapı dahil (sınır değer) | QR-R2 | Bulgu 2 (kısmen) |
-| AC05 | Yarıçap dışındaki tespit eski ID'yi almaz | QR-R2 | Bulgu 2 (M01) |
-| AC06 | Farklı sınıflar birbirinin ID'sini almaz | QR-F2 | — |
-| AC08 | Boş karede tespit yok | QR-F1 | — |
-| AC07, AC09 | v2.1 §13'teki tanımlarına bakın | QR-M1 (AC09) | — |
-| AC10 | Export şeması | QR-C1 | — |
+| AC01 / R2 | `max_missed=1`, bir boş kare: `lost`, sonra aynı ID ile `recovered` | QR-F3, QR-R1 | Yok (`p2_003` ile örtüşür) |
+| AC02 / R2 | İki boş kare: `lost`, `removed`; geri gelen nesne yeni ID alır | QR-P2, QR-R1 | Bulgu 3'ü kapatır (M11'i yakalar) |
+| AC03 / R2 | `max_missed=3`, tam üç kayıp kare: aynı ID, `lost` bir kez | QR-F3, QR-R1 | Yok |
+| AC04 / R2 | Tam 25 piksel yer değiştirme: aynı ID, `moved` | QR-R2 | Bulgu 2'nin sınır değeri |
+| AC05 / R2 | 26 piksel yer değiştirme: yeni ID, eski iz `lost` | QR-R2 | Bulgu 2'yi kapatır (M01'i yakalar) |
+| AC06 / R1 | Aynı koordinatta farklı meyve: yeni ID | QR-F2 | Yok |
+| AC07 / R1 | Eşit uzaklıkta aynı sınıftan iki aday: mevcut kod düşük ID'yi seçer | QR-F2 | `p2_003`'te kanıtlanmayan belirsiz eşleştirme durumunu gözlemler; belirsizlik sinyali yeni bir sözleşme gerektirir |
+| AC08 / R3 | Tamamen siyah kare, iki strateji: tespit yok | QR-F1 | Yok |
+| AC09 / R1 | Kare 3'te Canny → Sobel: kare 0–5'te ID 1, 2, 3 doğru nesnelerde | QR-F2, QR-M1 (kısmen) | **Bulgu 1'i kapatmaz.** Geçişin gerçekten uygulandığını değil, ID'lerin korunduğunu kontrol eder (M07 yine hayatta kalır) |
+| AC10 / R4 | 12 kare export: 12 kare, 36 olay, kare 0 `created`, 1–11 `moved` | QR-C1, QR-F4 | Kısmen (yalnızca 12 kare; M14 için `frames ≠ 12` gerekir) |
 
-**Lab içi ölçüm (karar kaydı §4):** v2.1'deki 7 aday test geçici bir kopyada çalıştırıldı: 16/16 test geçti ve el ile mutant seti **9/15'ten 11/15'e** çıktı (AC05 → M01, AC02 → M11). Kalanlar M07, M09, M13, M14. Aday testler bu depoya **eklenmedi**: kritik oldukları için öğrenci yazar. Bölüm 4'teki 9/15 sonucu depodaki durumu gösterir.
+**Lab içi ölçüm (karar kaydı §4):** v2.1 §16'daki 7 aday test (AC01–AC06, AC08) geçici bir kopyada çalıştırıldı: 16/16 test geçti ve el ile mutant seti **9/15'ten 11/15'e** çıktı (AC05 → M01, AC02 → M11). Kalanlar M07, M09, M13, M14. Aday testler bu depoya **eklenmedi**: kritik oldukları için öğrenci yazar. Bölüm 4'teki 9/15 sonucu depodaki durumu gösterir.
