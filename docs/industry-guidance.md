@@ -1,6 +1,6 @@
 # Eğitimden Endüstriye — Yazılım Mühendisliği, AI-Native SDLC ve Güvence Rehberi
 
-[Wiki ana dizini](../WIKI_TOC.md) · [Öğrenci rehberi](../README.md) · [Lab paketi](../labs/README.md)
+[English version](industry-guidance.en.md) · [Wiki ana dizini](../WIKI_TOC.md) · [Öğrenci rehberi](../README.md) · [Lab paketi](../labs/README.md)
 
 **Statü:** Eğitsel yönlendirme sayfası · 8 Aralık 2026
 
