@@ -54,14 +54,10 @@
 
 ## Research protocols
 
-- [Appendix H experiment protocol](https://github.com/cigdemavci/ise-project-template/blob/main/experiments/appendix_h/protocol.md)
-- [EGS-CC procedure verification protocol](https://github.com/cigdemavci/ise-project-template/blob/main/experiments/egs_cc_procedures/protocol.md)
 
 ## Live demonstrations
 
 - [Agent-Assisted SDLC Assurance](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/)
-- [Intelligent Software Engineering Infrastructure](https://cigdemavci.github.io/ise-infrastructure-demo/)
-- [Research Lab illustrative demonstrations](https://cigdemavci.github.io/research-lab-demo/)
 
 ## Agentic pattern library
 
@@ -72,3 +68,62 @@
 - [Autonomy policy `autonomy.json`](https://github.com/cigdemavci/agentic-pattern-library/blob/main/policy/autonomy.json)
 - [Roadmap (Turkish)](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/roadmap.md)
 - [Human-on-the-Loop Workflow Tutorial (English)](docs/human-on-the-loop-tutorial.en.md) · [Turkish](docs/human-on-the-loop-tutorial.md)
+
+
+# AI-native engineering knowledge base
+
+
+## Engineering foundations and infrastructure
+
+- [W01 — AI-native development paradigms](docs/ai-native/w01-paradigms.en.md)
+- [W02 — Harness engineering](docs/ai-native/w02-harness.en.md)
+- [W03 — Context engineering](docs/ai-native/w03-context.en.md)
+- [W04 — Specification-driven development](docs/ai-native/w04-specification.en.md)
+- [W05 — Agent-readable repositories](docs/ai-native/w05-repository.en.md)
+- [W06 — Long-running agents](docs/ai-native/w06-long-running.en.md)
+- [W07 — Executable architecture constraints](docs/ai-native/w07-architecture-constraints.en.md)
+- [W08 — Continuous documentation](docs/ai-native/w08-documentation.en.md)
+- [W09 — AI-native platform engineering](docs/ai-native/w09-platform.en.md)
+- [W10 — Legacy modernization](docs/ai-native/w10-legacy.en.md)
+
+## Testing and assurance
+
+- [W11 — Eval-driven development](docs/ai-native/w11-eval-driven.en.md)
+- [W12 — Benchmark engineering](docs/ai-native/w12-benchmark.en.md)
+- [W13 — Independent oracle engineering](docs/ai-native/w13-oracle.en.md)
+- [W14 — Stochastic regression](docs/ai-native/w14-stochastic.en.md)
+- [W15 — Verification of the verifier](docs/ai-native/w15-verifier.en.md)
+- [W16 — Risk-adaptive quality gates](docs/ai-native/w16-quality-gates.en.md)
+- [W17 — AI-native software metrics](docs/ai-native/w17-metrics.en.md)
+- [W18 — Repository-level evaluation](docs/ai-native/w18-repo-eval.en.md)
+
+## Security and operations
+
+- [W19 — Secure execution environments](docs/ai-native/w19-sandbox.en.md)
+- [W20 — Tool and skill supply-chain security](docs/ai-native/w20-supply-chain.en.md)
+- [W21 — Agent identity and capabilities](docs/ai-native/w21-identity.en.md)
+- [W22 — Context integrity and memory governance](docs/ai-native/w22-memory.en.md)
+- [W23 — Local AI and data sovereignty](docs/ai-native/w23-local-ai.en.md)
+- [W24 — Agent observability and incidents](docs/ai-native/w24-observability.en.md)
+- [W25 — Agent resource engineering](docs/ai-native/w25-finops.en.md)
+- [W26 — Autonomy and recovery](docs/ai-native/w26-recovery.en.md)
+
+## Human skills and organization
+
+- [W27 — Engineering roles](docs/ai-native/w27-roles.en.md)
+- [W28 — Human-agent task allocation](docs/ai-native/w28-task-allocation.en.md)
+- [W29 — Cognitive debt and skill formation](docs/ai-native/w29-cognitive-debt.en.md)
+- [W30 — AI-assisted learning](docs/ai-native/w30-learning.en.md)
+- [W31 — AI-native code review](docs/ai-native/w31-review.en.md)
+- [W32 — Forward-deployed engineering](docs/ai-native/w32-forward-deployed.en.md)
+- [W33 — Organizational AI readiness](docs/ai-native/w33-readiness.en.md)
+
+## Industry-inspired practices
+
+- [W34 — Thin orchestrator](docs/ai-native/w34-thin-orchestrator.en.md)
+- [W35 — Tribal knowledge engineering](docs/ai-native/w35-tribal-knowledge.en.md)
+- [W36 — Organizational knowledge systems](docs/ai-native/w36-second-brain.en.md)
+- [W37 — Agent-first product development](docs/ai-native/w37-agent-first.en.md)
+- [W38 — Validation bottleneck](docs/ai-native/w38-validation-bottleneck.en.md)
+- [W39 — Standardized agent telemetry](docs/ai-native/w39-telemetry.en.md)
+- [W40 — Continuous agent improvement](docs/ai-native/w40-improvement.en.md)

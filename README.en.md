@@ -17,12 +17,9 @@ This handbook explains step by step how undergraduate, MSc, and PhD students in 
 | **Master Wiki & All `.md` Table of Contents** | Lab documents and role-based reading paths | [English table of contents](WIKI_TOC.en.md) · [Turkish master index](WIKI_TOC.md) |
 | **Visual Architecture, UML Diagrams & Workflows** | Ecosystem dependency graph, end-to-end Activity, Sequence, State, and Class UML diagrams (rendered natively on GitHub) | [UML & Visual Architecture](docs/visual-architecture-uml.md) |
 | **1-Page Student Quick-Start Card** | 5-minute copy-paste setup, decision table, 6 daily commands, and 60-sec pre-PR checklist | [Quick-Start Cheat Sheet](docs/student-quickstart.md) |
-| **Project Template Repo (`ise-project-template`)** | One-click assurance baseline for every student/research repo (`AGENTS.md`, `bootstrap.sh`, reusable CI, `D1–D4`, mutation, `pass^k`, App. H & EGS-CC/ECSS, 60 tests) | [View Repo](https://github.com/cigdemavci/ise-project-template) · [**Create Repo from Template**](https://github.com/cigdemavci/ise-project-template/generate) |
 | **5-Week Hands-On Lab Pack** | Ready-to-run assignments from Sections 1–5 (*Prompt Injection, Test Lock, Comprehension Debt, `pass^5` Eval, Agent-Free Debug*) | [Open Lab Pack (`labs/`)](labs/README.md) |
 | **Section 8 Competency Rubric** | 6-dimension behavioral scoring matrix + 5-minute agent-free oral defense form | [English Rubric](rubric/competency-rubric-en.md) · [Türkçe Rubrik](rubric/competency-rubric-tr.md) |
 | **SDLC Assurance Demonstrator** | Interactive Risk–Gate Matrix, `sed -i` test lock, clickable GSN/Defeater tree (`D1–D5`), `pass@k` vs `pass^k` simulator, and 5-tool comparison | [Live Demo (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) |
-| **ISE Infrastructure Demonstrator** | Live integration showcase for Explainable Architecture, Quantum Reliability, and Emotional Gossip Protocol | [Live Demo (EN)](https://cigdemavci.github.io/ise-infrastructure-demo/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/ise-infrastructure-demo/) |
-| **Research Lab Flagship Demonstrator** | Interactive simulations for ECAGP (Emotional Gossip), 6G O-RAN Explainable Cybersecurity, and ClinAssure (Medical AI Meta-Assurance) | [Live Demo](https://cigdemavci.github.io/research-lab-demo/) (`?tab=gossip`, `?tab=cyber`, `?tab=clinassure`) |
 
 ---
 
@@ -36,7 +33,6 @@ Before writing code, open these two zero-install browser demonstrators:
    - Watch how *Prompt Injection + `.env`*, *Slopsquatting*, *`sed -i` Test Manipulation*, and *MCP Rug Pull + Same-Family Critic* are intercepted.
    - Click any **`D1–D5`** defeater box in the GSN tree to see how a single open defeater immediately blocks top claim `G0`.
    - Move the `pass@k` vs `pass^k` sliders (`p = 85%, k = 5` yields `pass^k = 44.4%`).
-2. **[ISE Infrastructure Demonstrator (EN)](https://cigdemavci.github.io/ise-infrastructure-demo/?lang=en)** → Review how our three research pillars share a unified methodological layer.
 
 ---
 
@@ -173,3 +169,8 @@ Send this message to new lab members via email, Slack, WhatsApp, or course sylla
 ---
 
 **Contact:** Dr. Çiğdem Avcı · TOBB University of Economics and Technology, Department of Computer Engineering · [GitHub Profile](https://github.com/cigdemavci)
+
+
+## New bilingual educational guides
+
+[40 topics — Wiki index](WIKI_TOC.en.md)

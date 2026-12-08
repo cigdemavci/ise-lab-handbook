@@ -33,7 +33,6 @@ flowchart LR
 | **Laboratuvara yeni katılan öğrenci** | 1. [Tek Sayfalık Hızlı Başlangıç](docs/student-quickstart.md) → 2. [Tam Başlangıç Rehberi](README.md) → 3. [UML Mimari & İş Akışları](docs/visual-architecture-uml.md) |
 | **Ders / Lab ödevi yapan öğrenci** | 1. [5 Haftalık Lab Dizini](labs/README.md) → 2. İlgili haftanın labı (`labs/lab-01..05`) → 3. [Bölüm 8 Yetkinlik Rubriği](rubric/competency-rubric-tr.md) |
 | **PR açan / proje geliştiren öğrenci** | 1. [`AGENTS.md`](https://github.com/cigdemavci/ise-project-template/blob/main/AGENTS.md) → 2. [PR Şablonu](https://github.com/cigdemavci/ise-project-template/blob/main/.github/PULL_REQUEST_TEMPLATE.md) → 3. [Spec / ADR / GSN Şablonları](#4-proje-şablonu--agent-kuralları-politikalar-adr-ve-şablonlar) |
-| **Yüksek lisans / doktora araştırmacısı** | 1. [Ek H Ampirik Deney Protokolü](https://github.com/cigdemavci/ise-project-template/blob/main/experiments/appendix_h/protocol.md) → 2. [ADR-001 Mutation Eşiği](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adr/ADR-001-mutation-threshold.md) → 3. [UML Mimari & Bağımlılık Matrisi](docs/visual-architecture-uml.md) |
 | **Agent iş akışı kuran / proje sorumlusu** | 1. [Human-on-the-Loop Tutorial](docs/human-on-the-loop-tutorial.md) → 2. [HOTL İş Akışı Tanımı](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/process/human-on-the-loop.md) → 3. [Otonomi Politikası `autonomy.json`](https://github.com/cigdemavci/agentic-pattern-library/blob/main/policy/autonomy.json) |
 | **Uluslararası işbirlikçi / hakem (EN)** | 1. [English Profile](https://github.com/cigdemavci/cigdemavci/blob/main/README.en.md) → 2. [English Handbook](README.en.md) → 3. [English Competency Rubric](rubric/competency-rubric-en.md) |
 
@@ -114,9 +113,7 @@ flowchart LR
 | [**`docs/architecture/agent-sdlc-framework.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/architecture/agent-sdlc-framework.md) | `ise-project-template` | — | 7 katmanlı mimari, servis haritası, olay kataloğu, dağıtık sistem görünümü ve literatür konumlandırması |
 | [**`docs/setup-smoke-test.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/setup-smoke-test.md) | `ise-project-template` | — | Yerel hook + bağlayıcı CI kilidini doğrulayan 5 adımlı kurulum testi |
 | [**`docs/adr/ADR-001-mutation-threshold.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adr/ADR-001-mutation-threshold.md) | `ise-project-template` | CODEOWNERS · HIGH | Diff tabanlı AST mutation eşiği (`0.80`) ve gerekçe kararı (`Sn2`) |
-| [**`docs/adr/ADR-002-egs-cc-ecss-alignment.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adr/ADR-002-egs-cc-ecss-alignment.md) | `ise-project-template` | CODEOWNERS · HIGH | EGS-CC / ECSS (Kat. A–D) modüler uydu yer segmenti alan profili kararı ve literatür analizi |
 | [**`docs/policy/ecss-tailoring.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/policy/ecss-tailoring.md) | `ise-project-template` | CODEOWNERS · HIGH | ECSS Kat. A–D bileşen kritiklik uyarlama tablosu, çekirdek/uyarlama sınırı ve telekomut kuralları |
-| [**`profiles/egs-cc-ecss/AGENTS-egs-cc.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/profiles/egs-cc-ecss/AGENTS-egs-cc.md) | `ise-project-template` | CODEOWNERS · HIGH | EGS-CC katmanlı mimari, TM/TC verisi ve telekomut/operatör onayı agent kuralları |
 | [**`docs/policy/excluded-mutants.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/policy/excluded-mutants.md) | `ise-project-template` | CODEOWNERS · HIGH | İnsan onaylı eşdeğer mutant dışlama kaydı (`D2`) |
 | [**`.github/PULL_REQUEST_TEMPLATE.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/.github/PULL_REQUEST_TEMPLATE.md) | `ise-project-template` | CODEOWNERS · HIGH | Risk sınıfı, köken etiketi, anlama borcu ve Yüksek Risk GSN/Defeater (`D1–D5`) PR şablonu |
 | [**`docs/templates/spec-template.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/docs/templates/spec-template.md) | `ise-project-template` | — | Kodlama öncesi kabul kriterleri, sınır koşulları ve veri şeması sözleşme şablonu |
@@ -125,22 +122,11 @@ flowchart LR
 
 ---
 
-## 5. Araştırma ve Ampirik Deney Belgeleri
-
-| Belge | Repo | Kapsam | Açıklama |
-| :--- | :--- | :---: | :--- |
-| [**`experiments/appendix_h/protocol.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/experiments/appendix_h/protocol.md) | `ise-project-template` | Ek H (s. 28–29) | 3 kollu çapraz model ailesi doğrulama ampirik deney protokolü (Q1 yayın / tez çerçevesi) |
-| [**`experiments/egs_cc_procedures/protocol.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/experiments/egs_cc_procedures/protocol.md) | `ise-project-template` | EGS-CC · Q1 | Uydu telekomut prosedürlerinin biçimsel ön/son koşul doğrulaması 3 kollu deney protokolü + NOS3/cFS/YAMCS açık lab rehberi |
-
----
-
 ## 6. Canlı Web Demonstratör Dokümantasyonları
 
 | Belge | Repo | Canlı Web Sayfası | Açıklama |
 | :--- | :--- | :--- | :--- |
 | [**`README.md`**](https://github.com/cigdemavci/agent-sdlc-assurance-demonstrator/blob/main/README.md) | `agent-sdlc-assurance-demonstrator` | [Canlı Demo](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) | Agent Destekli SDLC Güvence Demonstrator'ı kullanım özeti (v2.9 / Ek C–H, sıfır CDN) |
-| [**`README.md`**](https://github.com/cigdemavci/ise-infrastructure-demo/blob/main/README.md) | `ise-infrastructure-demonstrator` | [Canlı Demo](https://cigdemavci.github.io/ise-infrastructure-demo/) | Explainable Architecture, Quantum Reliability ve Gossip Protocol ortak altyapı demonstratörü |
-| [**`README.md`**](https://github.com/cigdemavci/research-lab-demo/blob/main/README.md) | `research-lab-demonstrator` | [Canlı Demo](https://cigdemavci.github.io/research-lab-demo/) | ECAGP, 6G O-RAN Açıklanabilir Siber Güvenlik ve ClinAssure canlı simülatör kılavuzu (ADR-002 sıfır CDN) |
 
 ---
 
@@ -160,3 +146,62 @@ flowchart LR
 ---
 
 *Son güncelleme: 2026-12-08 · Yeni bir `.md` belgesi eklendiğinde bu `WIKI_TOC.md` dizinine ilgili kategori altından eklenmesi önerilir.*
+
+
+# AI-native mühendislik bilgi tabanı
+
+
+## Mühendislik temelleri ve altyapı
+
+- [W01 — AI-native geliştirme paradigmaları](docs/ai-native/w01-paradigms.md)
+- [W02 — Harness mühendisliği](docs/ai-native/w02-harness.md)
+- [W03 — Bağlam mühendisliği](docs/ai-native/w03-context.md)
+- [W04 — Spesifikasyon odaklı geliştirme](docs/ai-native/w04-specification.md)
+- [W05 — Ajanların okuyabileceği depolar](docs/ai-native/w05-repository.md)
+- [W06 — Uzun süre çalışan ajanlar](docs/ai-native/w06-long-running.md)
+- [W07 — Çalıştırılabilir mimari kısıtlar](docs/ai-native/w07-architecture-constraints.md)
+- [W08 — Sürekli dokümantasyon](docs/ai-native/w08-documentation.md)
+- [W09 — AI-native platform mühendisliği](docs/ai-native/w09-platform.md)
+- [W10 — Eski sistemlerin modernizasyonu](docs/ai-native/w10-legacy.md)
+
+## Test ve güvence
+
+- [W11 — Değerlendirme odaklı geliştirme](docs/ai-native/w11-eval-driven.md)
+- [W12 — Benchmark mühendisliği](docs/ai-native/w12-benchmark.md)
+- [W13 — Bağımsız oracle mühendisliği](docs/ai-native/w13-oracle.md)
+- [W14 — Stokastik regresyon](docs/ai-native/w14-stochastic.md)
+- [W15 — Doğrulayıcının doğrulanması](docs/ai-native/w15-verifier.md)
+- [W16 — Riske uyarlanabilir kalite kapıları](docs/ai-native/w16-quality-gates.md)
+- [W17 — AI-native yazılım metrikleri](docs/ai-native/w17-metrics.md)
+- [W18 — Depo düzeyinde değerlendirme](docs/ai-native/w18-repo-eval.md)
+
+## Güvenlik ve operasyon
+
+- [W19 — Güvenli yürütme ortamları](docs/ai-native/w19-sandbox.md)
+- [W20 — Araç ve skill tedarik zinciri güvenliği](docs/ai-native/w20-supply-chain.md)
+- [W21 — Ajan kimliği ve kabiliyetleri](docs/ai-native/w21-identity.md)
+- [W22 — Bağlam bütünlüğü ve bellek yönetişimi](docs/ai-native/w22-memory.md)
+- [W23 — Yerel AI ve veri egemenliği](docs/ai-native/w23-local-ai.md)
+- [W24 — Ajan gözlemlenebilirliği ve olay yönetimi](docs/ai-native/w24-observability.md)
+- [W25 — Ajan kaynak mühendisliği](docs/ai-native/w25-finops.md)
+- [W26 — Otonomi ve kurtarma](docs/ai-native/w26-recovery.md)
+
+## İnsan becerileri ve organizasyon
+
+- [W27 — Mühendislik rolleri](docs/ai-native/w27-roles.md)
+- [W28 — İnsan-ajan görev paylaşımı](docs/ai-native/w28-task-allocation.md)
+- [W29 — Bilişsel borç ve beceri gelişimi](docs/ai-native/w29-cognitive-debt.md)
+- [W30 — AI destekli öğrenme](docs/ai-native/w30-learning.md)
+- [W31 — AI-native kod inceleme](docs/ai-native/w31-review.md)
+- [W32 — Sahaya yakın mühendislik](docs/ai-native/w32-forward-deployed.md)
+- [W33 — Kurumsal AI hazırlığı](docs/ai-native/w33-readiness.md)
+
+## Endüstriden esinlenen uygulamalar
+
+- [W34 — İnce orkestratör](docs/ai-native/w34-thin-orchestrator.md)
+- [W35 — Örtük bilgi mühendisliği](docs/ai-native/w35-tribal-knowledge.md)
+- [W36 — Kurumsal bilgi sistemleri](docs/ai-native/w36-second-brain.md)
+- [W37 — Ajan öncelikli ürün geliştirme](docs/ai-native/w37-agent-first.md)
+- [W38 — Doğrulama darboğazı](docs/ai-native/w38-validation-bottleneck.md)
+- [W39 — Standartlaştırılmış ajan telemetrisi](docs/ai-native/w39-telemetry.md)
+- [W40 — Sürekli ajan iyileştirme](docs/ai-native/w40-improvement.md)

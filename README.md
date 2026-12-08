@@ -17,13 +17,10 @@ Bu rehber, laboratuvarımızdaki lisans, yüksek lisans ve doktora öğrencileri
 | **Wiki & Tüm `.md` İçindekiler Dizini** | 6 açık repodaki Markdown belgelerine tek tıkla erişim ve role göre okuma yolu | [**Master Wiki TOC (`WIKI_TOC.md`)**](WIKI_TOC.md) |
 | **Görsel Mimari, UML Diyagramları & İş Akışları** | Ekosistem bağımlılıkları, süreç akışı, Sequence, State ve Class UML diyagramları (GitHub'da doğrudan çizilir, sunuma hazır) | [UML & Mimari Görselleştirme](docs/visual-architecture-uml.md) |
 | **Tek Sayfalık Öğrenci Hızlı Başlangıç Kartı** | 5 dakikalık kurulum, karar ağacı, günlük 6 komut ve PR öncesi 60 sn kontrol listesi | [Hızlı Başlangıç Kılavuzu](docs/student-quickstart.md) |
-| **Proje Şablon Deposu (`ise-project-template`)** | Tüm yeni öğrenci/araştırma projelerinin tek tıkla başlatılacağı güvence altyapısı (`AGENTS.md`, `bootstrap.sh`, reusable CI, `D1–D4`, mutation, `pass^k`, Ek H & EGS-CC/ECSS, 60 test) | [Depoyu Aç](https://github.com/cigdemavci/ise-project-template) · [**Tek Tıkla Proje Oluştur**](https://github.com/cigdemavci/ise-project-template/generate) |
 | **5 Haftalık Uygulamalı Lab Paketi** | Kılavuz Bölüm 1–5 alıştırmalarından hazır ödev/lab modülleri (*Prompt Injection, Test Kilidi, Anlama Borcu, `pass^5` Eval, Agent'sız Debug*) | [Lab Paketini Aç (`labs/`)](labs/README.md) |
 | **Video Tracking Workshop** | Sentetik video takibi, mimari değişiklik ve test kanıtı | [Atölye kılavuzu](labs/video-tracking-workshop.md) |
 | **Bölüm 8 Davranışsal Yetkinlik Rubriği** | 6 boyutlu puanlama matrisi + 5 dakikalık agent'sız sözlü savunma protokolü | [Türkçe Rubrik](rubric/competency-rubric-tr.md) · [English Rubric](rubric/competency-rubric-en.md) |
 | **SDLC Güvence Demonstrator'ı** | Risk–Kapı matrisi, `sed -i` test kilidi, tıklanabilir GSN/Defeater ağacı (`D1–D5`), `pass@k` vs `pass^k` simülatörü ve 5 AI aracı karşılaştırması | [Canlı Demo (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) · [Live (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) |
-| **ISE Altyapı Demonstrator'ı** | Explainable Architecture, Quantum Reliability ve Emotional Gossip Protocol entegrasyon simülasyonu | [Canlı Demo (TR)](https://cigdemavci.github.io/ise-infrastructure-demo/) · [Live (EN)](https://cigdemavci.github.io/ise-infrastructure-demo/?lang=en) |
-| **Research Lab Flagship Demonstrator** | ECAGP (Duygusal Dedikodu), 6G O-RAN Açıklanabilir Siber Güvenlik ve ClinAssure (Tıbbi YZ Meta-Güvence) canlı simülasyonları | [Canlı Demo](https://cigdemavci.github.io/research-lab-demo/) (`?tab=gossip`, `?tab=cyber`, `?tab=clinassure`) |
 
 ---
 
@@ -37,7 +34,6 @@ Kod yazmaya başlamadan önce şu iki canlı sayfayı açıp etkileşimli senary
    - *Prompt Injection + `.env`*, *Slopsquatting*, *`sed -i` Test Manipülasyonu* ve *MCP Rug Pull + Aynı Aile Eleştirmen* senaryolarının neden engellendiğini izle.
    - GSN ağacındaki **`D1–D5`** kutularına tıklayıp tek bir açık defeater'ın `G0` birleştirme kararını nasıl kilitlediğini gör.
    - `pass@k` vs `pass^k` kaydırıcılarını oynat (`p = %85, k = 5` için `pass^k = %44,4`).
-2. **[ISE Altyapı Demonstrator'ı](https://cigdemavci.github.io/ise-infrastructure-demo/)** → Laboratuvarın 3 araştırma hattının ortak metodolojik akışını incele.
 
 ---
 
@@ -172,3 +168,8 @@ Laboratuvara yeni katılan öğrencilere (e-posta, Slack, WhatsApp veya ders izl
 ---
 
 **İletişim:** Dr. Çiğdem Avcı · TOBB Ekonomi ve Teknoloji Üniversitesi, Bilgisayar Mühendisliği Bölümü · [GitHub Profili](https://github.com/cigdemavci)
+
+
+## Yeni iki dilli eğitim kılavuzları
+
+[40 konu — Wiki dizini](WIKI_TOC.md)
