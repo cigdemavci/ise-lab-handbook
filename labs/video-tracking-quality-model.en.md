@@ -105,3 +105,21 @@ Following the draft, the three measures do not stand in for each other:
 | Requirements coverage | 8 full, 3 partial, 2 none, 1 open task (14 QRs) | Section 3 |
 | Code coverage | Not measured | A coverage percentage is not evidence on its own (workshop, Section 3) |
 | Assurance-evidence coverage | 9/15 hand-written mutants killed | Section 4; shows which claims lack evidence |
+
+## 7. Mapping to the AI-Native Test Engineering v2.1 acceptance criteria (Lab Rules v2)
+
+Under [Lab Rules v2](../docs/decisions/lab-rules-v2.en.md) DEC-01, AC01–AC09 are **critical** (R1, R2, R3, R5 are High priority): the student writes these tests and the agent only proposes. AC10 (export, R4 Medium) and the zero-frame task are not critical; the agent may write them.
+
+| v2.1 AC | What it checks | Related QR | Open finding it closes |
+| --- | --- | --- | --- |
+| AC01 | Return with the same ID after a one-frame loss | QR-F3, QR-R1 | — (overlaps `p2_003`) |
+| AC02 | An expired track is deleted; a returning object gets a new ID | QR-P2, QR-R1 | Finding 3 (M11) |
+| AC03 | Behaviour after three missing frames | QR-F3, QR-R1 | — |
+| AC04 | Gate radius is inclusive (boundary value) | QR-R2 | Finding 2 (in part) |
+| AC05 | A detection outside the radius does not inherit the old ID | QR-R2 | Finding 2 (M01) |
+| AC06 | Different classes do not take each other's ID | QR-F2 | — |
+| AC08 | No detection on a blank frame | QR-F1 | — |
+| AC07, AC09 | See their definitions in v2.1 §13 | QR-M1 (AC09) | — |
+| AC10 | Export schema | QR-C1 | — |
+
+**In-lab measurement (decision record, Section "In-lab evidence"):** the 7 candidate tests from v2.1 were run on a scratch copy: 16/16 tests passed and the hand mutant set went from **9/15 to 11/15** killed (AC05 → M01, AC02 → M11). Survivors: M07, M09, M13, M14. The candidate tests were **not** added to this repository: they are critical, so the student writes them. The 9/15 result in Section 4 is the repository's state.

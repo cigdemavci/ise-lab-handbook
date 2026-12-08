@@ -12,6 +12,7 @@
 - [Student quick-start card (Turkish)](docs/student-quickstart.md)
 - [Video Tracking Workshop (English)](labs/video-tracking-workshop.en.md)
 - [Video Tracking — Quality Model and Test Justifications (English)](labs/video-tracking-quality-model.en.md)
+- [Lab Rules v2 — Decision Record (English)](docs/decisions/lab-rules-v2.en.md) · [Turkish](docs/decisions/lab-rules-v2.md) · [Handbook agent rules (Turkish)](AGENTS.md) · [Changelog](CHANGELOG.md)
 - [Agent-Assisted SDLC v3.4 — assigned workshop readings (English)](docs/video-tracking-sdlc-readings.en.md)
 - [Runnable workshop starter](labs/video-tracking/)
 - [Lab profile (English)](https://github.com/cigdemavci/cigdemavci/blob/main/README.en.md)

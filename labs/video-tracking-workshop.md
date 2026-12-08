@@ -86,6 +86,8 @@ Planı okuyun. Agent’ın yalnızca bu hatayı hedeflediğini, kontrolü dosyal
 
 Agent’a önce **sıfır kare için bir test** eklemesini söyleyin. Test hem programın başarısızlık durumunu hem de iki dosyanın oluşmadığını kontrol etmeli. Bu testin başlangıçta neden başarısız olduğunu görün. Sonra küçük düzeltmeyi uygulamasına izin verin ve kod farkını gözden geçirin. Agent’ın yeni test eklemesi, mevcut beklentileri değiştirmesini gerektirmez.
 
+> **Neden bu testi agent yazabilir?** [Lab Kuralları v2, DEC-01](../docs/decisions/lab-rules-v2.md#dec-01--test-yazarlığı-kritikliğe-bağlıdır): sıfır kare davranışı export riskine (R4, Orta) bağlıdır, kritik değildir. Agent’ın yazdığı test yardımcı kanıttır; kodu siz incelersiniz. Kimlik, eşik ve tespit davranışının kabul testlerini (v2.1 AC01–AC09) ise **siz** yazarsınız; bkz. [kalite modeli §7](video-tracking-quality-model.md#7-ai-native-test-mühendisliği-v21-kabul-kriterleriyle-eşleme-lab-kuralları-v2).
+
 ### 4. İki koşuyu kendiniz tekrar edin
 
 Daha önce kullanılmamış çıktı adları seçin. Sonra testleri ve iki denemeyi çalıştırın:

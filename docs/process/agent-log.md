@@ -23,3 +23,15 @@ Append-only record of agent work in this repository. Each entry: date, request, 
   - `python quality/hand_mutants.py`: 9/15 killed; survivors M01, M07, M09, M11, M13, M14.
 - **Not done:** No new tests, no change to test expectations, no fix for the zero-frame task. Not run on Python 3.12 (the pilot's version). Code coverage not measured.
 - **Human decision pending:** The seven items in Section 5 of the quality model (Strategy evidence, association gate test, state clean-up test, export frame limit test, M09/M13 as requirements, the `ValueError` expectation, keeping `p2_002`).
+
+## LOG-0002 — Lab Rules v2: decisions and application
+
+- **Date:** 2026-12-08
+- **Request:** Look at current industry practice, follow a decision process, write the rationale, apply it, keep the previous version and commit as a new version.
+- **Risk / HOTL class:** High (rules, `AGENTS.md`, `docs/decisions/`, rubric) → human decision required; nothing merged.
+- **Branch / PR:** `claude/lab-rules-v2` (no PR opened). Previous version: branch `archive/v1.0` (`c2106b2`). Pushing a tag was blocked by the proxy, so a branch is used instead.
+- **Done:** decision record DEC-01..07 (TR/EN); handbook `AGENTS.md`; HOTL tutorial D4 wording and scope note; README, quick-start, labs index, TOC, lab-02, rubric consistency fixes; workshop and quality-model notes (§7 AC mapping); `CHANGELOG.md`.
+- **Verification:** see the commit message; video-tracking tests and `hand_mutants.py` rerun; template suite rerun after its companion change.
+- **Reversal:** DEC-06 reverses my earlier proposal to split the video tracking tests into `tests/unit` and `tests/negative`.
+- **Not done:** no critical test written (student's work under DEC-01); no independent cross-family review (D4 open); industry sources are mostly vendor blogs and preprints.
+- **Human decision pending:** approve or change DEC-01..07; approve the template ruleset change to `pull_request`.

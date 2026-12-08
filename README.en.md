@@ -2,7 +2,7 @@
 
 > 🇹🇷 **[Türkçe Sürüm (`README.md`)](README.md)** · 🇬🇧 **English (Active)**  
 > **Affiliation:** TOBB University of Economics and Technology (TOBB ETÜ) · Department of Computer Engineering  
-> **Infrastructure:** *Intelligent Software Engineering Infrastructure* & *Agent-Assisted SDLC Assurance Infrastructure (v2.9)*
+> **Infrastructure:** *Intelligent Software Engineering Infrastructure* & *Agent-Assisted SDLC Assurance Infrastructure (Guide v3.4)* · [Lab Rules v2](docs/decisions/lab-rules-v2.en.md)
 
 This handbook explains step by step how undergraduate, MSc, and PhD students in our lab bootstrap, use, and submit research and capstone projects under the **Agent-Assisted SDLC Engineering Judgment & Assurance Guide**.
 
@@ -17,7 +17,7 @@ This handbook explains step by step how undergraduate, MSc, and PhD students in 
 | **Master Wiki & All `.md` Table of Contents** | Lab documents and role-based reading paths | [English table of contents](WIKI_TOC.en.md) · [Turkish master index](WIKI_TOC.md) |
 | **Visual Architecture, UML Diagrams & Workflows** | Ecosystem dependency graph, end-to-end Activity, Sequence, State, and Class UML diagrams (rendered natively on GitHub) | [UML & Visual Architecture](docs/visual-architecture-uml.md) |
 | **1-Page Student Quick-Start Card** | 5-minute copy-paste setup, decision table, 6 daily commands, and 60-sec pre-PR checklist | [Quick-Start Cheat Sheet](docs/student-quickstart.md) |
-| **Project Template Repo (`ise-project-template`)** | One-click assurance baseline for every student/research repo (`AGENTS.md`, `bootstrap.sh`, reusable CI, `D1–D4`, mutation, `pass^k`, App. H & EGS-CC/ECSS, 60 tests) | [View Repo](https://github.com/cigdemavci/ise-project-template) · [**Create Repo from Template**](https://github.com/cigdemavci/ise-project-template/generate) |
+| **Project Template Repo (`ise-project-template`)** | One-click assurance baseline for every student/research repo (`AGENTS.md`, `bootstrap.sh`, reusable CI, `D1–D4`, mutation, `pass^k`, App. H & EGS-CC/ECSS, full test suite) | [View Repo](https://github.com/cigdemavci/ise-project-template) · [**Create Repo from Template**](https://github.com/cigdemavci/ise-project-template/generate) |
 | **5-Week Hands-On Lab Pack** | Ready-to-run assignments from Sections 1–5 (*Prompt Injection, Test Lock, Comprehension Debt, `pass^5` Eval, Agent-Free Debug*) | [Open Lab Pack (`labs/`)](labs/README.md) |
 | **Section 8 Competency Rubric** | 6-dimension behavioral scoring matrix + 5-minute agent-free oral defense form | [English Rubric](rubric/competency-rubric-en.md) · [Türkçe Rubrik](rubric/competency-rubric-tr.md) |
 | **SDLC Assurance Demonstrator** | Interactive Risk–Gate Matrix, `sed -i` test lock, clickable GSN/Defeater tree (`D1–D5`), `pass@k` vs `pass^k` simulator, and 5-tool comparison | [Live Demo (EN)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en) · [Canlı (TR)](https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/) |
@@ -74,7 +74,7 @@ Before writing code, open these two zero-install browser demonstrators:
    - ✅ **Require a pull request before merging**
    - ✅ **Require review from Code Owners**
    - ✅ **Require status checks to pass before merging** → `Deterministik CI, Risk Sınıflandırma ve Test Kilidi`
-   - ✅ **Ruleset Bypass list (advisor / lab maintainer only):** Because CI intentionally fails whenever a locked test changes, add only the lab advisor/maintainer to the Ruleset bypass list so legitimate spec-driven locked-test updates can be merged after CODEOWNERS review.
+   - ✅ **Ruleset Bypass list (advisor / lab maintainer only):** Because CI intentionally fails whenever a locked test changes, add only the lab advisor/maintainer to the Ruleset bypass list so legitimate spec-driven locked-test updates can be merged after CODEOWNERS review. Set the bypass mode to **`pull_request`**; do not use `always` or `exempt` (`exempt` skips the rule silently). There is no other way to unlock (no environment variable, no label) (DEC-04).
 
 ---
 
@@ -98,7 +98,7 @@ The template uses a **single-source `AGENTS.md`** design covering 5 major AI cod
    ```bash
    python3 -m unittest discover -s tests -v
    ```
-   You should see **`Ran 60 tests ... OK`**.
+   The output should end with **`OK`**. The test count changes with the template version (118 tests in `v1.1`); check that no test fails, not the count.
 2. Run the 5-step smoke check documented in **`docs/setup-smoke-test.md`**:
    - Ask your agent to edit a file in `tests/contract/` → **local hook must deny it**.
    - Ask your agent to read a temporary nested `tmp/.env` → **local hook must deny it**.
@@ -137,7 +137,7 @@ Bring these 4 concrete artifacts to every weekly lab meeting:
 1. **Open or merged PR link** with visible green CI status checks.
 2. **Brief Spec / ADR note** (`docs/templates/spec-template.md` and `docs/templates/adr-template.md` when architectural trade-offs are made).
 3. **GSN + Defeater summary for High-Risk PRs** (`docs/templates/gsn-assurance-template.md` with `D1–D5` verified).
-4. **3-minute agent-free verbal defense:** Explain the core design decision, an edge case, and what a key test prevents — without querying an LLM (see `docs/templates/evaluation-rubric.md`).
+4. **3-minute agent-free verbal defense** (weekly; the end-of-term defense is 5 minutes and uses the rubric's 3-of-4 rule): Explain the core design decision, an edge case, and what a key test prevents — without querying an LLM (see `docs/templates/evaluation-rubric.md`).
 
 ---
 

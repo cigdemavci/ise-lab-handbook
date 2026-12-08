@@ -15,11 +15,11 @@
 git clone https://github.com/<kullanici-adin>/<proje-adin>.git
 cd <proje-adin>
 
-# 3) ZORUNLU: Tek komutla CI iş akışı, CODEOWNERS, köken hook'u ve 60 testi kur & doğrula:
+# 3) ZORUNLU: Tek komutla CI iş akışı, CODEOWNERS, köken hook'u ve test takımını kur & doğrula:
 ./scripts/bootstrap.sh --owner "@cigdemavci @takim-lideri" --with-optional-workflows
 # (Alternatif olarak kontrol düzlemi ayrımı için: --mode reusable)
 
-# 4) İstediğin zaman 60 testi tek başına yeniden doğrula:
+# 4) İstediğin zaman test takımını yeniden doğrula (sonda "OK" görmelisin; sayı sürüme göre değişir):
 python3 -m unittest discover -s tests -v
 ```
 
@@ -83,4 +83,4 @@ git commit -m "feat: implement ..."
 1. Yeşil CI'lı **PR bağlantısı**
 2. İlgili **Spec / ADR** (yüksek riskte **GSN & `D1–D5`**)
 3. İlgili haftanın **Lab raporu** veya **`collect_sdlc_metrics.py`** özeti
-4. **3–5 dakikalık agent'sız sözlü savunma** hazırlığı ([Bölüm 8 Rubriği](../rubric/competency-rubric-tr.md))
+4. **3 dakikalık agent'sız sözlü savunma** hazırlığı (dönem sonunda 5 dk) ([Bölüm 8 Rubriği](../rubric/competency-rubric-tr.md))

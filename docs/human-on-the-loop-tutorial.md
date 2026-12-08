@@ -49,6 +49,8 @@ flowchart TD
 
 **Sınıflandırma kuralı:** Bir PR, dokunduğu en yüksek sınıfı alır; bilinmeyen yol **B** sayılır.
 
+> **Kapsam (Lab Kuralları v2, DEC-02/DEC-05):** A/B/C sınıfları bir **yetki** sınıfıdır, kritiklik sınıfı değildir; şablondaki risk düzeyinden (Düşük → A, Orta → B, Yüksek ürün → B + 2 onay, Yüksek kontrol düzlemi → C) türetilir. Bu politika yalnızca `agentic-pattern-library` deposunda bağlayıcıdır. Öğrenci projelerinde A sınıfında da otomatik birleştirme yoktur; 1 insan onayı gerekir. Bkz. [Karar kaydı](decisions/lab-rules-v2.md#dec-02--risk-düzeyi-ve-hotl-sınıfı-iki-ayrı-eksendir).
+
 **Neden A sınıfı L2'de duruyor?** Ajanın yazdığı testin ajanın yazdığı kodu geçmesi bağımsız kanıt değildir.
 L3'te negatif testlerin yeterliliğine bir insan ve farklı aileden bir eleştirmen bakar; L4 her zaman insan kararıdır.
 
@@ -79,7 +81,7 @@ python3 tools/render.py --check
 Her commit köken bilgisi taşır (`Model-ID`, `Spec-Ref: DP-19-V1..V3`).
 
 **Adım 3 — Kontrol düzlemi kontrol eder.** CI yeşil olmalı. Kapılar: testler, doğrulayıcı, üretilmiş belgelerin
-güncelliği, test kilidi (D1), commit sırası (D3), köken (D4).
+güncelliği, test kilidi (D1), commit sırası (D3), köken trailer'ı ve eleştirmen ailesi (D4: eleştirmen farklı model ailesinden; yardımcı kanıt).
 
 **Adım 4 — Eleştirmen.** Farklı bir model ailesi PR'ı salt-okunur inceler ve yorum bırakır. Onay veremez, birleştiremez.
 

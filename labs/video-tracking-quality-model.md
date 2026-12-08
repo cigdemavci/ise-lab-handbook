@@ -105,3 +105,21 @@ Taslaktaki ilkeye göre üç ölçü birbirinin yerine geçmez:
 | Gereksinim kapsamı | 8 tam, 3 kısmi, 2 yok, 1 açık görev (14 QR) | Bölüm 3 |
 | Kod kapsamı | Ölçülmedi | Kapsama yüzdesi tek başına kanıt değildir (atölye, Bölüm 3) |
 | Güvence kanıtı kapsamı | 9/15 el ile mutant yakalandı | Bölüm 4. Hangi iddianın kanıtsız kaldığını gösterir |
+
+## 7. AI-Native Test Mühendisliği v2.1 kabul kriterleriyle eşleme (Lab Kuralları v2)
+
+[Lab Kuralları v2](../docs/decisions/lab-rules-v2.md) DEC-01'e göre AC01–AC09 **kritiktir** (R1, R2, R3, R5 Yüksek öncelik): bu testleri öğrenci yazar, agent yalnızca önerir. AC10 (export, R4 Orta) ve sıfır kare görevi kritik değildir; agent yazabilir.
+
+| v2.1 AC | Kontrol ettiği | İlgili QR | Hangi açık bulguyu kapatır |
+| --- | --- | --- | --- |
+| AC01 | Tek karelik kayıptan sonra aynı ID ile dönüş | QR-F3, QR-R1 | — (mevcut `p2_003` ile örtüşür) |
+| AC02 | Süresi dolan iz silinir; geri gelen nesne yeni ID alır | QR-P2, QR-R1 | Bulgu 3 (M11) |
+| AC03 | Üç kare kayıp sonrası davranış | QR-F3, QR-R1 | — |
+| AC04 | Eşik yarıçapı dahil (sınır değer) | QR-R2 | Bulgu 2 (kısmen) |
+| AC05 | Yarıçap dışındaki tespit eski ID'yi almaz | QR-R2 | Bulgu 2 (M01) |
+| AC06 | Farklı sınıflar birbirinin ID'sini almaz | QR-F2 | — |
+| AC08 | Boş karede tespit yok | QR-F1 | — |
+| AC07, AC09 | v2.1 §13'teki tanımlarına bakın | QR-M1 (AC09) | — |
+| AC10 | Export şeması | QR-C1 | — |
+
+**Lab içi ölçüm (karar kaydı §4):** v2.1'deki 7 aday test geçici bir kopyada çalıştırıldı: 16/16 test geçti ve el ile mutant seti **9/15'ten 11/15'e** çıktı (AC05 → M01, AC02 → M11). Kalanlar M07, M09, M13, M14. Aday testler bu depoya **eklenmedi**: kritik oldukları için öğrenci yazar. Bölüm 4'teki 9/15 sonucu depodaki durumu gösterir.

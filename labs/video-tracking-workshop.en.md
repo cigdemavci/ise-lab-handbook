@@ -84,6 +84,8 @@ Review the plan. The check should happen before output files are created. Confir
 
 Ask the agent to add a test for the zero-frame input first. The test should check both the unsuccessful exit and the absence of both files. Observe why the test fails on the starter. Then let the agent implement the small change. Review the diff and keep the existing test expectations in place.
 
+> **Why may the agent write this test?** [Lab Rules v2, DEC-01](../docs/decisions/lab-rules-v2.en.md): zero-frame behaviour belongs to the export risk (R4, Medium), so it is not critical. The agent's test is supporting evidence; you review the code. The acceptance tests for identity, gate and detection behaviour (v2.1 AC01–AC09) are written **by you**; see [quality model, Section 7](video-tracking-quality-model.en.md#7-mapping-to-the-ai-native-test-engineering-v21-acceptance-criteria-lab-rules-v2).
+
 ### Verify both cases yourself
 
 Use fresh output paths, then run:

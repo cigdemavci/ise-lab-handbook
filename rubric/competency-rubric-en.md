@@ -23,6 +23,8 @@ This rubric measures **observable engineering behavior**, not years of experienc
 
 ## 2. 5-Minute Agent-Free Oral Defense Protocol (Comprehension Debt Filter)
 
+> **When?** This protocol is for the end-of-term (final) defense. Weekly lab PRs use a short 3-minute defense without this scoring table ([Lab Rules v2, DEC-07](../docs/decisions/lab-rules-v2.en.md)).
+
 > ⚠️ **Red-Line Rule:** If a student cannot answer at least 3 of the 4 questions below about their own PR without AI assistance, the submission returns for revision due to *Comprehension Debt* — even if CI is green.
 
 - **Student:** `_____________________` · **Project / PR:** `#_____` · **Date:** `____-__-__`
