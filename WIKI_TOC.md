@@ -8,6 +8,8 @@
 
 [English table of contents](WIKI_TOC.en.md)
 
+> **Eğitim kapsamı:** Lab materyalleri eğitim ve araştırma amaçlı örneklerdir; endüstriyel standarda uygunluk veya üretime hazır olma beyanı değildir. [Eğitimden Endüstriye — Standartlar ve Açık Rehberler](docs/industry-guidance.md).
+
 ## Dokümantasyon Haritası
 
 ```mermaid
@@ -41,6 +43,7 @@ flowchart LR
 
 | Belge | Repo | Dil | Açıklama |
 | :--- | :--- | :---: | :--- |
+| [**Eğitimden Endüstriye — Industry Guidance**](docs/industry-guidance.md) | `ise-lab-handbook` | TR | Eğitim kapsamı ve sınırlamalar; endüstri standartları, açık rehberler, tutorial eşlemesi ve üretime geçiş gereksinimleri |
 | [**`WIKI_TOC.md`**](WIKI_TOC.md) | `ise-lab-handbook` | TR | Bu ana Wiki içindekiler dizini |
 | [**`README.md`**](README.md) | `ise-lab-handbook` | TR | Öğrenci başlangıç rehberi, 20 dk kurulum, 5 AI aracı, günlük PR kuralları ve danışman paylaşım şablonu |
 | [**`README.en.md`**](README.en.md) | `ise-lab-handbook` | EN | Student onboarding & usage handbook (full English mirror) |
