@@ -4,6 +4,10 @@
 
 > **Educational scope:** Lab materials are illustrative educational and research examples, not declarations of industrial conformity or production readiness. [From Education to Industry — Standards and Open Guidance](docs/industry-guidance.en.md) · [Turkish](docs/industry-guidance.md).
 
+## Academic contributions and educational transformation
+
+- [Academic Contributions and Educational Transformation — December 2026](docs/academic-contributions-educational-transformation.md)
+
 ## Student onboarding and workshop
 
 - [From Education to Industry — Software Engineering, AI-Native SDLC and Assurance Guidance (English)](docs/industry-guidance.en.md) · [Turkish](docs/industry-guidance.md)
