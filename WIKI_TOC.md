@@ -67,7 +67,22 @@ flowchart LR
 | [**Human-on-the-Loop Workflow Tutorial**](docs/human-on-the-loop-tutorial.md) · [English](docs/human-on-the-loop-tutorial.en.md) | `ise-lab-handbook` | Ek tutorial | Ajanın otonom birleştirdiği, insanın sınır koyup izlediği iş akışı: A/B/C değişiklik sınıfları, veto penceresi, örneklem denetimi, tetikleyiciler ve alıştırma |
 | [**`labs/video-tracking-workshop.md`**](labs/video-tracking-workshop.md) · [English](labs/video-tracking-workshop.en.md) | `ise-lab-handbook` | Ek atölye | Video takibi, mimari değişiklik, test ve PR kanıtı |
 
-| [**AI-Native Test Engineering — Reference Guide v2.0 (PDF, EN)**](https://drive.google.com/file/d/14g4U__8PR5kE4HX9mAblOFahO_jCgJAv/view) | `ise-lab-handbook` (case study) / Google Drive (PDF) | Ek kılavuz | AI-native test yaşam döngüsü, bağımsız test oracle'ları, agentic testing, kalite kapıları ve [Video Object Tracking uygulaması](https://github.com/cigdemavci/ise-lab-handbook/tree/267afd19fe9a5b7e64802f3f68584d920b928491/labs/video-tracking); araştırma taslağı, önerilen yeni testler henüz çalıştırılmadı. |
+| [**AI-Native Test Engineering — Reference Guide v2.0 (PDF, EN)**](https://drive.google.com/file/d/14g4U__8PR5kE4HX9mAblOFahO_jCgJAv/view) | `ise-lab-handbook` (case study) / Google Drive (PDF) | Ek kılavuz | AI-native test yaşam döngüsü, bağımsız test oracle'ları, agentic testing, kalite kapıları ve [Video Object Tracking uygulaması](https://github.com/cigdemavci/ise-lab-handbook/tree/267afd19fe9a5b7e64802f3f68584d920b928491/labs/video-tracking); araştırma taslağı; [v2.1 inceleme ve düzeltme durumu](#ai-native-test-engineering--inceleme-durumu). |
+
+
+### AI-Native Test Engineering — İnceleme Durumu
+
+**2026-12-08 — v2.0 review / v2.1 pending.** Kaynak kodu, mevcut dokuz test ve İngilizce workshop belgesi [sabitlenmiş commit](https://github.com/cigdemavci/ise-lab-handbook/tree/267afd19fe9a5b7e64802f3f68584d920b928491/labs/video-tracking) üzerinden yeniden incelendi. Aşağıdaki kayıt tamamlanmış bir revizyon veya deneysel doğrulama değildir.
+
+| Bulgu | Durum / sonraki düzeltme |
+| :--- | :--- |
+| AC01 / AC06 ve mutant eşleşmeleri | Açık; eksik testler eklenmeli, mutant sonuçları yürütme ile doğrulanmalı. |
+| AC03 | Açık; boş koleksiyon kontrolü dönüş tipinden bağımsız olmalı. |
+| AC05 | Açık; sözleşme olay sırası tanımlamıyorsa sırasız karşılaştırma kullanılmalı. |
+| AC10 | Workshop'ta 36 olay referans çalıştırma sonucu olarak kayıtlı; bağımsız oracle için nesne/kare başına olay sözleşmesi açıkça tanımlanmalı. |
+| Diğer review bulguları | AC09, sürüm altbilgileri, bağımsız doküman dili, ISTQB ve kaynakça, Python/Windows/erişim, mutation araçları, ATP-04 ve eğitim modülleri eşlemesi: açık. |
+
+**Kanıt sınırı:** Yeni testler ve mutantlar çalıştırılmadı; v2.1 PDF henüz yayımlanmadı. Mevcut v2.0 PDF bağlantısı geçerlidir. Kaynak kodu değiştirilmedi. Ayrı review ve çözüm matrisi henüz oluşturulmadı.
 
 ---
 
