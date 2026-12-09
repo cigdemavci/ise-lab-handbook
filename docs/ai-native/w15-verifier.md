@@ -14,7 +14,7 @@ Geçici bir örnek depo veya mevcut öğrenci labını kullan. Başlangıç revi
 
 ## Okuma ve kanıt
 
-- [Konuya özgü referans](https://arxiv.org/abs/2310.06770) — kapsamı ve yayın türünü incele; şirket raporu bağımsız kontrollü deney değildir.
+- [Konuya özgü referans: Jia & Harman (2011), An Analysis and Survey of the Development of Mutation Testing](https://doi.org/10.1109/TSE.2010.62) — kapsamı ve yayın türünü incele; şirket raporu bağımsız kontrollü deney değildir.
 - [İlgili akademik okuma](https://arxiv.org/abs/2310.06770) — arka plan kaynağıdır, alıştırmanın veya evrensel etkinliğin kanıtı değildir.
 
 Alıştırma öğretim önerisidir, raporlanmış deney sonucu değildir. Model sürümü, görev dağılımı ve ortam genellenebilirliği sınırlar.
