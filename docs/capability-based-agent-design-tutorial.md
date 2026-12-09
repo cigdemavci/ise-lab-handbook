@@ -145,6 +145,23 @@ Projeye özgü test komutları ve süre/hesaplama bütçeleri belirlenmeden sche
 
 Yalnızca sentetik veya paylaşımı onaylanmış materyal kullan. Bu modül, kabiliyet temelli agent tasarımını öğretmek için önerilen bir protokoldür; model performansı veya çalışan runtime enforcement henüz doğrulanmamıştır.
 
+## Rol tasarımı
+
+Kabiliyet, bir rolün yapabileceği işi tanımlar. Yetki ise belirli bir çıktı üzerinde izin verilen eylemi gösterir. Geliştirici bir testi inceleyebilecek beceriye sahip olsa bile rol sözleşmesi onayı bağımsız inceleyiciye bırakabilir.
+
+Matrisin her satırını bir tasarım kararı olarak okuyun. Bir test değişikliğini kimin önerdiğini, inceleyicinin hangi temel sürümü aldığını ve sonucu kimin onaylayabildiğini belirleyin. Eksik yetkiyi eksik teknik beceriden ayrı kaydedin.
+
+Parasuraman ve arkadaşları analiz, karar seçimi ve eylemin otomasyonunu ayırır. Bunu matrise uyguladığınızda, değişiklik önerme yetkisinin neden uygulama yetkisi gerektirmediğini açıklayabilirsiniz.
+
+```mermaid
+classDiagram
+Rol --> Kabiliyet
+Rol --> Yetki
+Yetki --> Cikti
+```
+
+[Parasuraman, Sheridan & Wickens (2000), A model for types and levels of human interaction with automation](https://doi.org/10.1109/3468.844354)
+
 ## Sonraki tutorial — Uçtan uca örnek
 
 [Multi-Agent SDLC Case Study: Video Tracking](multi-agent-sdlc-case-study.md) — kabiliyet matrisini gerçek bir geliştirme görevi, artifact handoff ve CI iş akışına uygula.
