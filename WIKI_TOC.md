@@ -49,6 +49,7 @@ flowchart LR
 | [**`README.en.md`**](README.en.md) | `ise-lab-handbook` | EN | Student onboarding & usage handbook (full English mirror) |
 | [**`docs/student-quickstart.md`**](docs/student-quickstart.md) | `ise-lab-handbook` | TR | Tek sayfalık öğrenci hızlı başlangıç kartı (5 dk kurulum, karar ağacı, günlük 6 komut, 60 sn kontrol listesi) |
 | [**`docs/visual-architecture-uml.md`**](docs/visual-architecture-uml.md) | `ise-lab-handbook` | TR | 5 UML diyagramı (Component, Activity, Sequence, State, Class) ve kritik bağımlılık matrisi |
+| [Video tracker ve ajan destekli geliştirme sisteminin yazılım mimarileri](docs/video-tracker-system-architectures.md) | `ise-lab-handbook` | TR / [EN](docs/video-tracker-system-architectures.en.md) | Tracker ve ajantik geliştirme sistemi için UML bileşen diyagramları ve örüntü eşlemeleri |
 | [**`README.md`**](https://github.com/cigdemavci/cigdemavci/blob/main/README.md) | `cigdemavci` | TR | GitHub profil vitrin sayfası ve lab ana girişi |
 | [**`README.en.md`**](https://github.com/cigdemavci/cigdemavci/blob/main/README.en.md) | `cigdemavci` | EN | GitHub profile landing page (English version) |
 
@@ -211,5 +212,3 @@ flowchart LR
 ## Görsel örüntü kataloğu
 
 [54-pattern catalogue / Örüntü kataloğu (incremental publication)](docs/patterns/README.md)
-
-[Video tracker ve ajan destekli geliştirme sisteminin yazılım mimarileri](docs/video-tracker-system-architectures.md)
