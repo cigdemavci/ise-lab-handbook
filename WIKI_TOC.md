@@ -1,5 +1,8 @@
 # Dr. Çiğdem Avcı Research Lab — Dokümantasyon Wiki & İçindekiler (Master Table of Contents)
 
+**[Tüm wiki sayfalarını ağaç dizininde aç](WIKI_TREE.md)** · Açılır klasörler, iki dilde 40 AI-native konu ve 54 örüntü sayfası.
+
+
 > **TOBB Ekonomi ve Teknoloji Üniversitesi** · Bilgisayar Mühendisliği Bölümü  
 > **Kapsam:** `github.com/cigdemavci` altındaki **7 açık depoda yer alan Markdown (`.md`) belgeleri** tek dizinde.
 > **Hızlı Gezinme:** [Role Göre Okuma Yolu](#role-göre-okuma-yolu) · [1. Başlangıç & Mimari](#1-başlangıç-mimari-ve-profil-belgeleri) · [2. 5 Haftalık Lablar](#2-5-haftalık-uygulamalı-lab-paketi) · [3. Rubrikler](#3-değerlendirme-ve-yetkinlik-rubrikleri) · [4. Şablon, Kurallar & Politikalar](#4-proje-şablonu--agent-kuralları-politikalar-adr-ve-şablonlar) · [5. Araştırma & Deneyler](#5-araştırma-ve-ampirik-deney-belgeleri) · [6. Canlı Demonstratörler](#6-canlı-web-demonstratör-dokümantasyonları) · [7. Agentic Pattern Library](#7-agentic-pattern-library--örüntü-kataloğu-ve-güvence)

@@ -1,5 +1,8 @@
 # Research Lab — Table of Contents
 
+**[Browse the complete wiki page tree](WIKI_TREE.md)** · Expandable folders, including 40 bilingual AI-native topics and 54 pattern pages.
+
+
 [Turkish master index](WIKI_TOC.md)
 
 > **Educational scope:** Lab materials are illustrative educational and research examples, not declarations of industrial conformity or production readiness. [From Education to Industry — Standards and Open Guidance](docs/industry-guidance.en.md) · [Turkish](docs/industry-guidance.md).
