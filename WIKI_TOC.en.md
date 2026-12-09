@@ -19,6 +19,7 @@
 - [Runnable workshop starter](labs/video-tracking/)
 - [Lab profile (English)](https://github.com/cigdemavci/cigdemavci/blob/main/README.en.md)
 - [Architecture and UML diagrams (Turkish)](docs/visual-architecture-uml.md)
+- [Software architectures of the video tracker and its agent-assisted engineering system](docs/video-tracker-system-architectures.en.md) — UML component diagrams and pattern mappings.
 
 ## Hands-on labs
 
@@ -136,5 +137,3 @@
 ## Visual pattern catalogue
 
 [54-pattern catalogue / Örüntü kataloğu (incremental publication)](docs/patterns/README.md)
-
-[Software architectures of the video tracker and its agent-assisted engineering system](docs/video-tracker-system-architectures.en.md)
