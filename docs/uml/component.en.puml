@@ -1,0 +1,12 @@
+@startuml
+skinparam componentStyle uml2
+component "CI assurance gates" as N0
+component "Risk classifier" as N1
+component "Test lock checker" as N2
+component "Dependency checker" as N3
+component "Provenance verifier" as N4
+N0 ..> N1
+N0 ..> N2
+N0 ..> N3
+N0 ..> N4
+@enduml
