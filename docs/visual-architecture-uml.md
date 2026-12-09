@@ -8,6 +8,34 @@ Bu belge, laboratuvarımızda kullanılan **Agent Destekli Yazılım Geliştirme
 
 ---
 
+
+## UML — Türkçe / English
+
+### Türkçe
+
+Kesikli oklar CI bileşeninin kullandığı doğrulama bileşenlerine yönelir. Aktivite görünümü insan incelemeli PR yolunu ve düzeltme döngülerini gösterir.
+
+![Bileşen diyagramı](uml/component.tr.svg)
+
+[Bileşen diyagramı · PlantUML](uml/component.tr.puml)
+
+![Aktivite diyagramı](uml/activity.tr.svg)
+
+[Aktivite diyagramı · PlantUML](uml/activity.tr.puml)
+
+### English
+
+Dashed arrows point from the CI component to the verification components it uses. The activity view follows a human-reviewed pull request, including revision loops.
+
+![Component diagram](uml/component.en.svg)
+
+[Component diagram · PlantUML](uml/component.en.puml)
+
+![Activity diagram](uml/activity.en.svg)
+
+[Activity diagram · PlantUML](uml/activity.en.puml)
+
+
 ## 1. GitHub Ekosistemi ve Bileşen Bağımlılık Diyagramı (UML Component & Dependency)
 
 Aşağıdaki diyagram `github.com/cigdemavci` hesabındaki tüm açık repoların ve `ise-project-template` içindeki kural, hook, CI kapısı ve politika dosyalarının birbirine nasıl bağımlı olduğunu gösterir:
