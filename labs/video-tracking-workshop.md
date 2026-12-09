@@ -111,3 +111,21 @@ Test kapsamı ile açıklanabilirlik kapsamını ayrı raporlayın. Örneğin, a
 ## İleri seviye tutorial
 
 [End-to-End Multi-Agent SDLC Case Study](../docs/multi-agent-sdlc-case-study.md) — geçici örtülme sonrası nesne kimliği koruma için ayrı, önerilen tasarım egzersizi.
+
+## Takip sonucunu hangi kanıtla yorumlarız?
+
+İki nesne birbirinin önünden geçerken sistem her karede ikisinin de konumunu doğru bulabilir, fakat geçişten sonra kimliklerini birbirine atayabilir. Luiten ve çalışma arkadaşlarının HOTA değerlendirme çerçevesi tespit, ilişkilendirme ve konumlandırma başarısını ayırt eder. Bu ayrım, tek karede ikna edici görünen bir sonucun zaman içinde neden hatalı bir yörünge üretebildiğini açıklar.
+
+Atölyede görüntü işleme stratejisi değiştirildiğinde daha dar bir mühendislik sorusunu inceleyebilirsiniz. Değişiklik öncesindeki iz kimliğini kaydedin ve sonrasında aynı nesneye hangi kimliğin atandığını karşılaştırın. Yalnızca ekranda kaç nesne bulunduğunu saymak, iki kimliğin yer değiştirmesini gözden kaçırır.
+
+Başarılı bir regresyon testi seçilen kare dizisi ve yapılandırma için kanıt sağlar. Sonucun başka koşullara taşınıp taşınmadığını araştırmak için geçiş açısını değiştirebilir veya nesnelerden birini kısa süre örterek yörüngelerin nerede ayrıştığını inceleyebilirsiniz. HOTA skoru raporlamak ayrıca etiketlenmiş referans verisi ve uygun bir değerlendirme işlemi gerektirir.
+
+```mermaid
+flowchart TD
+A["İki nesne kesişir"] --> B["Konumları kontrol et"]
+A --> C["Kareler arası kimlikleri karşılaştır"]
+B --> D["İki nesne de tespit edildi"]
+C --> E["Kimlik korundu veya değişti"]
+```
+
+**Kaynak** — Luiten et al., [HOTA: A Higher Order Metric for Evaluating Multi-Object Tracking](https://arxiv.org/abs/2009.07736).
