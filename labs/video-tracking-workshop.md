@@ -129,3 +129,5 @@ C --> E["Kimlik korundu veya değişti"]
 ```
 
 **Kaynak** — Luiten et al., [HOTA: A Higher Order Metric for Evaluating Multi-Object Tracking](https://arxiv.org/abs/2009.07736).
+
+[Video tracker ve ajan destekli geliştirme sisteminin yazılım mimarileri](../docs/video-tracker-system-architectures.md)

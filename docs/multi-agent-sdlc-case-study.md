@@ -201,3 +201,4 @@ Inceleyici->>Insan: Kanıtlar ve açık sorunlar
 
 [Knight & Leveson, An experimental evaluation of the assumption of independence in multi-version programming](https://doi.org/10.18130/V3P499)
 
+[Video tracker ve ajan destekli geliştirme sisteminin yazılım mimarileri](video-tracker-system-architectures.md)

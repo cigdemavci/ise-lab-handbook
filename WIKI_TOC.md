@@ -211,3 +211,5 @@ flowchart LR
 ## Görsel örüntü kataloğu
 
 [54-pattern catalogue / Örüntü kataloğu (incremental publication)](docs/patterns/README.md)
+
+[Video tracker ve ajan destekli geliştirme sisteminin yazılım mimarileri](docs/video-tracker-system-architectures.md)

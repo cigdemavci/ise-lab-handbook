@@ -201,3 +201,4 @@ Reviewer->>Human: Evidence and open issues
 
 [Knight & Leveson, An experimental evaluation of the assumption of independence in multi-version programming](https://doi.org/10.18130/V3P499)
 
+[Software architectures of the video tracker and its agent-assisted engineering system](video-tracker-system-architectures.en.md)

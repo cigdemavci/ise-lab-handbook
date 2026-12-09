@@ -123,3 +123,5 @@ C --> E["Identity retained or swapped"]
 ```
 
 **Reference** — Luiten et al., [HOTA: A Higher Order Metric for Evaluating Multi-Object Tracking](https://arxiv.org/abs/2009.07736).
+
+[Software architectures of the video tracker and its agent-assisted engineering system](../docs/video-tracker-system-architectures.en.md)

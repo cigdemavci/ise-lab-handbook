@@ -1,0 +1,22 @@
+@startuml
+skinparam componentStyle uml2
+actor "İnsan sorumlu" as H
+package "AP-15 · Ajan destekli geliştirme" {
+component "Mimar ajan" as A
+component "Geliştirici ajan" as D
+component "Bağımsız inceleyici" as V
+component "CI" as C
+}
+artifact "Gereksinim + ADR + kilitli test" as S
+artifact "Tracker aday sürümü (SHA)" as R
+artifact "Sürüme bağlı kanıt" as E
+A ..> S : tasarım önerir
+H ..> S : DP-20
+D ..> S : DP-09
+D ..> R : üretir
+C ..> R : test eder
+V ..> R : DP-21
+C ..> E : test sonucu
+V ..> E : inceleme raporu
+H ..> E : DP-23
+@enduml

@@ -136,3 +136,5 @@
 ## Visual pattern catalogue
 
 [54-pattern catalogue / Örüntü kataloğu (incremental publication)](docs/patterns/README.md)
+
+[Software architectures of the video tracker and its agent-assisted engineering system](docs/video-tracker-system-architectures.en.md)

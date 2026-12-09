@@ -1,0 +1,22 @@
+@startuml
+skinparam componentStyle uml2
+actor "Human owner" as H
+package "AP-15 · Agent-assisted engineering" {
+component "Architect agent" as A
+component "Developer agent" as D
+component "Independent reviewer" as V
+component "CI" as C
+}
+artifact "Specification + ADR + locked test" as S
+artifact "Tracker candidate revision (SHA)" as R
+artifact "Revision-bound evidence" as E
+A ..> S : proposes design
+H ..> S : DP-20
+D ..> S : DP-09
+D ..> R : produces
+C ..> R : tests
+V ..> R : DP-21
+C ..> E : test result
+V ..> E : review report
+H ..> E : DP-23
+@enduml
