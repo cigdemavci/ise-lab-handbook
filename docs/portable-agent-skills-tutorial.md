@@ -90,6 +90,16 @@ Resmî başvuru: [Antigravity Skills](https://antigravity.google/docs/ide/skills
 
 Yalnızca sentetik veya paylaşımı onaylanmış veriler kullan. Kurumsal gizli bilgileri, anahtarları ve patent hassasiyetli içeriği sağlayıcılara aktarma. Bu tutorial öneri niteliğindedir; platformlar arası çalışma ve runtime enforcement henüz doğrulanmış değildir.
 
+## Modeller arası inceleme ne gösterir?
+
+Bir beceriyi farklı platforma taşırken görevin amacı korunur, bağlamın ve araçların sağlanma biçimi uyarlanır. Çıktı farklarını yorumlayabilmek için platformlarda aynı girdiyi kullanın.
+
+İkinci model birincinin varsayımlarını tekrarlayabilir. Knight ve Leveson bağımsız yazılmış programlarda bağımlı hatalar gözlemlemiştir. Deney dil modellerini ölçmemiştir; burada bağımsızlığı varsaymak yerine sınamak için bir gerekçe sunar.
+
+Alıştırmada her platformun girdisini, beklenen sonucu ve gözlenen çıktıyı saklayın. İki inceleyici de hatalı bir sonucu kabul ederse önce ortak kabul ölçütünü inceleyin.
+
+[Knight & Leveson, An experimental evaluation of the assumption of independence in multi-version programming](https://doi.org/10.18130/V3P499)
+
 ## Sonraki tutorial
 
 [Capability-Based Agent Design & Skill Matrix](capability-based-agent-design-tutorial.md): gerekli kabiliyetlerden başlayarak rol ve yetki tasarlama, model rotasyonu ve sürekli güvence planı.
