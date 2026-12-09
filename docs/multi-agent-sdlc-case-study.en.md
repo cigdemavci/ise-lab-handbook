@@ -183,3 +183,21 @@ Submit a capability inventory, responsibility matrix and measured capability mat
 Further topics: agent interface design, state machine orchestration, separation of duties, observability, configuration management, GSN assurance cases, fault injection, context integrity/drift, adaptive model selection and human accountability.
 
 This is a design and student exercise. TRACK-001 implementation, new tests, model performance and runtime enforcement have not been validated. Existing starter and CI policies are unchanged.
+
+## Reading the TRACK-001 handoff
+
+TRACK-001 passes a specification and a design decision from architect to developer. The receiving role needs a fixed baseline to tell whether a later failure reflects the implementation or a changed expectation.
+
+The example contract leaves the baseline SHA and budget unset. Before starting, bind the approved revision and configure finite limits. A declaration in YAML describes the intended control; enforcement requires the runner and repository permissions to implement it.
+
+Knight and Leveson's experiment concerned independently developed programs. Its lesson for this exercise is methodological: two reviewers can share an incorrect assumption. Ask for evidence tied to the approved revision before accepting their agreement.
+
+```mermaid
+sequenceDiagram
+Architect->>Developer: Approved design and baseline
+Developer->>Reviewer: Revision and test results
+Reviewer->>Human: Evidence and open issues
+```
+
+[Knight & Leveson, An experimental evaluation of the assumption of independence in multi-version programming](https://doi.org/10.18130/V3P499)
+
