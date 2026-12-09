@@ -22,3 +22,19 @@ Format, [agentic-pattern-library](https://github.com/cigdemavci/agentic-pattern-
 - **Doğrulama:** Yeni kaynakların künyeleri (yazar, başlık, yayın yeri, DOI/arXiv) 2026-12-09'da web aramasıyla kontrol edildi. Bağlantılar markdown olarak elle gözden geçirildi; otomatik link kontrolü çalıştırılmadı (depoda CI yok).
 - **Yapılmayanlar:** Değişmeyen W maddelerindeki genel "Konuya özgü referans" etiketlerine başlık eklenmedi; bu Faz 1'deki yeniden yazımla birlikte yapılacak. Lab-01'in İngilizce sürümü olmadığı için yalnızca Türkçe metin güncellendi.
 - **Bekleyen insan kararı:** Faz 1.1 için 4 bölümlü W şablonunun onayı.
+
+---
+
+## LOG-0002 — Faz 1.1–1.2 başlangıcı: W şablonu ve W13 örneği
+
+- **Tarih:** 2026-12-09
+- **İstek:** Onaylanan 4 bölümlü W şablonunu uygula; W11–W18 yeniden yazımına W13 örneğiyle başla.
+- **HOTL sınıfı:** A (yalnızca doküman)
+- **Branch / PR:** `claude/faz1-w-sablonu` (Faz 0 branch'i üzerine; önce o PR birleşmeli)
+- **Commit'ler:** bu PR'daki commit'ler
+- **Yapılanlar:**
+  - `docs/ai-native/_template.md`: onaylanan şablon (Kavram, Literatürdeki yeri, Uygulama rehberi, Alıştırma, Kaynaklar).
+  - W13 (TR+EN) şablona göre yeniden yazıldı. Alıştırma `labs/video-tracking` üzerine kuruldu: sahne tanımından bağımsız oracle, snapshot testiyle karşılaştırma ve kasıtlı hata. Kaynaklar: Barr et al. (2015), Chen et al. (2018), Liu et al. (2023).
+- **Doğrulama:** Chen et al. (2018) künyesi web'de doğrulandı (diğerleri LOG-0001'de). Alıştırmadaki kasıtlı hata yerel olarak çalıştırıldı: `distance <= 0` kimlikleri her karede yeniliyor (1,2,3 → 4,5,6 …); ilk taslaktaki `2 ** 2` önerisinin hata üretmediği görüldü ve metin düzeltildi. Facade çıktısının sahne tanımındaki konumlarla birebir örtüştüğü doğrulandı. Mevcut test paketi değişiklik yapılmadan geçti.
+- **Yapılmayanlar:** W11, W12, W14–W18 henüz yeniden yazılmadı. W41'e (metamorfik test) ileri referans verildi; madde Faz 2'de eklenecek.
+- **Bekleyen insan kararı:** W13 örneğinin üslup ve derinlik açısından onayı; onaydan sonra kalan yedi madde aynı yapıyla yazılacak.
