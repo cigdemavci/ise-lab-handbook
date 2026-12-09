@@ -183,3 +183,21 @@ Teslim: capability inventory, responsibility matrix ve ölçülmüş capability 
 İleri konular: agent interface design, state machine orchestration, separation of duties, observability, configuration management, GSN assurance case, fault injection, context integrity/drift, adaptive model selection ve human accountability.
 
 Bu vaka tasarım ve öğrenci egzersizidir. TRACK-001 implementasyonu, yeni testler, model performansı ve runtime enforcement henüz doğrulanmamıştır. Mevcut starter ve CI politikaları değiştirilmez.
+
+## TRACK-001 görev devrini okumak
+
+TRACK-001 örneğinde mimar, gereksinim belgesi ile tasarım kararını geliştiriciye devreder. Geliştiricinin daha sonra ortaya çıkan bir hatayı uygulamadaki değişikliğe veya değişen beklentiye bağlayabilmesi için sabit bir temel sürüme ihtiyacı vardır.
+
+Örnek sözleşmede temel sürümün SHA değeri ve bütçe sınırları boştur. Başlamadan önce onaylı sürümü belirtin ve sonlu sınırlar tanımlayın. YAML amaçlanan kontrolü tarif eder; kontrolün işlemesi çalıştırıcının ve depo izinlerinin bu kuralı uygulamasına bağlıdır.
+
+Knight ve Leveson bağımsız geliştirilen programları incelemiştir. Bu alıştırmaya aktarabileceğimiz yöntemsel ders, iki inceleyicinin aynı hatalı varsayımı paylaşabilmesidir. Görüş birliğini kabul etmeden önce onaylı sürüme bağlı kanıtı isteyin.
+
+```mermaid
+sequenceDiagram
+Mimar->>Gelistirici: Onaylı tasarım ve temel sürüm
+Gelistirici->>Inceleyici: Sürüm ve test sonuçları
+Inceleyici->>Insan: Kanıtlar ve açık sorunlar
+```
+
+[Knight & Leveson, An experimental evaluation of the assumption of independence in multi-version programming](https://doi.org/10.18130/V3P499)
+
