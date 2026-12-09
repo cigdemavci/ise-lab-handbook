@@ -145,3 +145,14 @@ Aşağıdaki 8 değişikliği A / B / C olarak sınıflandırın ve gerekçesini
 8. **C** — L4 kabul kararı her zaman insanındır.
 
 </details>
+
+## İnsan müdahalesinin yerini seçmek
+
+Parasuraman ve arkadaşları bilgi toplama, analiz, karar seçimi ve eylemi birbirinden ayırır. Bir iş akışı her aşamayı farklı ölçüde otomatikleştirebilir. İnsanın sonucu hâlâ değiştirebildiği aşamayı belirleyin.
+
+Değişiklik sınıflarını somut bir PR üzerinden okuyun. Kanıtın ne zaman hazır olduğunu, değişikliğin ne zaman yürürlüğe girdiğiyle karşılaştırın. Veto penceresi ancak sorumlu kişi kanıtı zamanında inceleyebiliyorsa işe yarar.
+
+Örneklem denetimi politikanın değişiklikler boyunca nasıl işlediğini araştırır. Birleştirme öncesi inceleme ise belirli bir değişikliği durdurabilir. Denetim bulgusunun hangi kararı tetiklemesi gerektiğini ve bu kararı kimin vereceğini kaydedin.
+
+[Parasuraman, Sheridan & Wickens (2000), A model for types and levels of human interaction with automation](https://doi.org/10.1109/3468.844354)
+
