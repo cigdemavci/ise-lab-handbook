@@ -145,3 +145,14 @@ Classify the eight changes below as A / B / C and justify. Answers at the end.
 8. **C** — the L4 acceptance decision is always human.
 
 </details>
+
+## Choosing where a person intervenes
+
+Parasuraman and colleagues distinguish acquiring information, analyzing it, selecting a decision and acting. A workflow can automate each stage to a different degree. Identify the stage where a person can still change the outcome.
+
+Read the change classes against a concrete pull request. Locate the point where evidence becomes available and compare it with the point where the change takes effect. A veto window is useful only if the responsible person can inspect the evidence in time.
+
+A sampled audit answers a different question from a pre-merge review. The former estimates how a policy operates across changes; the latter can prevent one proposed change. Record which decision an audit finding should trigger and who owns it.
+
+[Parasuraman, Sheridan & Wickens (2000), A model for types and levels of human interaction with automation](https://doi.org/10.1109/3468.844354)
+
