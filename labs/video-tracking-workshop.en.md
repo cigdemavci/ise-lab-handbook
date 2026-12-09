@@ -105,3 +105,21 @@ Report code coverage and explainability coverage as separate measures. Code cove
 ## Advanced tutorial
 
 [End-to-End Multi-Agent SDLC Case Study](../docs/multi-agent-sdlc-case-study.en.md) — a separate proposed design exercise for identity retention after temporary occlusion.
+
+## How to interpret the tracking evidence
+
+A detector can locate two objects correctly in every frame while a tracker swaps their identities when their paths cross. Luiten and colleagues distinguish detection, association and localization in their HOTA evaluation framework. This distinction helps explain why a visually plausible frame can belong to an incorrect trajectory.
+
+In the workshop, switching the image-processing strategy raises a narrower engineering question. Record each object's track ID before switching and compare it with the ID assigned to the same object afterwards. Counting the visible objects alone would miss an identity swap.
+
+A passing regression test provides evidence for the chosen sequence and configuration. To investigate generalization, vary the crossing angle or introduce a temporary occlusion and inspect where the trajectories diverge. Reporting HOTA would additionally require annotated ground truth and an evaluation procedure.
+
+```mermaid
+flowchart TD
+A["Two objects cross"] --> B["Check positions"]
+A --> C["Compare identities across frames"]
+B --> D["Both objects detected"]
+C --> E["Identity retained or swapped"]
+```
+
+**Reference** — Luiten et al., [HOTA: A Higher Order Metric for Evaluating Multi-Object Tracking](https://arxiv.org/abs/2009.07736).
