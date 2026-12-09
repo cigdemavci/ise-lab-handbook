@@ -1,0 +1,122 @@
+<svg width="481pt" height="614pt"
+ viewBox="0.00 0.00 481.00 614.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 596)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-18,18 -18,-596 463,-596 463,18 -18,18"/>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<ellipse fill="black" stroke="black" cx="238" cy="-572" rx="6" ry="6"/>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="none" stroke="black" d="M361.5,-529C361.5,-529 114.5,-529 114.5,-529 108.5,-529 102.5,-523 102.5,-517 102.5,-517 102.5,-505 102.5,-505 102.5,-499 108.5,-493 114.5,-493 114.5,-493 361.5,-493 361.5,-493 367.5,-493 373.5,-499 373.5,-505 373.5,-505 373.5,-517 373.5,-517 373.5,-523 367.5,-529 361.5,-529"/>
+<text text-anchor="middle" x="238" y="-507.9" font-family="DejaVu Sans" font-size="12.00">Öğrenci: kabul ölçütlerini ve testleri sabitle</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="black" d="M238,-565.97C238,-559.97 238,-549.48 238,-539.33"/>
+<polygon fill="black" stroke="black" points="241.5,-539.08 238,-529.08 234.5,-539.08 241.5,-539.08"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="none" stroke="black" d="M347.5,-456C347.5,-456 128.5,-456 128.5,-456 122.5,-456 116.5,-450 116.5,-444 116.5,-444 116.5,-432 116.5,-432 116.5,-426 122.5,-420 128.5,-420 128.5,-420 347.5,-420 347.5,-420 353.5,-420 359.5,-426 359.5,-432 359.5,-432 359.5,-444 359.5,-444 359.5,-450 353.5,-456 347.5,-456"/>
+<text text-anchor="middle" x="238" y="-434.9" font-family="DejaVu Sans" font-size="12.00">Ajan: değişikliği hazırla ve PR güncelle</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="black" d="M238,-492.81C238,-484.79 238,-475.05 238,-466.07"/>
+<polygon fill="black" stroke="black" points="241.5,-466.03 238,-456.03 234.5,-466.03 241.5,-466.03"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="none" stroke="black" d="M190,-383C190,-383 12,-383 12,-383 6,-383 0,-377 0,-371 0,-371 0,-359 0,-359 0,-353 6,-347 12,-347 12,-347 190,-347 190,-347 196,-347 202,-353 202,-359 202,-359 202,-371 202,-371 202,-377 196,-383 190,-383"/>
+<text text-anchor="middle" x="101" y="-361.9" font-family="DejaVu Sans" font-size="12.00">CI: riske göre kontrolleri çalıştır</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="black" d="M205.19,-419.99C186.51,-410.32 162.93,-398.1 142.93,-387.73"/>
+<polygon fill="black" stroke="black" points="144.51,-384.61 134.02,-383.11 141.29,-390.82 144.51,-384.61"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<polygon fill="none" stroke="black" points="234,-310 221.5,-297.5 234,-285 246.5,-297.5 234,-310"/>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="black" d="M135.6,-346.96C161.8,-334.06 196.67,-316.88 217.09,-306.83"/>
+<polygon fill="black" stroke="black" points="218.67,-309.95 226.09,-302.39 215.58,-303.67 218.67,-309.95"/>
+</g>
+<!-- n4&#45;&gt;n2 -->
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n2</title>
+<path fill="none" stroke="black" d="M234.33,-309.93C234.95,-331.55 236.32,-378.98 237.2,-409.39"/>
+<polygon fill="black" stroke="black" points="233.71,-409.84 237.5,-419.74 240.71,-409.64 233.71,-409.84"/>
+<text text-anchor="middle" x="281" y="-362.5" font-family="DejaVu Sans" font-size="10.00">[kontrol başarısız]</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="none" stroke="black" d="M314.5,-238C314.5,-238 153.5,-238 153.5,-238 147.5,-238 141.5,-232 141.5,-226 141.5,-226 141.5,-214 141.5,-214 141.5,-208 147.5,-202 153.5,-202 153.5,-202 314.5,-202 314.5,-202 320.5,-202 326.5,-208 326.5,-214 326.5,-214 326.5,-226 326.5,-226 326.5,-232 320.5,-238 314.5,-238"/>
+<text text-anchor="middle" x="234" y="-216.9" font-family="DejaVu Sans" font-size="12.00">İnceleyici: kanıtı değerlendir</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="black" d="M234,-284.7C234,-274.92 234,-260.62 234,-248.05"/>
+<polygon fill="black" stroke="black" points="237.5,-248.04 234,-238.04 230.5,-248.04 237.5,-248.04"/>
+<text text-anchor="middle" x="275" y="-259" font-family="DejaVu Sans" font-size="10.00">[kontroller geçti]</text>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<polygon fill="none" stroke="black" points="294,-165 281.5,-152.5 294,-140 306.5,-152.5 294,-165"/>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge7" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="black" d="M249.76,-201.79C259.64,-191.01 272.19,-177.31 281.4,-167.26"/>
+<polygon fill="black" stroke="black" points="284.04,-169.55 288.22,-159.81 278.88,-164.82 284.04,-169.55"/>
+</g>
+<!-- n6&#45;&gt;n2 -->
+<g id="edge8" class="edge">
+<title>n6&#45;&gt;n2</title>
+<path fill="none" stroke="black" d="M301.84,-157.36C318.11,-165.98 354,-188.47 354,-219 354,-366 354,-366 354,-366 354,-389.14 337,-404.97 316.02,-415.69"/>
+<polygon fill="black" stroke="black" points="314.4,-412.58 306.82,-419.98 317.36,-418.93 314.4,-412.58"/>
+<text text-anchor="middle" x="399.5" y="-295" font-family="DejaVu Sans" font-size="10.00">[düzeltme gerekli]</text>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="none" stroke="black" d="M344.5,-93C344.5,-93 243.5,-93 243.5,-93 237.5,-93 231.5,-87 231.5,-81 231.5,-81 231.5,-69 231.5,-69 231.5,-63 237.5,-57 243.5,-57 243.5,-57 344.5,-57 344.5,-57 350.5,-57 356.5,-63 356.5,-69 356.5,-69 356.5,-81 356.5,-81 356.5,-87 350.5,-93 344.5,-93"/>
+<text text-anchor="middle" x="294" y="-71.9" font-family="DejaVu Sans" font-size="12.00">Değişikliği birleştir</text>
+</g>
+<!-- n6&#45;&gt;n7 -->
+<g id="edge9" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="black" d="M294,-139.7C294,-129.92 294,-115.62 294,-103.05"/>
+<polygon fill="black" stroke="black" points="297.5,-103.04 294,-93.04 290.5,-103.04 297.5,-103.04"/>
+<text text-anchor="middle" x="322" y="-114" font-family="DejaVu Sans" font-size="10.00">[onaylandı]</text>
+</g>
+<!-- n8 -->
+<g id="node9" class="node">
+<title>n8</title>
+<ellipse fill="black" stroke="black" cx="294" cy="-10" rx="6" ry="6"/>
+<ellipse fill="none" stroke="black" cx="294" cy="-10" rx="10" ry="10"/>
+</g>
+<!-- n7&#45;&gt;n8 -->
+<g id="edge10" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="black" d="M294,-56.78C294,-48.58 294,-38.73 294,-30.27"/>
+<polygon fill="black" stroke="black" points="297.5,-30.21 294,-20.21 290.5,-30.21 297.5,-30.21"/>
+</g>
+</g>
+</svg>
