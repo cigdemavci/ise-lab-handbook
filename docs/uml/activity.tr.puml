@@ -1,0 +1,13 @@
+@startuml
+start
+:Öğrenci: kabul ölçütlerini ve testleri sabitle;
+repeat
+  repeat
+    :Ajan: değişikliği hazırla ve PR güncelle;
+    :CI: riske göre kontrolleri çalıştır;
+  repeat while (Kontrol başarısız mı?) is (evet) not (hayır)
+  :İnceleyici: kanıtı değerlendir;
+repeat while (Düzeltme gerekli mi?) is (evet) not (onaylandı)
+:Değişikliği birleştir;
+stop
+@enduml
