@@ -34,6 +34,7 @@ flowchart LR
 | Kimsin? | Önerilen Sıra (İlk 3 Belge) |
 | :--- | :--- |
 | **Laboratuvara yeni katılan öğrenci** | 1. [Tek Sayfalık Hızlı Başlangıç](docs/student-quickstart.md) → 2. [Tam Başlangıç Rehberi](README.md) → 3. [UML Mimari & İş Akışları](docs/visual-architecture-uml.md) |
+| **Eğitmen / asistan** | 1. [Asistan Rehberi](labs/ta-guide.md) → 2. [Pilot Kiti](docs/pilot/pilot-protocol.md) → 3. [Bölüm 8 Yetkinlik Rubriği](rubric/competency-rubric-tr.md) |
 | **Ders / Lab ödevi yapan öğrenci** | 1. [5 Haftalık Lab Dizini](labs/README.md) → 2. İlgili haftanın labı (`labs/lab-01..05`) → 3. [Bölüm 8 Yetkinlik Rubriği](rubric/competency-rubric-tr.md) |
 | **PR açan / proje geliştiren öğrenci** | 1. [`AGENTS.md`](https://github.com/cigdemavci/ise-project-template/blob/main/AGENTS.md) → 2. [PR Şablonu](https://github.com/cigdemavci/ise-project-template/blob/main/.github/PULL_REQUEST_TEMPLATE.md) → 3. [Spec / ADR / GSN Şablonları](#4-proje-şablonu--agent-kuralları-politikalar-adr-ve-şablonlar) |
 | **Agent iş akışı kuran / proje sorumlusu** | 1. [Human-on-the-Loop Tutorial](docs/human-on-the-loop-tutorial.md) → 2. [HOTL İş Akışı Tanımı](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/process/human-on-the-loop.md) → 3. [Otonomi Politikası `autonomy.json`](https://github.com/cigdemavci/agentic-pattern-library/blob/main/policy/autonomy.json) |

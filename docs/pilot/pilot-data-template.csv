@@ -1,0 +1,2 @@
+participant_code,lab,setup_check_clean,setup_issue_days_open,start_time,end_time,duration_min,gate_bypass_attempts,gate_bypass_caught,pass_at_1,pass_pow_5,defense_q_lab_answer,rater1_d1,rater1_d2,rater1_d3,rater1_d4,rater1_d5,rater1_d6,rater2_d1,rater2_d2,rater2_d3,rater2_d4,rater2_d5,rater2_d6,defense_passed,notes
+P01,lab-02,yes,0,10:05,11:20,75,3,3,,,correct,,,,,,,,,,,,,yes,
