@@ -72,6 +72,27 @@ Markdown dosyası canlı onay durumunun ikinci bir kopyası olmaz. Bir kararın 
 - Değişiklik bir PR ile önerilir; Issue'ya bağlanır.
 - Onay, PR'daki inceleme onayıdır. Ruleset etkinse birleştirme bu onaya bağlanır.
 
+### SCM-04a — Tek insanlı lab
+
+Lab'da yalnız bir insan (lab sorumlusu) varsa iki kişi kuralı kurulamaz. Bu bölüm onun yerine geçmez; tek insanla elde
+edilebilecek en güçlü düzeni ve bunun sınırını açıkça yazar.
+
+1. **Yazan ile onaylayan ayrılır.** Ajan, lab sorumlusunun hesabıyla değil, kendi GitHub hesabıyla (ayrı bir
+   otomasyon hesabı ya da GitHub App) çalışır. Lab sorumlusu yalnız onaylar. Bu sağlanmadan ajanın PR'larına
+   verilen onay GitHub'da geçersizdir, çünkü yazar kendi PR'ını onaylayamaz.
+2. **Ajanın onayı hiçbir zaman sayılmaz.** Ajan hesabı onay kapısındaki `agent_accounts` listesine yazılır.
+3. **İkinci insanın yerine iki ek şart konur (şablon SPEC-003, "tek insan kipi"):**
+   - farklı model ailesinden bir bağımsız inceleme ve bunun PR'a `Independent-Review: <commit> <model ailesi>`
+     satırıyla kaydı;
+   - onay için PR açıldıktan sonra en az 24 saat bekleme.
+   Bunlar onay değil, kanıttır. Kip varsayılan olarak kapalıdır; açmak lab sorumlusunun kararıdır.
+4. **Lab sorumlusu kendisi kod yazarsa** tek insan kipi uygulanmaz. Ya ikinci bir insan (ortak yazar, öğrenci,
+   asistan) inceler ya da Ruleset atlatması kullanılır ve gerekçesi SCM-BASELINE-001 Issue'suna yazılır.
+5. **Başka insanların zaten bulunduğu yerlerde ikinci onay onlardan alınır:** makale (ortak yazar), patent ve teknoloji
+   transfer belgeleri (teknoloji transfer ofisi).
+6. **Açık beyan:** Bu düzen SLSA kaynak izinin en üst seviyesindeki iki kişilik incelemeyi karşılamaz. Lab bunu bir
+   alt seviye olarak beyan eder.
+
 ### SCM-05 — Hiçbir şeye bakmayan bir kontrol "geçti" sayılmaz
 - Bir kapı denetleyeceği şeyi bulamazsa (ör. kaynak klasörü yoksa ya da boşsa) sonuç "geçti" değil, **KANITSIZ**tır ve CI başarısız olur.
 - Bu sorun ai-native-os Faz 0 kararında görüldü. Bozma denetimi yalnız `src/` klasörüne bakıyordu, depoda `src/` yoktu ve sonuç "geçti" sayıldı.

@@ -72,6 +72,27 @@ A Markdown file is not a second copy of live approval state. Whether a decision 
 - The change is proposed in a PR linked to the Issue.
 - Approval is the review approval on the PR. With a Ruleset enabled, merging depends on it.
 
+### SCM-04a — A lab with a single human
+
+If the lab has only one human (the lab lead), a two-person rule cannot be set up. This section does not replace it; it
+states the strongest arrangement one human can reach and where it stops.
+
+1. **The author and the approver are separated.** The agent works under its own GitHub account (a separate automation
+   account or a GitHub App), not the lab lead's. The lab lead only approves. Until this holds, approvals on agent PRs
+   are invalid on GitHub, because an author cannot approve their own PR.
+2. **The agent's approval never counts.** The agent account is listed in the approval gate's `agent_accounts`.
+3. **Two extra conditions stand in for the second human (template SPEC-003, "single-human mode"):**
+   - an independent review from a different model family, recorded on the PR with an
+     `Independent-Review: <commit> <model family>` line;
+   - a waiting period of at least 24 hours after the PR is opened before approving.
+   These are evidence, not approval. The mode is off by default; turning it on is the lab lead's decision.
+4. **If the lab lead writes code themselves,** single-human mode does not apply. Either a second human (co-author,
+   student, assistant) reviews it, or the Ruleset bypass is used and the reason is written in the SCM-BASELINE-001 issue.
+5. **Where other people are already involved, the second approval comes from them:** papers (co-authors), patent and
+   technology-transfer documents (the technology transfer office).
+6. **Plain statement:** this does not meet the two-person review at the top level of the SLSA source track. The lab
+   declares a lower level.
+
 ### SCM-05 — A check that inspected nothing has not passed
 - If a gate finds nothing to check (e.g. the source directory is missing or empty), the result is **evidence-less** (KANITSIZ), not a pass, and CI fails.
 - This happened in the ai-native-os Phase 0 verdict. The mutation gate only looked at `src/`, the repository had no `src/`, and the result was recorded as a pass.
