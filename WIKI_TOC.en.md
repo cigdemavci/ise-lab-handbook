@@ -14,6 +14,7 @@
 ## Student onboarding and workshop
 
 - [From Education to Industry — Software Engineering, AI-Native SDLC and Assurance Guidance (English)](docs/industry-guidance.en.md) · [Turkish](docs/industry-guidance.md)
+- [Git Governance Policy (SCM Baseline) — proposed, under review (English)](docs/git-governance-policy.en.md) · [Turkish](docs/git-governance-policy.md)
 
 - [Student Handbook (English)](README.en.md)
 - [Student quick-start card (Turkish)](docs/student-quickstart.md)

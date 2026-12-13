@@ -47,6 +47,7 @@ flowchart LR
 | :--- | :--- | :---: | :--- |
 | [**Academic Contributions and Educational Transformation**](docs/academic-contributions-educational-transformation.md) | `ise-lab-handbook` | EN | Akademik katkı alanları, somut çıktılar, eğitim dönüşümü ve doğrulama durumları |
 | [**Eğitimden Endüstriye — Industry Guidance**](docs/industry-guidance.md) · [English](docs/industry-guidance.en.md) | `ise-lab-handbook` | TR / EN | Eğitim kapsamı ve sınırlamalar; endüstri standartları, açık rehberler, tutorial eşlemesi ve üretime geçiş gereksinimleri |
+| [**Git Yönetişim Politikası (SCM Temel Çizgisi)**](docs/git-governance-policy.md) · [English](docs/git-governance-policy.en.md) | `ise-lab-handbook` | TR / EN | İnsan ve ajanların Git kullanımı: onay Issue'da ve PR incelemesinde, SCM-01–SCM-08 güvence gereksinimleri (öneri, incelemede) |
 | [**`WIKI_TOC.md`**](WIKI_TOC.md) | `ise-lab-handbook` | TR | Bu ana Wiki içindekiler dizini |
 | [**`README.md`**](README.md) | `ise-lab-handbook` | TR | Öğrenci başlangıç rehberi, 20 dk kurulum, 5 AI aracı, günlük PR kuralları ve danışman paylaşım şablonu |
 | [**`README.en.md`**](README.en.md) | `ise-lab-handbook` | EN | Student onboarding & usage handbook (full English mirror) |
