@@ -9,7 +9,7 @@ flowchart TB
     PI["Dr. Çiğdem Avcı<br/>Principal Investigator"]
     subgraph TEAM["ISE Lab — Functional roles"]
         direction LR
-        O["Ömer<br/>Lab Coordinator<br/>Telecom Assurance & Optimization"]
+        O["Ömer<br/>Lab Coordinator<br/>Telecom Assurance"]
         A["Adil<br/>QA Lead<br/>Distributed Protocol Assurance"]
         S["Sualp<br/>Team Lead & Deputy Lab Coordinator<br/>Distributed Protocol Assurance"]
         M["Murat Can<br/>Systems Engineering Lead<br/>Design Assurance<br/>SW Engineering R&D Lead"]
@@ -32,7 +32,7 @@ The Principal Investigator provides academic oversight. Core functional roles ar
 | Member | Role | Functional responsibility |
 |---|---|---|
 | Dr. Çiğdem Avcı | Principal Investigator | Research direction, academic oversight and approval |
-| Ömer | Lab Coordinator | Laboratory coordination; Telecom Assurance & Optimization |
+| Ömer | Lab Coordinator | Laboratory coordination; Telecom Assurance |
 | Adil | QA Lead | Quality Assurance; Distributed Protocol Assurance |
 | Sualp | Team Lead & Deputy Lab Coordinator | Team coordination; Distributed Protocol Assurance |
 | Murat Can | Systems Engineering Lead & SW Engineering R&D Lead | Systems engineering; Design Assurance; software engineering R&D coordination |
