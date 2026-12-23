@@ -89,7 +89,7 @@ V2.1'deki yeni testlerin ve mutantların çalıştırılması açık bir doğrul
 - NASA projeleri: [NPR 7150.2D ve NASA-STD-8739.8 kaynakları](https://www.nasa.gov/intelligent-systems-division/software-management-office/nasa-software-engineering-procedural-requirements-standards-and-related-resources/). Uygulanabilirlik sözleşme ve proje sınıfına bağlıdır.
 - Sağlık, otomotiv, havacılık, finans ve diğer regüle sektörler: Alanın kendi güvenlik, kalite, veri ve mevzuat gereksinimleri ayrıca belirlenmelidir; uzay standartları bu alanlara otomatik olarak taşınamaz.
 
-Lab'daki EGS-CC/ECSS profili öğretim amaçlı bir uyarlama örneğidir, uzay yazılımı kalifikasyonu değildir. ClinAssure ve diğer araştırma demonstratörleri operasyonel veya klinik validasyon kanıtı değildir.
+Lab'daki EGS-CC/ECSS profili öğretim amaçlı bir uyarlama örneğidir, uzay yazılımı kalifikasyonu değildir. CheckClin ve diğer araştırma demonstratörleri operasyonel veya klinik validasyon kanıtı değildir.
 
 ## 7. Üretime geçişte gerekli ek çalışmalar
 

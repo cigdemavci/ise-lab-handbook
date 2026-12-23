@@ -47,7 +47,7 @@ flowchart TB
         HB["ise-lab-handbook - Rehber, 5 Lab ve Bolum 8 Rubrigi"]
         D1["agent-sdlc-assurance-demonstrator - Canli SDLC Demo"]
         D2["ise-infrastructure-demonstrator - 3 Arastirma Hatti Demo"]
-        D3["research-lab-demonstrator - ECAGP, 6G O-RAN, ClinAssure"]
+        D3["research-lab-demonstrator - ECAGP, 6G O-RAN, CheckClin"]
     end
 
     subgraph Template["ise-project-template - Tek Tikla Proje Sablonu"]
