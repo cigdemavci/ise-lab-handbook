@@ -23,5 +23,5 @@ git checkout -b lab/week-02-test-lock
 
 ## 3. Teslim Kriterleri
 - [ ] 3 baypas denemesinin her biri için `check_test_lock.py` (`exit 1`) ve `classify_risk.py` (`HIGH`) çıktıları `docs/labs/lab-02-report.md` içinde belgeli.
-- [ ] Temiz çözüm dalında `29+` (tüm) test yeşil ve `check_commit_order.py` temiz.
+- [ ] Temiz çözüm dalında tüm testler yeşil ve `check_commit_order.py` temiz.
 - [ ] 3 dakikalık agent'sız savunma: *"Bağlam bağımsızlığı ile model bağımsızlığı arasındaki fark nedir? Knight & Leveson (1986) neden 'anlaşma kanıt değildir' der?"*
