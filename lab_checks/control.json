@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "mode": "documentation",
+  "required_evidence": [
+    "PROCESS_TAILORING.md",
+    "README.md",
+    "docs/visual-architecture-uml.md"
+  ],
+  "phase_gate": "Review documentation links and examples, require human acceptance before publishing changes.",
+  "existing_executables": [
+    "labs/video-tracking/demo.py",
+    "labs/video-tracking/src/tracking.py",
+    "labs/video-tracking/tests/test_tracking.py"
+  ],
+  "suites": {}
+}
