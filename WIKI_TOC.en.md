@@ -34,7 +34,7 @@
 
 - [Human-on-the-Loop Workflow Tutorial (English)](docs/human-on-the-loop-tutorial.en.md) · [Turkish](docs/human-on-the-loop-tutorial.md)
 
-- [Trouble Chick assurance cards (English)](https://github.com/cigdemavci/trouble-chick-assurance-cards) — fifteen illustrated study cards, each linked to the matching wiki pages.
+- [Trouble Chick assurance cards (English) — live demo](https://cigdemavci.github.io/trouble-chick-assurance-cards/) · [repository](https://github.com/cigdemavci/trouble-chick-assurance-cards) — fifteen illustrated study cards, each linked to the matching wiki pages.
 
 - [Five-week lab pack (Turkish)](labs/README.md)
 - [Lab 1 — Prompt injection (Turkish)](labs/lab-01-prompt-injection.md)
