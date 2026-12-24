@@ -178,3 +178,7 @@ Laboratuvara yeni katılan öğrencilere (e-posta, Slack, WhatsApp veya ders izl
 
 - [PRODUCT_BACKLOG.md](PRODUCT_BACKLOG.md) — açık işler, gereksinimler ve kabul kanıtları.
 - [COMPLETED_WORK.md](COMPLETED_WORK.md) — kapanış ve merge kayıtları, gereksinim bağlantılarıyla.
+
+## Kalite modeli
+
+- [Kalite özellikleri, ölçülebilir kısıtlar ve doğrulama planı](docs/quality/QUALITY_MODEL.md) — proje kapsamı, eşik kaynağı ve revizyona bağlı kanıt durumu.
