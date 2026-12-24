@@ -173,3 +173,8 @@ Laboratuvara yeni katılan öğrencilere (e-posta, Slack, WhatsApp veya ders izl
 ## Yeni iki dilli eğitim kılavuzları
 
 [40 konu — Wiki dizini](WIKI_TOC.md)
+
+## İş takibi ve gereksinim bağlantıları
+
+- [PRODUCT_BACKLOG.md](PRODUCT_BACKLOG.md) — açık işler, gereksinimler ve kabul kanıtları.
+- [COMPLETED_WORK.md](COMPLETED_WORK.md) — kapanış ve merge kayıtları, gereksinim bağlantılarıyla.
