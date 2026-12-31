@@ -64,5 +64,6 @@ Append-only record of agent work in this repository. Each entry: date, request, 
 - **Status:** EVIDENCE_READY (K6); K1–K5 remain human decisions.
 - **Independent reviewer:** none (D4 still open).
 - **Rollback:** reset the branches to `44433b1` (handbook) and `b518696` (template); `main` is untouched.
-- **Not done:** the master plan in `agentic-pattern-library` was not read (repository not attached to this session); no PR opened.
+- **Not done:** the master plan in `agentic-pattern-library` was not read (repository not attached to this session).
+- **PRs (opened at the user's request, 2026-12-31):** [cigdemavci/ise-lab-handbook#18](https://github.com/cigdemavci/ise-lab-handbook/pull/18) and [cigdemavci/ise-project-template#39](https://github.com/cigdemavci/ise-project-template/pull/39). Not merged.
 - **Human decision pending:** [decision record, Section 6](../decisions/lab-rules-v2.md#6-bekleyen-insan-kararları).

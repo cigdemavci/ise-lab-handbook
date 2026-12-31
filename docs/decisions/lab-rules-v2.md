@@ -194,7 +194,7 @@ Bu liste, Lab Kuralları v2 ve video tracking için bekleyen kararların **tek k
 
 | # | Karar | Sahibi | Durum |
 | --- | --- | --- | --- |
-| K1 | DEC-01..07'yi onayla veya değiştir; `ise-lab-handbook` ve `ise-project-template` içindeki `claude/lab-rules-v2` dallarını birleştir (şablonda ADR-004 için CODEOWNERS onayı) | Lab sorumlusu | Açık |
+| K1 | DEC-01..07'yi onayla veya değiştir; `ise-lab-handbook` ve `ise-project-template` içindeki `claude/lab-rules-v2` dallarını birleştir (şablonda ADR-004 için CODEOWNERS onayı) | Lab sorumlusu | Açık. PR'lar açıldı (31 Aralık 2026): [ise-lab-handbook#18](https://github.com/cigdemavci/ise-lab-handbook/pull/18), [ise-project-template#39](https://github.com/cigdemavci/ise-project-template/pull/39) |
 | K2 | GitHub'daki gerçek ruleset'te bypass modunu `pull_request` yap (Settings → Rules → Rulesets → Bypass list) | Depo yöneticisi | Açık. 31 Aralık 2026'da okundu: `ise-project-template` ruleset'inde (ID 28847935) bypass modu hâlâ `always`. Agent bu ayarı değiştirmez |
 | K3 | Kararları farklı model ailesinden bir araçla bağımsız incelet (D4) | Lab sorumlusu | Açık |
 | K4 | Şablonda `bypass_mode` alanını kilitleyen testi yaz (kontrol düzlemi, insan yazar) | Danışman | Açık |
