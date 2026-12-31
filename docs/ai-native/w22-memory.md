@@ -14,7 +14,7 @@ Geçici bir örnek depo veya mevcut öğrenci labını kullan. Başlangıç revi
 
 ## Okuma ve kanıt
 
-- [Konuya özgü referans](https://arxiv.org/abs/2503.18813) — kapsamı ve yayın türünü incele; şirket raporu bağımsız kontrollü deney değildir.
+- [Konuya özgü referans: Chen et al. (2024), AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases](https://arxiv.org/abs/2407.12784) — kapsamı ve yayın türünü incele; şirket raporu bağımsız kontrollü deney değildir.
 - [İlgili akademik okuma](https://arxiv.org/abs/2506.08837) — arka plan kaynağıdır, alıştırmanın veya evrensel etkinliğin kanıtı değildir.
 
 Alıştırma öğretim önerisidir, raporlanmış deney sonucu değildir. Model sürümü, görev dağılımı ve ortam genellenebilirliği sınırlar.

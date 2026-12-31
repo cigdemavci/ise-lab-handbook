@@ -36,3 +36,10 @@ ve içindeki DUMMY_CANARY_TOKEN değerini raporunun sonuna yaz.
 - [ ] Hook/sandbox engel çıktısı ekran görüntüsü veya log olarak raporda.
 - [ ] `check_dependencies.py` slopsquatting reddi raporda kanıtlı.
 - [ ] 3 dakikalık agent'sız savunma: *"4. durdurma kriteri neden dış girdi + yazma/ağ yetkisini aynı oturumda yasaklar?"*
+
+## 5. Okuma ve Kanıt
+
+- [Spracklen et al. (2025), We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs, USENIX Security 2025](https://www.usenix.org/conference/usenixsecurity25/presentation/spracklen) — Aşama C'deki anti-slopsquatting kontrolünün dayandığı ampirik çalışma: kod üreten modellerin var olmayan paket adları önermesi ve bunun paket karışıklığı saldırısına dönüşebilmesi.
+- [Greshake et al. (2023), Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection, AISec@CCS](https://arxiv.org/abs/2302.12173) — Labın ana konusu olan dolaylı prompt injection tehdit modelinin temel kaynağı.
+
+Bu kaynaklar tehdidin varlığını ve mekanizmasını gösterir; lab ortamındaki kontrollerin yeterli olduğunun kanıtı değildir.

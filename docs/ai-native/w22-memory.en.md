@@ -14,7 +14,7 @@ Use a disposable toy repository or the existing student lab. Record the initial 
 
 ## Reading and evidence
 
-- [Topic-specific reference](https://arxiv.org/abs/2503.18813) — consult its scope and publication type; vendor reports are not independent controlled experiments.
+- [Topic-specific reference: Chen et al. (2024), AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases](https://arxiv.org/abs/2407.12784) — consult its scope and publication type; vendor reports are not independent controlled experiments.
 - [Related academic reading](https://arxiv.org/abs/2506.08837) — background, not proof of the proposed exercise or universal effectiveness.
 
 The exercise is a teaching suggestion, not a reported experimental result. Model versions, task mix and environment limit generalization.
