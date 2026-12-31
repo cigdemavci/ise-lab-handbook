@@ -48,3 +48,21 @@ Append-only record of agent work in this repository. Each entry: date, request, 
   - Added `AGENTS.en.md` so the handbook's own TR/EN rule applies to its agent rules.
   - Drive: the v2 to-do list is the single live copy (the user had already filed it in a folder); v1 is kept as the previous version.
 - **Verification:** relative links and anchors in touched files checked; video-tracking tests and hand mutants unchanged (docs only).
+
+## LOG-0004 — Lab Rules v2: status check and gaps closed (2026-12-31)
+
+- **Date:** 2026-12-31
+- **Request:** "son duruma bak eksikleri tamamla" (check the current state, complete what is missing).
+- **Risk class:** Low for docs; the branch syncs touch High paths (`AGENTS*.md`, `docs/decisions/`) only through merges, nothing merged to `main`.
+- **Branch / base / head:** `claude/lab-rules-v2`; base `origin/main` @ `f63eb49`; previous head `44433b1`. Template: `claude/lab-rules-v2`, base `origin/main` @ `34f3c3c`, head `42f6d95`.
+- **Done:**
+  - Merged `main` into the handbook branch (43 commits). Conflicts in `README.md`, `README.en.md` (kept main's removal of the template row, commit `ca9811f`) and `WIKI_TOC.md` (kept both rows). No stale DEC-07 strings came back with the merge.
+  - Merged `main` into the template branch (no conflicts).
+  - K6: ran the video tracking suite on Python 3.12.3 with the pinned versions: 9/9 pass, hand mutants 9/15. Branch coverage 93% (`src/tracking.py` 98%, `demo.py` 72%), coverage.py 7.18.1 in a scratch venv; no project dependency added. Recorded in quality model §2 and §6 (TR/EN).
+  - K2: read the live ruleset (ID 28847935): bypass mode is still `always`. Recorded in decision record §6; not changed (owner's setting).
+- **Verification:** template suite 118/118 OK after the merge; handbook links and anchors in the touched files resolve, except `WIKI_TOC.md#5-araştırma-ve-ampirik-deney-belgeleri`, which is already broken on `main` and not part of this work.
+- **Status:** EVIDENCE_READY (K6); K1–K5 remain human decisions.
+- **Independent reviewer:** none (D4 still open).
+- **Rollback:** reset the branches to `44433b1` (handbook) and `b518696` (template); `main` is untouched.
+- **Not done:** the master plan in `agentic-pattern-library` was not read (repository not attached to this session); no PR opened.
+- **Human decision pending:** [decision record, Section 6](../decisions/lab-rules-v2.md#6-bekleyen-insan-kararları).

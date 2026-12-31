@@ -195,8 +195,8 @@ Bu liste, Lab Kuralları v2 ve video tracking için bekleyen kararların **tek k
 | # | Karar | Sahibi | Durum |
 | --- | --- | --- | --- |
 | K1 | DEC-01..07'yi onayla veya değiştir; `ise-lab-handbook` ve `ise-project-template` içindeki `claude/lab-rules-v2` dallarını birleştir (şablonda ADR-004 için CODEOWNERS onayı) | Lab sorumlusu | Açık |
-| K2 | GitHub'daki gerçek ruleset'te bypass modunu `pull_request` yap (Settings → Rules → Rulesets → Bypass list) | Depo yöneticisi | Açık |
+| K2 | GitHub'daki gerçek ruleset'te bypass modunu `pull_request` yap (Settings → Rules → Rulesets → Bypass list) | Depo yöneticisi | Açık. 31 Aralık 2026'da okundu: `ise-project-template` ruleset'inde (ID 28847935) bypass modu hâlâ `always`. Agent bu ayarı değiştirmez |
 | K3 | Kararları farklı model ailesinden bir araçla bağımsız incelet (D4) | Lab sorumlusu | Açık |
 | K4 | Şablonda `bypass_mode` alanını kilitleyen testi yaz (kontrol düzlemi, insan yazar) | Danışman | Açık |
 | K5 | Video tracking açık bulguları 1–7: [kalite modeli §5](../../labs/video-tracking-quality-model.md#5-açık-bulgular-ve-insan-kararı-bekleyen-konular). Kritik testler (AC01–AC09) öğrenci tarafından yazılır; AC09 bulgu 1'i (M07) kapatmaz, ek assert gerekir ([§7](../../labs/video-tracking-quality-model.md#7-ai-native-test-mühendisliği-v21-kabul-kriterleriyle-eşleme-lab-kuralları-v2)) | Lab sorumlusu / öğrenci | Açık |
-| K6 | Video tracking'i Python 3.12'de doğrula; kod kapsamını ölçüp ayrı raporla | Öğrenci | Açık |
+| K6 | Video tracking'i Python 3.12'de doğrula; kod kapsamını ölçüp ayrı raporla | Lab sorumlusu (kabul) | Kanıt hazır (EVIDENCE_READY), 31 Aralık 2026: Python 3.12.3'te 9/9 ve 9/15 mutant; dal kapsamıyla %93 ([kalite modeli §2, §6](../../labs/video-tracking-quality-model.md#6-kapsam-ölçüleri-ayrı-raporlanır)). Kabul insanda |

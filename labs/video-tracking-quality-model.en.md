@@ -35,7 +35,7 @@ Under the guide's risk–gate matrix the starter is **low risk**. It has no pers
 | **QR-R1** | Reliability → fault tolerance | One missed detection does not break the identity; the track is removed once the budget is exceeded. | Same event sequence as QR-F3. |
 | **QR-R2** | Reliability → fault tolerance | Track association is limited by a distance gate; a detection outside it does not inherit an old ID. | A distant detection gets a new ID. |
 
-**Out-of-scope characteristics.** *Security* is out of scope: the project handles no network access, secrets or personal data. *Usability* is represented only by the error message in QR-F5. For *portability*, the pilot was verified on Python 3.12 with pinned dependencies; this review also ran 9/9 on Python 3.13.18. Other platforms were not measured.
+**Out-of-scope characteristics.** *Security* is out of scope: the project handles no network access, secrets or personal data. *Usability* is represented only by the error message in QR-F5. For *portability*, the pilot was verified on Python 3.12 with pinned dependencies; this review reproduced 9/9 on Python 3.13.18 and, on 31 December 2026, on Python 3.12.3 (same pinned versions); the hand mutant result was 9/15 on both. Other platforms were not measured.
 
 ## 3. Test justifications
 
@@ -103,7 +103,7 @@ Following the draft, the three measures do not stand in for each other:
 | Measure | Value for this project | Note |
 | --- | --- | --- |
 | Requirements coverage | 8 full, 3 partial, 2 none, 1 open task (14 QRs) | Section 3 |
-| Code coverage | Not measured | A coverage percentage is not evidence on its own (workshop, Section 3) |
+| Code coverage | 93% with branch coverage: `src/tracking.py` 98%, `demo.py` 72% (the MP4-writer failure path and the command-line entry point do not run in the tests). `coverage` 7.18.1, Python 3.12.3, 31 December 2026 | Although `src/tracking.py` is 98% covered, 6 of 15 mutants survive: a coverage percentage is not evidence on its own (workshop, Section 3) |
 | Assurance-evidence coverage | 9/15 hand-written mutants killed | Section 4; shows which claims lack evidence |
 
 ## 7. Mapping to the AI-Native Test Engineering v2.1 acceptance criteria (Lab Rules v2)

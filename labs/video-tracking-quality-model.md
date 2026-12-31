@@ -35,7 +35,7 @@ Kılavuzun risk–kapı matrisine göre starter **düşük risklidir**. Kişisel
 | **QR-R1** | Güvenilirlik → hata toleransı | Tek karelik tespit kaybı kimliği bozmaz. Bütçe aşılınca iz kaldırılır. | QR-F3 ile aynı olay dizisi. |
 | **QR-R2** | Güvenilirlik → hata toleransı | İz eşleştirmesi uzaklık eşiğiyle sınırlıdır. Eşik dışındaki tespit eski kimliği devralmaz. | Uzak tespitte yeni kimlik. |
 
-**Kapsam dışı karakteristikler.** *Güvenlik* kapsam dışıdır: proje ağ erişimi, gizli bilgi veya kişisel veri işlemez. *Kullanılabilirlik* yalnızca QR-F5'teki hata mesajı ile temsil edilir. *Taşınabilirlik* için pilot, sabitlenmiş bağımlılıklarla Python 3.12'de doğrulanmıştır. Bu inceleme Python 3.13.18'de de 9/9 geçti. Diğer platformlar ölçülmemiştir.
+**Kapsam dışı karakteristikler.** *Güvenlik* kapsam dışıdır: proje ağ erişimi, gizli bilgi veya kişisel veri işlemez. *Kullanılabilirlik* yalnızca QR-F5'teki hata mesajı ile temsil edilir. *Taşınabilirlik* için pilot, sabitlenmiş bağımlılıklarla Python 3.12'de doğrulanmıştır. Bu inceleme 9/9 sonucunu Python 3.13.18'de ve 31 Aralık 2026'da Python 3.12.3'te (aynı sabit sürümlerle) yeniden aldı; el ile mutant sonucu iki sürümde de 9/15. Diğer platformlar ölçülmemiştir.
 
 ## 3. Test gerekçeleri
 
@@ -103,7 +103,7 @@ Taslaktaki ilkeye göre üç ölçü birbirinin yerine geçmez:
 | Ölçü | Bu projedeki değer | Not |
 | --- | --- | --- |
 | Gereksinim kapsamı | 8 tam, 3 kısmi, 2 yok, 1 açık görev (14 QR) | Bölüm 3 |
-| Kod kapsamı | Ölçülmedi | Kapsama yüzdesi tek başına kanıt değildir (atölye, Bölüm 3) |
+| Kod kapsamı | Dal kapsamıyla %93: `src/tracking.py` %98, `demo.py` %72 (MP4 yazıcısının açılamama yolu ve komut satırı girişi testlerde çalışmıyor). `coverage` 7.18.1, Python 3.12.3, 31 Aralık 2026 | `src/tracking.py` %98 kapsandığı hâlde 15 mutanttan 6'sı hayatta kalıyor: kapsama yüzdesi tek başına kanıt değildir (atölye, Bölüm 3) |
 | Güvence kanıtı kapsamı | 9/15 el ile mutant yakalandı | Bölüm 4. Hangi iddianın kanıtsız kaldığını gösterir |
 
 ## 7. AI-Native Test Mühendisliği v2.1 kabul kriterleriyle eşleme (Lab Kuralları v2)
