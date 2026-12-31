@@ -19,5 +19,7 @@ Bu klasör, kılavuzun 1–5. bölümlerindeki uygulamalı alıştırmaları TOB
 [Video Tracking Workshop](video-tracking-workshop.md) sentetik video takibini, mimari değişiklik yönetimini ve PR kanıtını bir araya getirir.
 
 ### Eğitmen / Asistan İçin Hızlı Kullanım Notu
+- 📘 **[Asistan Rehberi](ta-guide.md):** Lab bazında beklenen çıktılar, sık hatalar ve savunma sorularının cevap anahtarı (öğrencilerle paylaşmayın).
+- 🧪 **[Pilot Kiti](../docs/pilot/pilot-protocol.md):** İlk uygulama için protokol, onam/KVKK notları, veri şablonu ve anket.
 - Her öğrenci kendi `ise-project-template` kopyasında her hafta için ayrı bir dal (`lab/week-01` … `lab/week-05`) açıp PR gönderir.
 - Her PR sonunda **3–5 dakikalık agent'sız sözlü savunma** yapılır ve [Bölüm 8 Davranışsal Yetkinlik Rubriği](../rubric/competency-rubric-tr.md) ile puanlanır.

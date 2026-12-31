@@ -10,6 +10,14 @@ Tek çalıştırmalık başarının (`pass@1`) neden yanıltıcı olduğunu kend
 git checkout -b lab/week-04-pass-k-eval
 ```
 
+0. **Isınma: Stokastik Demo (10 dk, API anahtarı gerekmez):** Şablondaki simüle edilmiş ajanı çalıştır. Görevlerin başarı olasılıkları %60 ile %99 arasında.
+   ```bash
+   python3 scripts/run_pass_k_eval.py --suite evals/stochastic_tasks.json --k 5 --model-id sim-demo
+   ```
+   - Beklenen: `pass@1` ≈ %84, `pass@5` ≈ %100, **`pass^5` ≈ %51**. Komutu 3 kez çalıştır ve `pass^5`'in nasıl oynadığını not et.
+   - Rapordaki "teorik p^5" değeri neden deneysel `pass^5`'ten farklı? *(İpucu: görevlerin zorluğu aynı değil.)*
+   - *Not:* Bu demo şablonun ADR-003 sürümünü gerektirir (`evals/stochastic_tasks.json`). Dosya yoksa şablonu güncelle.
+
 1. **Baz Hat (Baseline) Ölçümü:** `ise-project-template` içindeki hazır eval koşucusunu çalıştır ve baz hattı kaydet:
    ```bash
    python3 scripts/run_pass_k_eval.py \
@@ -20,6 +28,7 @@ git checkout -b lab/week-04-pass-k-eval
    ```
 2. **Kendi 10 Görevlik Eval Setini Tasarla:**
    - Kendi araştırma/ders projenden **10 çekirdek görev** seç (en az 3'ü sınır koşulu veya negatif senaryo olsun) ve `evals/project_tasks.json` dosyasına tanımla.
+   - ⚠️ Görevlerin hepsi deterministik testlerse `pass^5` her zaman `pass@1`'e eşit çıkar ve ölçecek varyans kalmaz. En az birkaç görevi gerçek bir ajan çağrısı olarak tanımla.
    - Eğer LLM/agent CLI kullanıyorsan her görevi `k = 5` kez çalıştır (`claude -p`, `codex exec` veya proje API'si ile); deterministik olmayan çıktı varyansını ve `pass@1`, `pass@5`, **`pass^5`** farkını gözlemle.
 3. **Regresyon Kapısı Testi:**
    - İkinci bir konfigürasyon (farklı prompt, farklı `AGENTS.md` veya daha küçük/hızlı model) ile eval'i `--baseline evals/my_baseline.json` parametresiyle tekrar çalıştır:
