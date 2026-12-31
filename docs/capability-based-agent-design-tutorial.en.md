@@ -145,6 +145,23 @@ Do not launch scheduled workflows until project-specific commands and finite bud
 
 Use synthetic or explicitly approved material only. This module proposes a capability-based agent design exercise; model performance and runtime enforcement have not yet been validated.
 
+## Role design
+
+A capability describes the work a role can perform. A permission identifies an action it can take on an artifact. A developer may be capable of reviewing a test while the role contract reserves approval for an independent reviewer.
+
+Read each matrix row as a design decision. For a test change, identify who proposes it, which baseline the reviewer receives and who can approve the result. Record any missing permission separately from missing technical skill.
+
+Parasuraman and colleagues distinguish automation of analysis, decision selection and action. Apply that distinction to the matrix: a role allowed to recommend a change need not have authority to execute it.
+
+```mermaid
+classDiagram
+Role --> Capability
+Role --> Permission
+Permission --> Artifact
+```
+
+[Parasuraman, Sheridan & Wickens (2000), A model for types and levels of human interaction with automation](https://doi.org/10.1109/3468.844354)
+
 ## Next tutorial — End-to-end example
 
 [Multi-Agent SDLC Case Study: Video Tracking](multi-agent-sdlc-case-study.en.md) — apply the capability matrix to a development task, artifact handoffs and CI workflows.

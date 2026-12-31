@@ -1,0 +1,13 @@
+@startuml
+start
+:Student: fix acceptance criteria and baseline tests;
+repeat
+  repeat
+    :Agent: implement change and update PR;
+    :CI: run risk-based checks;
+  repeat while (Check failed?) is (yes) not (no)
+  :Reviewer: assess evidence;
+repeat while (Revision required?) is (yes) not (approved)
+:Merge change;
+stop
+@enduml

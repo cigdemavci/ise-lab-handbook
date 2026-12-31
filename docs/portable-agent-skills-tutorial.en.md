@@ -90,6 +90,16 @@ Official references: [Antigravity Skills](https://antigravity.google/docs/ide/sk
 
 Use synthetic or explicitly approved material only. Do not transmit credentials, confidential institutional information or patent-sensitive artifacts. This tutorial is a proposed training scaffold; cross-platform execution and runtime enforcement have not been validated.
 
+## What cross-model review establishes
+
+Porting a skill preserves its intended task while adapting how a platform supplies context and tools. Use one fixed input across platforms so that differences in output can be traced to the adaptation.
+
+A second model may repeat the first model's assumptions. Knight and Leveson observed dependent failures in independently written software. Their experiment did not measure language models; it motivates testing independence rather than assuming it.
+
+For the exercise, retain the input, expected result and observed output for each platform. If both reviewers accept a wrong result, inspect the common acceptance criterion before attributing failure to either adapter.
+
+[Knight & Leveson, An experimental evaluation of the assumption of independence in multi-version programming](https://doi.org/10.18130/V3P499)
+
 ## Next tutorial
 
 [Capability-Based Agent Design & Skill Matrix](capability-based-agent-design-tutorial.en.md): design roles and permissions from required capabilities, rotate models and plan continuous assurance.

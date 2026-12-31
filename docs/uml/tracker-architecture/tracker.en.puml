@@ -1,0 +1,21 @@
+@startuml
+skinparam componentStyle uml2
+package "Tracking application" {
+component "demo.py" as Demo
+component "TrackingFacade" as F
+component "ColorDetector" as D
+component "canny / sobel" as S <<Strategy>>
+component "Tracker" as T
+component "EventBus" as B <<Observer>>
+component "DescriptorPool" as P <<Flyweight>>
+}
+Demo ..> F : process
+F ..> D : detect
+D ..> S : edges
+F ..> T : update
+T ..> B : publish
+Demo ..> B : subscribes via facade
+artifact "JSONL / MP4" as Out
+Demo ..> Out : writes
+note right of P : Shared descriptor per fruit type
+@enduml

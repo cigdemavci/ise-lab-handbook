@@ -1,0 +1,12 @@
+@startuml
+skinparam componentStyle uml2
+component "CI güvence kapıları" as N0
+component "Risk sınıflandırıcı" as N1
+component "Test kilidi kontrolü" as N2
+component "Bağımlılık kontrolü" as N3
+component "Köken doğrulayıcı" as N4
+N0 ..> N1
+N0 ..> N2
+N0 ..> N3
+N0 ..> N4
+@enduml

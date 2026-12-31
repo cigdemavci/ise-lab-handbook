@@ -89,7 +89,7 @@ Executing the new tests and mutants in v2.1 remains an open verification activit
 - NASA projects: [NPR 7150.2D and NASA-STD-8739.8 resources](https://www.nasa.gov/intelligent-systems-division/software-management-office/nasa-software-engineering-procedural-requirements-standards-and-related-resources/). Applicability depends on the contract and project classification.
 - Healthcare, automotive, aviation, finance and other regulated industries: Their own safety, security, quality, data and regulatory requirements must be identified separately; space standards do not automatically transfer to these domains.
 
-The lab's EGS-CC/ECSS profile is an illustrative educational tailoring exercise, not space software qualification. ClinAssure and other research demonstrators do not provide evidence of operational or clinical validation.
+The lab's EGS-CC/ECSS profile is an illustrative educational tailoring exercise, not space software qualification. CheckClin and other research demonstrators do not provide evidence of operational or clinical validation.
 
 ## 7. Additional work required for production adoption
 
