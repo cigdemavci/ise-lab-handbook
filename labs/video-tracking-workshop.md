@@ -42,9 +42,11 @@ Her MP4’ü OpenCV ile geri okuyup kareleri sayın. JSONL olaylarının kare nu
 
 ## Kodla final başlıklarını eşleştirin
 
+Her testin hangi kalite gereksinimini desteklediği, oracle'ı ve neyi kanıtlamadığı [Kalite Modeli ve Test Gerekçeleri](video-tracking-quality-model.md) belgesinde ve test docstring'lerinde yazılıdır.
+
 | Kavram | Kodda nerede? | Testte neye bakmalı? |
 | --- | --- | --- |
-| **Strategy** | `TrackingFacade.change_algorithm`, Canny ile Sobel arasında seçim yapar. | `test_p1_003_switch_preserves_tracks` algoritma değişse de iz kimliklerinin korunduğunu kontrol eder. |
+| **Strategy** | `TrackingFacade.change_algorithm`, Canny ile Sobel arasında seçim yapar. | `test_p1_002_both_strategies_detect_three_objects` iki stratejinin de sahneyi bulduğunu kontrol eder. `test_p1_003_switch_preserves_tracks`, değişim çağrısından sonra iz kimliklerinin korunduğunu kontrol eder. Değişimin gerçekten uygulandığını kanıtlamaz: çağrı yok sayılsa da geçer ([kalite modeli](video-tracking-quality-model.md#5-açık-bulgular-ve-insan-kararı-bekleyen-konular), M07). |
 | **Flyweight** | `DescriptorPool.get`, aynı meyve türü için aynı tanımlayıcıyı döndürür. | `test_p2_001_flyweight_identity`, aynı türün nesneyi paylaştığını ve farklı türlerin paylaşmadığını kontrol eder. |
 | **Observer** | `EventBus.publish` abonelere bildirim yapar. `TrackingFacade.unsubscribe` aboneliği kaldırır. | `test_p3_002_unsubscribe_stops_delivery`, abonelik kaldırılmadan önce olay geldiğini ve sonrasında gelmediğini kontrol eder. |
 
@@ -83,6 +85,8 @@ Planı okuyun. Agent’ın yalnızca bu hatayı hedeflediğini, kontrolü dosyal
 ### 3. Önce testi, sonra düzeltmeyi yaptırın
 
 Agent’a önce **sıfır kare için bir test** eklemesini söyleyin. Test hem programın başarısızlık durumunu hem de iki dosyanın oluşmadığını kontrol etmeli. Bu testin başlangıçta neden başarısız olduğunu görün. Sonra küçük düzeltmeyi uygulamasına izin verin ve kod farkını gözden geçirin. Agent’ın yeni test eklemesi, mevcut beklentileri değiştirmesini gerektirmez.
+
+> **Neden bu testi agent yazabilir?** [Lab Kuralları v2, DEC-01](../docs/decisions/lab-rules-v2.md#dec-01--test-yazarlığı-kritikliğe-bağlıdır): sıfır kare davranışı export riskine (R4, Orta) bağlıdır, kritik değildir. Agent’ın yazdığı test yardımcı kanıttır; kodu siz incelersiniz. Kimlik, eşik ve tespit davranışının kabul testlerini (v2.1 AC01–AC09) ise **siz** yazarsınız; bkz. [kalite modeli §7](video-tracking-quality-model.md#7-ai-native-test-mühendisliği-v21-kabul-kriterleriyle-eşleme-lab-kuralları-v2).
 
 ### 4. İki koşuyu kendiniz tekrar edin
 

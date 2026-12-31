@@ -49,6 +49,8 @@ flowchart TD
 
 **Classification rule:** a PR takes the highest class of anything it touches; unknown paths count as **B**.
 
+> **Scope (Lab Rules v2, DEC-02/DEC-05):** A/B/C are **authority** classes, not criticality classes; they derive from the template's risk level (Low → A, Medium → B, High product → B + 2 approvals, High control plane → C). This policy is binding only in `agentic-pattern-library`. Student projects have no auto-merge even in class A; 1 human approval is required. See the [decision record](decisions/lab-rules-v2.en.md).
+
 **Why does class A stop at L2?** Agent-written tests passing agent-written code is not independent evidence.
 At L3 a human and a cross-family critic judge whether the negative tests are adequate; L4 is always a human decision.
 
@@ -79,7 +81,7 @@ python3 tools/render.py --check
 Each commit carries provenance (`Model-ID`, `Spec-Ref: DP-19-V1..V3`).
 
 **Step 3 — The control plane checks.** CI must be green: tests, validator, generated-docs check, test lock (D1),
-commit order (D3), provenance (D4).
+commit order (D3), provenance trailer and critic family (D4: the critic is from a different model family; supporting evidence).
 
 **Step 4 — Critic.** A different model family reviews the PR read-only. It cannot approve or merge.
 

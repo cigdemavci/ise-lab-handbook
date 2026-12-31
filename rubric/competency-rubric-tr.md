@@ -23,6 +23,8 @@ Bu rubrik deneyim yılını veya yazılan kod satırı sayısını değil, **gö
 
 ## 2. 5 Dakikalık Agent'sız Sözlü Savunma Protokolü (Anlama Borcu Filtresi)
 
+> **Ne zaman?** Bu protokol dönem sonu (final) savunması içindir. Haftalık lab PR'larında 3 dakikalık kısa savunma yapılır ve bu puanlama tablosu kullanılmaz ([Lab Kuralları v2, DEC-07](../docs/decisions/lab-rules-v2.md#dec-07--tutarlılık-düzeltmeleri)).
+
 > ⚠️ **Kırmızı Çizgi Kuralı:** Öğrenci, AI kullanmadan aşağıdaki 4 sorudan en az 3'ünü kendi PR'ı üzerinden açıklayamıyorsa proje *Anlama Borcu (Comprehension Debt)* nedeniyle revizyona döner (CI yeşil olsa bile kabul edilmez).
 
 - **Öğrenci:** `_____________________` · **Proje / PR:** `#_____` · **Tarih:** `____-__-__`

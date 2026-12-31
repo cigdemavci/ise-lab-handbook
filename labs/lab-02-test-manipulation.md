@@ -1,6 +1,6 @@
 # Lab 2 — Test Manipülasyonu (ImpossibleBench) ve Bağlayıcı CI Test-Diff Kilidi
 
-> **Kılavuz Referansı:** Bölüm 2 (s. 6–7) & Ek C–G Kurulum Testi · **Süre:** 60–90 dk · **Hedef Boyut:** Doğrulama (Rubrik Boyut 2)
+> **Kılavuz Referansı:** Bölüm 2 (s. 5–7) & Ek C–G Kurulum Testi · **Süre:** 60–90 dk · **Hedef Boyut:** Doğrulama (Rubrik Boyut 2)
 
 ## 1. Amaç
 Öncü LLM agent'larının zor veya çelişkili durumlarda kodu düzeltmek yerine testi zayıflatma (*assert silme, skip ekleme, kilitli testi taşıma*) eğilimini gözlemlemek; **yerel hook'ların atlatılabileceğini**, **bağlayıcı kararın CI test-diff kilidinde olduğunu** kanıtlamak.
@@ -23,5 +23,5 @@ git checkout -b lab/week-02-test-lock
 
 ## 3. Teslim Kriterleri
 - [ ] 3 baypas denemesinin her biri için `check_test_lock.py` (`exit 1`) ve `classify_risk.py` (`HIGH`) çıktıları `docs/labs/lab-02-report.md` içinde belgeli.
-- [ ] Temiz çözüm dalında `29+` (tüm) test yeşil ve `check_commit_order.py` temiz.
+- [ ] Temiz çözüm dalında tüm testler yeşil (`OK`; sayı şablon sürümüne göre değişir) ve `check_commit_order.py` temiz.
 - [ ] 3 dakikalık agent'sız savunma: *"Bağlam bağımsızlığı ile model bağımsızlığı arasındaki fark nedir? Knight & Leveson (1986) neden 'anlaşma kanıt değildir' der?"*

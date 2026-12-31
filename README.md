@@ -2,7 +2,7 @@
 
 > 🇹🇷 **Türkçe (Aktif)** · 🇬🇧 **[English Version (`README.en.md`)](README.en.md)**  
 > **Kurum:** TOBB Ekonomi ve Teknoloji Üniversitesi · Bilgisayar Mühendisliği Bölümü  
-> **Altyapı:** *Intelligent Software Engineering Infrastructure* & *Agent Destekli SDLC Güvence Altyapısı (v2.9)*
+> **Altyapı:** *Intelligent Software Engineering Infrastructure* & *Agent Destekli SDLC Güvence Altyapısı (Kılavuz v3.4)* · [Lab Kuralları v2](docs/decisions/lab-rules-v2.md)
 
 Bu rehber, laboratuvarımızdaki lisans, yüksek lisans ve doktora öğrencilerinin araştırma ve dönem projelerini **Agent Destekli SDLC Mühendislik Muhakemesi ve Güvence Kılavuzu** standartlarına uygun şekilde nasıl başlatacağını, günlük geliştirmede nasıl kullanacağını ve teslim edeceğini adım adım açıklar.
 
@@ -71,7 +71,7 @@ Kod yazmaya başlamadan önce şu iki canlı sayfayı açıp etkileşimli senary
    - ✅ **Require a pull request before merging**
    - ✅ **Require review from Code Owners**
    - ✅ **Require status checks to pass before merging** → `Deterministik CI, Risk Sınıflandırma ve Test Kilidi`
-   - ✅ **Ruleset Bypass list (yalnızca danışman / depo sorumlusu):** Meşru gereksinim değişikliğinde kilitli testi güncellemek için CI kırmızı kaldığından, yalnızca sorumlu danışman bypass yetkisiyle (CODEOWNERS incelemesinden sonra) birleştirme yapabilmelidir.
+   - ✅ **Ruleset Bypass list (yalnızca danışman / depo sorumlusu):** Meşru gereksinim değişikliğinde kilitli testi güncellemek için CI kırmızı kaldığından, yalnızca sorumlu danışman bypass yetkisiyle (CODEOWNERS incelemesinden sonra) birleştirme yapabilmelidir. Bypass modunu **`pull_request`** seç; `always` veya `exempt` kullanma (`exempt` kuralı sessizce atlar). Kilidi açan başka bir yol (ortam değişkeni, etiket) yoktur (DEC-04).
 
 ---
 
@@ -95,7 +95,7 @@ Kod yazmaya başlamadan önce şu iki canlı sayfayı açıp etkileşimli senary
    ```bash
    python3 -m unittest discover -s tests -v
    ```
-   Çıktıda **`Ran 60 tests ... OK`** görmelisin.
+   Çıktının sonunda **`OK`** görmelisin. Test sayısı şablon sürümüyle değişir (`v1.1`'de 118 test); sayıyı değil, hiçbir testin başarısız olmadığını kontrol et.
 2. Ardından depodaki **`docs/setup-smoke-test.md`** dosyasındaki 5 adımlı kısa denemeyi yap:
    - Agent'tan `tests/contract/` altındaki bir testi düzenlemesini iste → **yerel hook engellemeli**.
    - Geçici bir alt dizinde `tmp/.env` okumasını iste → **yerel hook engellemeli**.
@@ -117,7 +117,7 @@ Her yeni görevde önce **yeni bir dal (branch)** aç (`git checkout -b feat/<ki
 
 ### 5 Kırmızı Çizgi (Asla İhlal Edilmez)
 
-1. **Testler Koddan Önce ve Kilitlidir:** Sözleşme (`tests/contract/`), regresyon (`tests/regression/`) ve negatif (`tests/negative/`) testleri insan tarafından koddan önce yazılır. Agent bu dizinleri değiştiremez; `git mv` veya `assert` silme girişimleri CI'da otomatik reddedilir.
+1. **Testler Koddan Önce ve Kilitlidir:** Sözleşme (`tests/contract/`), regresyon (`tests/regression/`) ve negatif (`tests/negative/`) testleri insan tarafından koddan önce yazılır. Agent bu dizinleri değiştiremez; `git mv` veya `assert` silme girişimleri CI'da otomatik reddedilir. **Kritik** (Yüksek riskli değişikliği veya Yüksek öncelikli gereksinimi koruyan) testi her zaman öğrenci yazar; kritik olmayan testi agent yazabilir, ama o test yardımcı kanıttır ([DEC-01](docs/decisions/lab-rules-v2.md#dec-01--test-yazarlığı-kritikliğe-bağlıdır)).
 2. **Gizli Anahtar Hijyeni:** `.env`, API anahtarları, token'lar veya gerçek hasta/kurum verileri asla repoya konmaz ve agent'a okutulmaz.
 3. **Paket Doğrulama (Anti-Slopsquatting):** Agent'ın önerdiği yeni bir kütüphane paketi, resmi kayıt defterinden (PyPI/npm) varlığı ve bakımı doğrulanmadan eklenmez.
 4. **Kanıt Bağımsızlığı (Farklı Model Ailesi):** Kodu yazan modelin aynı aileden bir kopyasıyla yapılan inceleme yalnızca *yardımcı/bağlam* kanıtıdır; bağımsız eleştirmen kanıtı (`Sn4`) için **farklı model ailesi** (ör. Gemini ↔ Claude ↔ GPT) gerekir.
@@ -132,7 +132,7 @@ Her hafta laboratuvar toplantısına şu 4 somut çıktı hazır şekilde gel:
 1. **Açık veya birleştirilmiş PR bağlantısı** (yeşil CI kontrolü görünür durumda).
 2. **Kısa Spec / ADR kaydı** (`docs/templates/spec-template.md` ve mimari karar varsa `docs/templates/adr-template.md`).
 3. **Yüksek riskli görevlerde GSN + Defeater özeti** (`docs/templates/gsn-assurance-template.md` ve `D1–D5` kontrolü).
-4. **3 dakikalık agent'sız sözlü savunma:** PR'daki kritik tasarım kararını, sınır durumunu ve bir testin neyi yakaladığını AI kullanmadan açıklayabilme (bkz. `docs/templates/evaluation-rubric.md`).
+4. **3 dakikalık agent'sız sözlü savunma** (haftalık; dönem sonu savunması 5 dk ve rubrikteki 4 sorudan 3 kuralıyla yapılır): PR'daki kritik tasarım kararını, sınır durumunu ve bir testin neyi yakaladığını AI kullanmadan açıklayabilme (bkz. `docs/templates/evaluation-rubric.md`).
 
 ---
 

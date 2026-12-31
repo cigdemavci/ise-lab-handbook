@@ -2,7 +2,7 @@
 
 > 🇹🇷 **[Türkçe Sürüm (`README.md`)](README.md)** · 🇬🇧 **English (Active)**  
 > **Affiliation:** TOBB University of Economics and Technology (TOBB ETÜ) · Department of Computer Engineering  
-> **Infrastructure:** *Intelligent Software Engineering Infrastructure* & *Agent-Assisted SDLC Assurance Infrastructure (v2.9)*
+> **Infrastructure:** *Intelligent Software Engineering Infrastructure* & *Agent-Assisted SDLC Assurance Infrastructure (Guide v3.4)* · [Lab Rules v2](docs/decisions/lab-rules-v2.en.md)
 
 This handbook explains step by step how undergraduate, MSc, and PhD students in our lab bootstrap, use, and submit research and capstone projects under the **Agent-Assisted SDLC Engineering Judgment & Assurance Guide**.
 
@@ -70,7 +70,7 @@ Before writing code, open these two zero-install browser demonstrators:
    - ✅ **Require a pull request before merging**
    - ✅ **Require review from Code Owners**
    - ✅ **Require status checks to pass before merging** → `Deterministik CI, Risk Sınıflandırma ve Test Kilidi`
-   - ✅ **Ruleset Bypass list (advisor / lab maintainer only):** Because CI intentionally fails whenever a locked test changes, add only the lab advisor/maintainer to the Ruleset bypass list so legitimate spec-driven locked-test updates can be merged after CODEOWNERS review.
+   - ✅ **Ruleset Bypass list (advisor / lab maintainer only):** Because CI intentionally fails whenever a locked test changes, add only the lab advisor/maintainer to the Ruleset bypass list so legitimate spec-driven locked-test updates can be merged after CODEOWNERS review. Set the bypass mode to **`pull_request`**; do not use `always` or `exempt` (`exempt` skips the rule silently). There is no other way to unlock (no environment variable, no label) (DEC-04).
 
 ---
 
@@ -94,7 +94,7 @@ The template uses a **single-source `AGENTS.md`** design covering 5 major AI cod
    ```bash
    python3 -m unittest discover -s tests -v
    ```
-   You should see **`Ran 60 tests ... OK`**.
+   The output should end with **`OK`**. The test count changes with the template version (118 tests in `v1.1`); check that no test fails, not the count.
 2. Run the 5-step smoke check documented in **`docs/setup-smoke-test.md`**:
    - Ask your agent to edit a file in `tests/contract/` → **local hook must deny it**.
    - Ask your agent to read a temporary nested `tmp/.env` → **local hook must deny it**.
@@ -133,7 +133,7 @@ Bring these 4 concrete artifacts to every weekly lab meeting:
 1. **Open or merged PR link** with visible green CI status checks.
 2. **Brief Spec / ADR note** (`docs/templates/spec-template.md` and `docs/templates/adr-template.md` when architectural trade-offs are made).
 3. **GSN + Defeater summary for High-Risk PRs** (`docs/templates/gsn-assurance-template.md` with `D1–D5` verified).
-4. **3-minute agent-free verbal defense:** Explain the core design decision, an edge case, and what a key test prevents — without querying an LLM (see `docs/templates/evaluation-rubric.md`).
+4. **3-minute agent-free verbal defense** (weekly; the end-of-term defense is 5 minutes and uses the rubric's 3-of-4 rule): Explain the core design decision, an edge case, and what a key test prevents — without querying an LLM (see `docs/templates/evaluation-rubric.md`).
 
 ---
 
