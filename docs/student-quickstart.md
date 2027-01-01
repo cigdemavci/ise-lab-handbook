@@ -15,15 +15,19 @@
 git clone https://github.com/<kullanici-adin>/<proje-adin>.git
 cd <proje-adin>
 
-# 3) ZORUNLU: Tek komutla CI iş akışı, CODEOWNERS, köken hook'u ve 60 testi kur & doğrula:
+# 3) Önce devralınan workflow'u ve Actions ayarlarını kontrol et; bootstrap planını incele:
+./scripts/bootstrap.sh --owner "@cigdemavci @takim-lideri" --with-optional-workflows --dry-run
+# Eksik kurulum veya planlı mod/owner/hook değişimi için uygula:
 ./scripts/bootstrap.sh --owner "@cigdemavci @takim-lideri" --with-optional-workflows
 # (Alternatif olarak kontrol düzlemi ayrımı için: --mode reusable)
 
-# 4) İstediğin zaman 60 testi tek başına yeniden doğrula:
+# 4) Revision ve gerçek test sonucunu kaydet (sabit sayı yok):
+git rev-parse HEAD
+python3 --version
 python3 -m unittest discover -s tests -v
 ```
 
-> ⚠️ **GitHub'da Son 1 Dakika:** `Settings → Branches / Rulesets` → `main` için **Require PR**, **Require Code Owners**, **Require status check (`Deterministik CI, Risk Sınıflandırma ve Test Kilidi`)** aç ve **Bypass list** içine yalnızca danışmanını ekle.
+> **Kanonik kurulum:** [Template adoption guide](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adoption-guide.md). Kaynak şablon SHA, gerçek test sayısı/exit code ve smoke-test sonuçlarını kaydet. CODEOWNERS, Actions ve zorunlu kontrolleri danışmanla doğrula; korumalı dala PR ile gönder. Ajan bypass kullanmaz.
 
 ---
 
