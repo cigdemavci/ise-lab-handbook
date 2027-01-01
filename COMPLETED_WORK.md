@@ -1,6 +1,6 @@
 # Kapanan İşler — ise-lab-handbook
 
-**Tarih:** 24 Aralık 2026 (Europe/Istanbul) · **Açık işler ve gereksinim adayları:** [PRODUCT_BACKLOG.md](PRODUCT_BACKLOG.md)
+**Tarih:** 1 Ocak 2027 (Europe/Istanbul) · **Açık işler ve gereksinim adayları:** [PRODUCT_BACKLOG.md](PRODUCT_BACKLOG.md)
 
 **Baseline:** [c903235d58fb](https://github.com/cigdemavci/ise-lab-handbook/tree/c903235d58fbebfb4121f7f80fbb582f8c31ca0b)
 
@@ -10,7 +10,7 @@ Bu liste GitHub kapanış/merge kaydını ve ayrıca açıkça işaretlenen geç
 
 | İş | Tarih (Türkiye) | Gereksinim / kaynak ihtiyaç | Kapanış kanıtı |
 |---|---|---|---|
-| — | — | — | Birleştirilmiş PR kaydı bulunmadı. |
+| [PR #14 — product backlog ve gereksinim bağlantılı kapanış kayıtları](https://github.com/cigdemavci/ise-lab-handbook/pull/14) | 24 Aralık 2026 | Backlog ve kapanış izlenebilirliği | [Merge commit 140890d9ebab](https://github.com/cigdemavci/ise-lab-handbook/commit/140890d9ebab7f40db5ad14fd5e0d9362b1f06a4); kaynak PR statik belge kontrolleri bildiriyor; ürün testi/bağımsız kabul doğrulanmış değil. |
 
 ## Kapatılan issue kayıtları
 
