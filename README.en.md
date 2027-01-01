@@ -51,27 +51,7 @@ Before writing code, open these two zero-install browser demonstrators:
 
 ### Step 2 (3 min — MANDATORY!) — Activate Binding CI, CODEOWNERS & Branch Protection
 
-> ⚠️ **Critical Warning:** Due to GitHub workflow token restrictions, the template stores the workflow blueprint at `docs/ci/assurance-gates.yml`. **Until you complete the 3 sub-steps below, binding CI gates will NOT run and merge protection will NOT be enforced!**
-
-1. **Enable the CI workflow:**
-   ```bash
-   mkdir -p .github/workflows
-   cp docs/ci/assurance-gates.yml .github/workflows/assurance-gates.yml
-   ```
-2. **Update `.github/CODEOWNERS`:**
-   - Replace the default `@cigdemavci` entry with GitHub handles that have **write/admin access** to your new repository (e.g. `@cigdemavci @<team-lead>`).
-   - Invite your advisor under **Settings → Collaborators** if not already added; otherwise *Require review from Code Owners* cannot be enforced.
-3. **Push to `main` and turn on Branch Protection:**
-   ```bash
-   git add .github/workflows/assurance-gates.yml .github/CODEOWNERS
-   git commit -m "Enable binding CI assurance gates and update CODEOWNERS"
-   git push origin main
-   ```
-   Then in GitHub go to **Settings → Branches** (or **Rules → Rulesets**) for `main` and enable:
-   - ✅ **Require a pull request before merging**
-   - ✅ **Require review from Code Owners**
-   - ✅ **Require status checks to pass before merging** → `Deterministik CI, Risk Sınıflandırma ve Test Kilidi`
-   - ✅ **Ruleset Bypass list (advisor / lab maintainer only):** Because CI intentionally fails whenever a locked test changes, add only the lab advisor/maintainer to the Ruleset bypass list so legitimate spec-driven locked-test updates can be merged after CODEOWNERS review.
+The [canonical template adoption guide](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adoption-guide.md) governs installation for the selected template revision. A new **Use this template** project inherits the active workflow; verify its presence and Actions settings. For a missing workflow or deliberate mode change, use the guide's standalone/reusable bootstrap path (dry-run first). Configure CODEOWNERS and protection with an eligible advisor; verify the actual required checks and independent reviewer policy. A workflow file alone is not binding protection. Use a PR for already protected branches. Missing protection is a blocker, not permission to bypass.
 
 ---
 
@@ -95,7 +75,7 @@ The template uses a **single-source `AGENTS.md`** design covering 5 major AI cod
    ```bash
    python3 -m unittest discover -s tests -v
    ```
-   You should see **`Ran 60 tests ... OK`**.
+   Record source template SHA, project HEAD, Python version, actual nonzero test count, results and exit code; no fixed count is expected.
 2. Run the 5-step smoke check documented in **`docs/setup-smoke-test.md`**:
    - Ask your agent to edit a file in `tests/contract/` → **local hook must deny it**.
    - Ask your agent to read a temporary nested `tmp/.env` → **local hook must deny it**.
@@ -143,7 +123,7 @@ Bring these 4 concrete artifacts to every weekly lab meeting:
 - **Q: Requirements legitimately changed and I must update a locked contract test. What should I do?**  
   **A:** Do not let the agent edit it. Make the update manually in a focused PR referencing the updated Spec/ADR. CI will intentionally fail on the locked test change (label-based bypass is disabled); your `.github/CODEOWNERS` reviewer/advisor reviews the PR and merges it using the GitHub Ruleset **bypass** permission.
 - **Q: I opened a PR on GitHub, but CI never ran. Why?**  
-  **A:** Check Step 2: if `docs/ci/assurance-gates.yml` was not copied to `.github/workflows/assurance-gates.yml`, GitHub Actions has no workflow to trigger.
+  **A:** Check Step 2 and the canonical guide: inherited workflow presence, Actions enabled, PR event and actual required checks. Install only if missing or changing modes.
 - **Q: `jq` is not installed on my laptop. Will the Claude Code hook still work?**  
   **A:** Yes. `.claude/hooks/protect-tests.sh` automatically falls back to `python3` when `jq` is absent, and fails closed if neither is available.
 - **Q: I edited a low-risk file, yet CI classified the PR as `HIGH`. Why?**  
@@ -165,7 +145,7 @@ Send this message to new lab members via email, Slack, WhatsApp, or course sylla
 > - **Interactive Concept Demo (explore first):** https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/?lang=en
 > - **Project Template (`Use this template`):** https://github.com/cigdemavci/ise-project-template
 >
-> After creating your repo, make sure to activate `.github/workflows/assurance-gates.yml`, update `.github/CODEOWNERS`, and bring your `python3 -m unittest discover -s tests -v` output to our first meeting.
+> After creating your repo, undefined, update `.github/CODEOWNERS`, and bring your `python3 -m unittest discover -s tests -v` output to our first meeting.
 
 ---
 
