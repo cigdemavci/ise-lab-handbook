@@ -40,6 +40,8 @@ Kod yazmaya başlamadan önce şu iki canlı sayfayı açıp etkileşimli senary
 
 ### Adım 1 (2 dk) — Şablondan Kendi Proje Deponu Oluştur
 
+> **Birleştirmeden önce** [SPEC-001](https://github.com/cigdemavci/ise-project-template/blob/main/docs/specs/SPEC-001-assurance-gate-hardening.md) için standalone modda deterministik CI, risk düzeyine göre onay ve statik analiz birlikte gereklidir. [Örnek kural dosyası](https://github.com/cigdemavci/ise-project-template/blob/main/docs/ci/org-ruleset-main.json) yalnızca ilkini zorunlu kılıyor. Danışmanınla her üçünün de etkin kurallarda yer aldığını doğrula. Reusable modda adları gerçek PR üzerinden eşleştir. Eksik korumayı danışmanına bildir.
+
 1. [**ise-project-template → Use this template**](https://github.com/cigdemavci/ise-project-template/generate) bağlantısına tıkla.
 2. Proje adını ver (ör. `quantum-reliability-benchmark` veya `explainable-adr-engine`), görünürlüğü danışmanının belirttiği şekilde (*Private* veya *Public*) seç ve **Create repository** de.
 3. Deponu bilgisayarına klonla:

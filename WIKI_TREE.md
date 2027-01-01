@@ -15,9 +15,12 @@
 
 ## docs
 
-<details><summary>18 sayfa / pages</summary>
+Yayıma hazır eğitim kaynakları · Published learning resources
+
+<details><summary>19 sayfa / pages</summary>
 
 - [academic-contributions-educational-transformation.md](docs/academic-contributions-educational-transformation.md)
+- [ai-native-research-working-session.md](docs/ai-native-research-working-session.md)
 - [capability-based-agent-design-tutorial.en.md](docs/capability-based-agent-design-tutorial.en.md)
 - [capability-based-agent-design-tutorial.md](docs/capability-based-agent-design-tutorial.md)
 - [human-on-the-loop-tutorial.en.md](docs/human-on-the-loop-tutorial.en.md)

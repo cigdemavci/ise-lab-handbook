@@ -52,6 +52,8 @@
 
 ## Project template and assurance
 
+**Before merging**, check the [SPEC-001](https://github.com/cigdemavci/ise-project-template/blob/main/docs/specs/SPEC-001-assurance-gate-hardening.md) standalone targets with your advisor. Deterministic CI, risk-based approval and static analysis must all be required. The [sample ruleset](https://github.com/cigdemavci/ise-project-template/blob/main/docs/ci/org-ruleset-main.json) requires only the first. For reusable workflows, match the actual check names on a PR. Report missing protection to your advisor.
+
 - [Project template](https://github.com/cigdemavci/ise-project-template)
 - [Agent instructions](https://github.com/cigdemavci/ise-project-template/blob/main/AGENTS.md)
 - [Project adoption guide](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adoption-guide.md)
@@ -65,6 +67,9 @@
 
 ## Research protocols
 
+- Use the [research working session template](docs/ai-native-research-working-session.md) to record a hypothesis, evidence and reviewer.
+- Check the comparison groups and outcomes in the [Appendix H experiment protocol (Turkish)](https://github.com/cigdemavci/ise-project-template/blob/main/experiments/appendix_h/protocol.md).
+- Use the [guide to reading results](docs/lab-infrastructure.en.md) to distinguish a measurement from a claim that needs review.
 
 ## Live demonstrations
 
@@ -72,14 +77,10 @@
 
 ## Agentic pattern library
 
-- [Agentic Pattern Library — repository](https://github.com/cigdemavci/agentic-pattern-library)
-- [Pattern index (54 entries)](https://github.com/cigdemavci/agentic-pattern-library/blob/main/CATALOGUE.md)
-- [Assurance model L0–L4 (Turkish)](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/assurance-model.md)
-- [Human-on-the-loop workflow definition (Turkish)](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/process/human-on-the-loop.md)
-- [Autonomy policy `autonomy.json`](https://github.com/cigdemavci/agentic-pattern-library/blob/main/policy/autonomy.json)
-- [Roadmap (Turkish)](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/roadmap.md)
+- [Public visual catalogue of design, architecture and security patterns](docs/patterns/README.md)
 - [Human-on-the-Loop Workflow Tutorial (English)](docs/human-on-the-loop-tutorial.en.md) · [Turkish](docs/human-on-the-loop-tutorial.md)
 
+Implementation-specific policies and decision records require separate access. The public materials cover this learning path.
 
 # AI-native engineering knowledge base
 

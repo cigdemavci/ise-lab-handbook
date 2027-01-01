@@ -7,6 +7,8 @@
 
 ## 1. 5 Dakikada Proje Kurulumu (Kopyala–Yapıştır)
 
+> **Koruma hedefi** · [Üç kontrolü danışmanınla doğrula](../WIKI_TOC.md#4-proje-şablonu--agent-kuralları-politikalar-adr-ve-şablonlar). Tek bir zorunlu kontrol yetersizdir. Test sayısı kullandığın sürüme göre değişir.
+
 ```bash
 # 1) Önce tarayıcıda "Use this template" ile kendi deponu aç:
 #    https://github.com/cigdemavci/ise-project-template/generate
