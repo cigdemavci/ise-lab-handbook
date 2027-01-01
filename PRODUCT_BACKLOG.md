@@ -1,10 +1,10 @@
 # Product Backlog — ise-lab-handbook
 
-**Durum:** Gereksinim bağlantılı iş envanteri · **Tarih:** 24 Aralık 2026 (Europe/Istanbul)
+**Durum:** Gereksinim bağlantılı iş envanteri · **Tarih:** 1 Ocak 2027 (Europe/Istanbul)
 
 **Kaynak baseline:** [c903235d58fb](https://github.com/cigdemavci/ise-lab-handbook/tree/c903235d58fbebfb4121f7f80fbb582f8c31ca0b) · **Kapanan işler:** [COMPLETED_WORK.md](COMPLETED_WORK.md)
 
-GitHub issue/PR durumları bu derleme anındaki kayıttır. 8 açık issue, 5 açık PR; 0 kapalı issue, 0 birleştirilmiş ve 0 birleştirilmeden kapatılmış PR tarandı. `state=all`, `per_page=100` koleksiyonları son sayfaya kadar incelendi. Bir issue ve onu gerçekleştiren PR farklı izleme nesneleridir; satır sayıları bağımsız ürün özelliği sayısı değildir.
+GitHub issue/PR durumları 1 Ocak 2027 tarihli, bu düzeltme PR'ı açılmadan önceki API anlık görüntüsüdür: **9 açık issue, 10 açık PR (4 taslak, 6 inceleme), 0 kapalı issue, 1 birleştirilmiş PR (#14), 0 birleştirilmeden kapatılmış PR**. Issue ve PR koleksiyonları ayrı sorgulandı (limit 100; her koleksiyonda limitin altında sonuç). [Canlı issue listesi](https://github.com/cigdemavci/ise-lab-handbook/issues) · [Canlı PR listesi](https://github.com/cigdemavci/ise-lab-handbook/pulls). İlk 24 Aralık baseline'ı aşağıda korundu; yeni kayıtlar ayrı eklendi. Bu düzeltme PR'ı snapshot sonrasında açılır, canlı listeye dahildir. Bir issue ve onu gerçekleştiren PR farklı izleme nesneleridir; satır sayıları bağımsız ürün özelliği sayısı değildir.
 
 Kaynak önceliği ve atamalar kaynak kayıttan alınır; belirtilmeyenler atanmış/onaylanmış sayılmaz. Plan önceliği, efor, Major/Minor, kritiklik ve sıra bu güncellemede mevcut kapsama dayanarak atanmış ilk planlama değerleridir. Açık PR'lar inceleme işidir; ürünün teslim edildiğini göstermez. Bu belgeler canlı GitHub durumunun yerine geçen onay kaydı değildir.
 
@@ -39,6 +39,12 @@ Kaynak önceliği bulunan kayıtlarda bu değer korunur; **Plan önceliği** bu 
 | [PR #3 — Faz 1: W şablonu ve W11–W18 yeniden yazımı](https://github.com/cigdemavci/ise-lab-handbook/pull/3) | TASLAK PR | öncelik: P1 | Atanmamış | [BREQ-P003 (taslak)](PRODUCT_BACKLOG.md#breq-p003) | Kaynak işin kapsamı ve kabul/inceleme kanıtı tamamlanıp ilgili revision üzerinde kaydedilmeli. | 1.5–3 | P1 | Major | Orta | 11 — PR #2 sonrasında W şablonu ve W11–W18 taslağını öğrenme/kabul amaçları ve haftalar arası tutarlılık bakımından incele; sekiz bölüm baştan yazılmaz. |
 | [PR #5 — Git yönetişim politikası (SCM temel çizgisi, TR/EN)](https://github.com/cigdemavci/ise-lab-handbook/pull/5) | TASLAK PR | öncelik: P0 | @cigdemavci | [SCM-01–SCM-08 / önerilen yönetişim gereksinimleri](https://github.com/cigdemavci/ise-lab-handbook/blob/67ca5c84f29cdf478f5404a53c9bbdcec2e045ee/docs/git-governance-policy.md#L38) | Kaynak işin kapsamı ve kabul/inceleme kanıtı tamamlanıp ilgili revision üzerinde kaydedilmeli. | 0.5–1 | P0 | Major | Kritik | 07 — #4/#6 karar ve #9 teknik kanıtıyla TR/EN politika metninin kalan incelemesi tamamlanır; ortak efor #4 kapsamındadır. |
 | [PR #13 — docs: project-specific process tailoring](https://github.com/cigdemavci/ise-lab-handbook/pull/13) | TASLAK PR | Belirtilmemiş | Atanmamış | [BREQ-P013 (taslak)](PRODUCT_BACKLOG.md#breq-p013) | Kaynak işin kapsamı ve kabul/inceleme kanıtı tamamlanıp ilgili revision üzerinde kaydedilmeli. | 0.5–1 | P1 | Minor | Orta | 02 — El kitabı ve eğitim materyali kapsamına uygun süreç seçimleri, koşullu kapılar ve kanıt eksikleri belge üzerinde karşılaştırılır. |
+| [PR #15 — docs: tailor applicable standards and regulations](https://github.com/cigdemavci/ise-lab-handbook/pull/15) | AÇIK PR / inceleme | Belirtilmemiş | Atanmamış | [BREQ-P015 (taslak)](PRODUCT_BACKLOG.md#breq-p015) | PI/PA kapsamı ve yükümlülükleri incelemeli; belge otomatik uygunluk kanıtı değildir. | Tahmin bekliyor | Belirlenmedi | Belirlenmedi | Belirlenmedi | Önce kapsam/bağımlılık incelemesi; mevcut plan sırası korunur. |
+| [PR #16 — docs: task board and project execution plan](https://github.com/cigdemavci/ise-lab-handbook/pull/16) | AÇIK PR / inceleme | Belirtilmemiş | Atanmamış | [BREQ-P016 (taslak)](PRODUCT_BACKLOG.md#breq-p016) | Issue/PR, gereksinim ve durum bağlantıları incelenmeli; #12 ile kapsam örtüşmesi kontrol edilmeli. | Tahmin bekliyor | Belirlenmedi | Belirlenmedi | Belirlenmedi | Önce kapsam/bağımlılık incelemesi; mevcut plan sırası korunur. |
+| [PR #17 — docs: proje kalite modeli, özellikleri ve kısıtları](https://github.com/cigdemavci/ise-lab-handbook/pull/17) | AÇIK PR / inceleme | Belirtilmemiş | Atanmamış | [BREQ-P017 (taslak)](PRODUCT_BACKLOG.md#breq-p017) | QA/QC bağlantıları ve kanıt kapsamı incelenmeli; ölçülmemiş QC'ler açık kalmalı. | Tahmin bekliyor | Belirlenmedi | Belirlenmedi | Belirlenmedi | Önce kapsam/bağımlılık incelemesi; mevcut plan sırası korunur. |
+| [PR #18 — Lab Kuralları v2: karar kaydı, kalite modeli ve tutarlılık düzeltmeleri](https://github.com/cigdemavci/ise-lab-handbook/pull/18) | AÇIK PR / inceleme | Belirtilmemiş | Atanmamış | [BREQ-P018 (taslak)](PRODUCT_BACKLOG.md#breq-p018) | Bekleyen insan kararları ve bağımsız D4 incelemesi gerekir; TC-005 ile çakışan onboarding değişiklikleri uzlaştırılmalı. | Tahmin bekliyor | Belirlenmedi | Belirlenmedi | Belirlenmedi | Önce kapsam/bağımlılık incelemesi; mevcut plan sırası korunur. |
+| [PR #19 — test(video-tracking): add candidate AI-native tests AC01–AC10](https://github.com/cigdemavci/ise-lab-handbook/pull/19) | TASLAK PR | Belirtilmemiş | Atanmamış | [BREQ-P019 (taslak)](PRODUCT_BACKLOG.md#breq-p019) | Aday gereksinimler ve test yazarlığı bağımsız değerlendirilerek kabul edilmeli; bildirilen testler kaynak PR kanıtıdır. | Tahmin bekliyor | Belirlenmedi | Belirlenmedi | Belirlenmedi | Önce kapsam/bağımlılık incelemesi; mevcut plan sırası korunur. |
+| [Issue #20 — [TC][AF] Align onboarding CI activation and revision-aware smoke-test expectations](https://github.com/cigdemavci/ise-lab-handbook/issues/20) | AÇIK | Belirtilmemiş | Atanmamış | [BREQ-I020 (taslak)](PRODUCT_BACKLOG.md#breq-i020) | Aynı revision, TR/EN tutarlılığı, geçici proje smoke test ve gerçek test sayısı/sonuç kanıtı. | Tahmin bekliyor | Belirlenmedi | Belirlenmedi | Belirlenmedi | Önce kapsam/bağımlılık incelemesi; mevcut plan sırası korunur. |
 
 ## Efor sayımı ve bağımlılık notları
 
@@ -55,10 +61,11 @@ Kapsam örtüşmeleri ve dış proje bağımlılıkları nedeniyle satırlar kö
 | Tarih | Değişiklik | Dayanak / sınır |
 | --- | --- | --- |
 | 24 Aralık 2026 | 13 açık işe kalan efor aralığı, plan önceliği, Major/Minor, kritiklik ve gerekçeli sıra eklendi; Öncelik sütunu Kaynak önceliği olarak adlandırıldı. | Kullanıcının planlama güncellemesi talebi ve mevcut iş/kabul kapsamı. Kaynak kimlik, durum, atama, bağlantı ve gereksinim/kabul metinleri korundu; gereksinim veya merge onayı verilmedi. |
+| 1 Ocak 2027 | TC-006: API envanteriyle uzlaştırıldı; #15–19 ve #20 eklendi, #14 merge kaydı COMPLETED_WORK'a işlendi. | Yeni kayıtların efor/plan önceliği tahmini yapılmadı. Snapshot öncesi 9 issue + 10 PR; kaynak kayıtlar canlıdır. |
 
 ## Kaynak ve güncelleme kuralı
 
-- İşlerin kanonik durumu GitHub issue/PR kayıtlarıdır. Yeni iş, durum değişikliği veya merge sonrasında ilgili satır ve gereksinim bağlantısı aynı dokümantasyon değişikliğinde güncellenmelidir.
+- İşlerin kanonik durumu GitHub issue/PR kayıtlarıdır. Her haftalık durum raporunda issue ve PR koleksiyonlarını ayrı sorgulayarak tarihli snapshot yenile; kapanmış PR için merged_at/merge SHA doğrula, kaynak sayıları ve satır kimliklerini karşılaştır. Yeni PR açıldıktan sonra snapshot'ın canlı durumdan ayrılabileceğini belirt. Planlanan, incelemede, merged, tested ve accepted farklı kanıt durumlarıdır; test ve kabul bilinmiyorsa açıkça belirtilir. Yeni iş, durum değişikliği veya merge sonrasında ilgili satır ve gereksinim bağlantısı aynı dokümantasyon değişikliğinde güncellenmelidir.
 - Kapanış kaydına issue sonucu, birleşen PR/commit, tarih ve kabul/kanıt bağlantısı birlikte yazılır. `not_planned`, duplicate veya birleştirilmeden kapatma, tamamlanmış ürün teslimi olarak sayılmaz.
 - Kod veya eski test çıktısının bulunması tek başına gereksinim kabulü sayılmaz. Bu görevde üretim kodu/test değişikliği veya yeni test çalıştırması yapılmadı.
 - [Proje kapsamı / README.md](https://github.com/cigdemavci/ise-lab-handbook/blob/c903235d58fbebfb4121f7f80fbb582f8c31ca0b/README.md)
@@ -122,3 +129,45 @@ Aşağıdaki `BREQ-*` kimlikleri bu belge için oluşturulan **izleme adaylarıd
 - **Kaynak:** [PR #1](https://github.com/cigdemavci/ise-lab-handbook/pull/1)
 - **Durum:** Taslak/onaysız; kaynak iş kapsamından türetilmiştir.
 - **Kabul/karar:** Kaynak işin kapsamı ve kabul/inceleme kanıtı tamamlanıp ilgili revision üzerinde kaydedilmeli.
+
+### BREQ-P015
+
+- **İhtiyaç:** Standart ve mevzuat uygulanabilirlik kaydı.
+- **Kaynak:** [PR #15](https://github.com/cigdemavci/ise-lab-handbook/pull/15)
+- **Durum:** Taslak/onaysız; kaynak sözleşme değildir.
+- **Kabul/karar:** PI/PA kapsamı ve yükümlülükleri incelemeli; belge otomatik uygunluk kanıtı değildir.
+
+### BREQ-P016
+
+- **İhtiyaç:** Günlük görev panosu ve proje yürütme planı.
+- **Kaynak:** [PR #16](https://github.com/cigdemavci/ise-lab-handbook/pull/16)
+- **Durum:** Taslak/onaysız; kaynak sözleşme değildir.
+- **Kabul/karar:** Issue/PR, gereksinim ve durum bağlantıları incelenmeli; #12 ile kapsam örtüşmesi kontrol edilmeli.
+
+### BREQ-P017
+
+- **İhtiyaç:** Ölçülebilir kalite modeli ve kısıtlar.
+- **Kaynak:** [PR #17](https://github.com/cigdemavci/ise-lab-handbook/pull/17)
+- **Durum:** Taslak/onaysız; kaynak sözleşme değildir.
+- **Kabul/karar:** QA/QC bağlantıları ve kanıt kapsamı incelenmeli; ölçülmemiş QC'ler açık kalmalı.
+
+### BREQ-P018
+
+- **İhtiyaç:** Lab Kuralları v2 ve tutarlılık düzeltmeleri.
+- **Kaynak:** [PR #18](https://github.com/cigdemavci/ise-lab-handbook/pull/18)
+- **Durum:** Taslak/onaysız; kaynak sözleşme değildir.
+- **Kabul/karar:** Bekleyen insan kararları ve bağımsız D4 incelemesi gerekir; TC-005 ile çakışan onboarding değişiklikleri uzlaştırılmalı.
+
+### BREQ-P019
+
+- **İhtiyaç:** Video tracking AC01–AC10 aday testleri.
+- **Kaynak:** [PR #19](https://github.com/cigdemavci/ise-lab-handbook/pull/19)
+- **Durum:** Taslak/onaysız; kaynak sözleşme değildir.
+- **Kabul/karar:** Aday gereksinimler ve test yazarlığı bağımsız değerlendirilerek kabul edilmeli; bildirilen testler kaynak PR kanıtıdır.
+
+### BREQ-I020
+
+- **İhtiyaç:** TC-005 onboarding ve revision bazlı smoke-test tutarlılığı.
+- **Kaynak:** [Issue #20](https://github.com/cigdemavci/ise-lab-handbook/issues/20)
+- **Durum:** Taslak/onaysız; kaynak sözleşme değildir.
+- **Kabul/karar:** Aynı revision, TR/EN tutarlılığı, geçici proje smoke test ve gerçek test sayısı/sonuç kanıtı.
