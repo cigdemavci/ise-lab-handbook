@@ -16,6 +16,7 @@
 - [From Education to Industry — Software Engineering, AI-Native SDLC and Assurance Guidance (English)](docs/industry-guidance.en.md) · [Turkish](docs/industry-guidance.md)
 
 - [Student Handbook (English)](README.en.md)
+- [Lab infrastructure and how to read research results](docs/lab-infrastructure.en.md) · [Türkçe](docs/lab-infrastructure.md)
 - [Student quick-start card (Turkish)](docs/student-quickstart.md)
 - [Video Tracking Workshop (English)](labs/video-tracking-workshop.en.md)
 - [Agent-Assisted SDLC v3.4 — assigned workshop readings (English)](docs/video-tracking-sdlc-readings.en.md)

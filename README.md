@@ -14,7 +14,8 @@ Bu rehber, laboratuvarımızdaki lisans, yüksek lisans ve doktora öğrencileri
 
 | Bileşen | Ne İşe Yarar? | Erişim Linki |
 | :--- | :--- | :--- |
-| **Wiki & Tüm `.md` İçindekiler Dizini** | 6 açık repodaki Markdown belgelerine tek tıkla erişim ve role göre okuma yolu | [**Master Wiki TOC (`WIKI_TOC.md`)**](WIKI_TOC.md) |
+| **Wiki & Tüm `.md` İçindekiler Dizini** | Açık depolardaki Markdown belgeleri ve role göre okuma yolu | [**Master Wiki TOC (`WIKI_TOC.md`)**](WIKI_TOC.md) |
+| **Laboratuvar altyapısı** | Deney kapsamını kontrol et, panel önerisini yorumla ve incelemeye hazırlan | [Öğrenci kılavuzu](docs/lab-infrastructure.md) · [English](docs/lab-infrastructure.en.md) |
 | **Görsel Mimari, UML Diyagramları & İş Akışları** | Ekosistem bağımlılıkları, süreç akışı, Sequence, State ve Class UML diyagramları (GitHub'da doğrudan çizilir, sunuma hazır) | [UML & Mimari Görselleştirme](docs/visual-architecture-uml.md) |
 | **Tek Sayfalık Öğrenci Hızlı Başlangıç Kartı** | 5 dakikalık kurulum, karar ağacı, günlük 6 komut ve PR öncesi 60 sn kontrol listesi | [Hızlı Başlangıç Kılavuzu](docs/student-quickstart.md) |
 | **5 Haftalık Uygulamalı Lab Paketi** | Kılavuz Bölüm 1–5 alıştırmalarından hazır ödev/lab modülleri (*Prompt Injection, Test Kilidi, Anlama Borcu, `pass^5` Eval, Agent'sız Debug*) | [Lab Paketini Aç (`labs/`)](labs/README.md) |

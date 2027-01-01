@@ -15,7 +15,7 @@
 
 ## docs
 
-<details><summary>16 sayfa / pages</summary>
+<details><summary>18 sayfa / pages</summary>
 
 - [academic-contributions-educational-transformation.md](docs/academic-contributions-educational-transformation.md)
 - [capability-based-agent-design-tutorial.en.md](docs/capability-based-agent-design-tutorial.en.md)
@@ -24,6 +24,8 @@
 - [human-on-the-loop-tutorial.md](docs/human-on-the-loop-tutorial.md)
 - [industry-guidance.en.md](docs/industry-guidance.en.md)
 - [industry-guidance.md](docs/industry-guidance.md)
+- [lab-infrastructure.en.md](docs/lab-infrastructure.en.md)
+- [lab-infrastructure.md](docs/lab-infrastructure.md)
 - [multi-agent-sdlc-case-study.en.md](docs/multi-agent-sdlc-case-study.en.md)
 - [multi-agent-sdlc-case-study.md](docs/multi-agent-sdlc-case-study.md)
 - [portable-agent-skills-tutorial.en.md](docs/portable-agent-skills-tutorial.en.md)

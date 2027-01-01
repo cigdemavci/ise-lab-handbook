@@ -15,6 +15,7 @@ This handbook explains step by step how undergraduate, MSc, and PhD students in 
 | Component | Purpose | Direct Links |
 | :--- | :--- | :--- |
 | **Master Wiki & All `.md` Table of Contents** | Lab documents and role-based reading paths | [English table of contents](WIKI_TOC.en.md) · [Turkish master index](WIKI_TOC.md) |
+| **Lab infrastructure** | Check experiment coverage, interpret dashboard recommendations and prepare for review | [Student guide](docs/lab-infrastructure.en.md) · [Türkçe](docs/lab-infrastructure.md) |
 | **Visual Architecture, UML Diagrams & Workflows** | Ecosystem dependency graph, end-to-end Activity, Sequence, State, and Class UML diagrams (rendered natively on GitHub) | [UML & Visual Architecture](docs/visual-architecture-uml.md) |
 | **1-Page Student Quick-Start Card** | 5-minute copy-paste setup, decision table, 6 daily commands, and 60-sec pre-PR checklist | [Quick-Start Cheat Sheet](docs/student-quickstart.md) |
 | **5-Week Hands-On Lab Pack** | Ready-to-run assignments from Sections 1–5 (*Prompt Injection, Test Lock, Comprehension Debt, `pass^5` Eval, Agent-Free Debug*) | [Open Lab Pack (`labs/`)](labs/README.md) |

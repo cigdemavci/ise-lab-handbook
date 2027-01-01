@@ -4,7 +4,7 @@
 
 
 > **TOBB Ekonomi ve Teknoloji Üniversitesi** · Bilgisayar Mühendisliği Bölümü  
-> **Kapsam:** `github.com/cigdemavci` altındaki **7 açık depoda yer alan Markdown (`.md`) belgeleri** tek dizinde.
+> **Kapsam:** `github.com/cigdemavci` altındaki açık laboratuvar depolarındaki Markdown belgeleri ve role göre okuma yolları.
 > **Hızlı Gezinme:** [Role Göre Okuma Yolu](#role-göre-okuma-yolu) · [1. Başlangıç & Mimari](#1-başlangıç-mimari-ve-profil-belgeleri) · [2. 5 Haftalık Lablar](#2-5-haftalık-uygulamalı-lab-paketi) · [3. Rubrikler](#3-değerlendirme-ve-yetkinlik-rubrikleri) · [4. Şablon, Kurallar & Politikalar](#4-proje-şablonu--agent-kuralları-politikalar-adr-ve-şablonlar) · [5. Araştırma & Deneyler](#5-araştırma-ve-ampirik-deney-belgeleri) · [6. Canlı Demonstratörler](#6-canlı-web-demonstratör-dokümantasyonları) · [7. Agentic Pattern Library](#7-agentic-pattern-library--örüntü-kataloğu-ve-güvence)
 
 ---
@@ -50,6 +50,7 @@ flowchart LR
 | [**`WIKI_TOC.md`**](WIKI_TOC.md) | `ise-lab-handbook` | TR | Bu ana Wiki içindekiler dizini |
 | [**`README.md`**](README.md) | `ise-lab-handbook` | TR | Öğrenci başlangıç rehberi, 20 dk kurulum, 5 AI aracı, günlük PR kuralları ve danışman paylaşım şablonu |
 | [**`README.en.md`**](README.en.md) | `ise-lab-handbook` | EN | Student onboarding & usage handbook (full English mirror) |
+| [**Laboratuvar altyapısı ve araştırma sonuçlarını okuma**](docs/lab-infrastructure.md) · [English](docs/lab-infrastructure.en.md) | `ise-lab-handbook` | TR / EN | Pilot projelerde deney kapsamı, panel önerileri ve araştırmacı incelemesi |
 | [**`docs/student-quickstart.md`**](docs/student-quickstart.md) | `ise-lab-handbook` | TR | Tek sayfalık öğrenci hızlı başlangıç kartı (5 dk kurulum, karar ağacı, günlük 6 komut, 60 sn kontrol listesi) |
 | [**`docs/visual-architecture-uml.md`**](docs/visual-architecture-uml.md) | `ise-lab-handbook` | TR | 5 UML diyagramı (Component, Activity, Sequence, State, Class) ve kritik bağımlılık matrisi |
 | [Video tracker ve ajan destekli geliştirme sisteminin yazılım mimarileri](docs/video-tracker-system-architectures.md) | `ise-lab-handbook` | TR / [EN](docs/video-tracker-system-architectures.en.md) | Tracker ve ajantik geliştirme sistemi için UML bileşen diyagramları ve örüntü eşlemeleri |
