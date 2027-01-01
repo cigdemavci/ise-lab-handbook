@@ -52,27 +52,7 @@ Kod yazmaya başlamadan önce şu iki canlı sayfayı açıp etkileşimli senary
 
 ### Adım 2 (3 dk — ZORUNLU!) — Bağlayıcı CI, CODEOWNERS ve Dal Korumasını Aktifleştir
 
-> ⚠️ **Kritik Uyarı:** GitHub güvenlik politikası gereği şablon reposundaki iş akışı `docs/ci/assurance-gates.yml` altında bekler. Aşağıdaki 3 alt adım yapılmadan **bağlayıcı CI kapısı çalışmaz ve PR kilidi devreye girmez!**
-
-1. **CI iş akışını etkinleştir:**
-   ```bash
-   mkdir -p .github/workflows
-   cp docs/ci/assurance-gates.yml .github/workflows/assurance-gates.yml
-   ```
-2. **`.github/CODEOWNERS` dosyasını güncelle:**
-   - Varsayılan `@cigdemavci` satırını, bu repoda **yazma/yönetici yetkisine sahip** danışman ve sorumlu GitHub kullanıcı ad(lar)ıyla güncelle (ör. `@cigdemavci @<takim-lideri>`).
-   - Eğer danışman repoya henüz davet edilmediyse **Settings → Collaborators** bölümünden ekle; aksi halde *Code Owners incelemesi* kuralı işlemez.
-3. **Değişikliği `main` dalına gönder ve Branch Protection aç:**
-   ```bash
-   git add .github/workflows/assurance-gates.yml .github/CODEOWNERS
-   git commit -m "Enable binding CI assurance gates and update CODEOWNERS"
-   git push origin main
-   ```
-   Ardından GitHub'da **Settings → Branches** (veya **Rules → Rulesets**) altında `main` dalı için şu kuralları aç:
-   - ✅ **Require a pull request before merging**
-   - ✅ **Require review from Code Owners**
-   - ✅ **Require status checks to pass before merging** → `Deterministik CI, Risk Sınıflandırma ve Test Kilidi`
-   - ✅ **Ruleset Bypass list (yalnızca danışman / depo sorumlusu):** Meşru gereksinim değişikliğinde kilitli testi güncellemek için CI kırmızı kaldığından, yalnızca sorumlu danışman bypass yetkisiyle (CODEOWNERS incelemesinden sonra) birleştirme yapabilmelidir.
+Seçilen şablon revision'ı için [kanonik kurulum kılavuzu](https://github.com/cigdemavci/ise-project-template/blob/main/docs/adoption-guide.md) esas alınır. Yeni **Use this template** projesi aktif workflow dosyasını devralır; dosya varlığını ve Actions ayarlarını kontrol et. Workflow eksikse veya bilinçli mod değişimi gerekiyorsa kılavuzdaki standalone/reusable bootstrap yolunu kullan (önce dry-run). CODEOWNERS ve dal korumasını yetkili danışmanla yapılandır; gerçek zorunlu kontrolleri ve bağımsız reviewer politikasını doğrula. Dosyanın varlığı tek başına bağlayıcı koruma değildir. Korumalı dallarda PR kullan; eksik koruma bypass gerekçesi değildir.
 
 ---
 
@@ -96,7 +76,7 @@ Kod yazmaya başlamadan önce şu iki canlı sayfayı açıp etkileşimli senary
    ```bash
    python3 -m unittest discover -s tests -v
    ```
-   Çıktıda **`Ran 60 tests ... OK`** görmelisin.
+   Kaynak şablon SHA, proje HEAD, Python sürümü, gerçek (sıfırdan büyük) test sayısı, sonuç ve çıkış kodunu kaydet; sabit test sayısı beklenmez.
 2. Ardından depodaki **`docs/setup-smoke-test.md`** dosyasındaki 5 adımlı kısa denemeyi yap:
    - Agent'tan `tests/contract/` altındaki bir testi düzenlemesini iste → **yerel hook engellemeli**.
    - Geçici bir alt dizinde `tmp/.env` okumasını iste → **yerel hook engellemeli**.
@@ -142,7 +122,7 @@ Her hafta laboratuvar toplantısına şu 4 somut çıktı hazır şekilde gel:
 - **S: Kilitli bir sözleşme testini gerçekten güncellemem gerekiyor (gereksinim değişti). Ne yapmalıyım?**  
   **C:** Agent'a dokundurtma. Değişikliği kendin ayrı ve gerekçeli bir PR ile aç, PR açıklamasında ilgili Spec/ADR referansını ver. Kilitli test değiştiği için CI bilerek kırmızıya düşer (etiketle kilit açma kapalıdır); `.github/CODEOWNERS` sorumlusu/danışman değişikliği inceleyip GitHub Ruleset **bypass** yetkisiyle birleştirir.
 - **S: GitHub'da PR açtım ama CI çalışmadı, neden?**  
-  **C:** Adım 2'yi kontrol et: `docs/ci/assurance-gates.yml` dosyası `.github/workflows/assurance-gates.yml` olarak kopyalanmadıysa GitHub Actions tetiklenmez.
+  **C:** Adım 2 ve kanonik kılavuz: devralınan workflow dosyası, Actions etkinliği, PR olayı ve gerçek zorunlu kontrolleri kontrol et. Yalnız eksik dosya veya mod değişiminde kurulum yap.
 - **S: Bilgisayarımda `jq` kurulu değil, Claude Code hook'u çalışır mı?**  
   **C:** Evet. `.claude/hooks/protect-tests.sh` `jq` yoksa otomatik olarak `python3` ile çalışır.
 - **S: Düşük riskli bir dosyayı düzenledim ama CI riski `HIGH` çıkardı, neden?**  
@@ -164,7 +144,7 @@ Laboratuvara yeni katılan öğrencilere (e-posta, Slack, WhatsApp veya ders izl
 > - **Canlı Kavram Demosu (önce bunu izle):** https://cigdemavci.github.io/agent-sdlc-assurance-demonstrator/
 > - **Proje Şablonu (`Use this template`):** https://github.com/cigdemavci/ise-project-template
 >
-> Deponu açtıktan sonra `.github/workflows/assurance-gates.yml` dosyasını aktifleştirip `.github/CODEOWNERS` güncellemesini yapmayı ve ilk toplantıya `python3 -m unittest discover -s tests -v` çıktısıyla gelmeyi unutma.
+> Deponu açtıktan sonra devralınan `.github/workflows/assurance-gates.yml` ve Actions ayarlarını doğrulayıp `.github/CODEOWNERS` güncellemesini yapmayı ve ilk toplantıya `python3 -m unittest discover -s tests -v` çıktısıyla gelmeyi unutma.
 
 ---
 
