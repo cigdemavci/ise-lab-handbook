@@ -1,0 +1,32 @@
+{
+  "required": [
+    "README.md",
+    "WIKI_TREE.md",
+    "WIKI_TOC.md",
+    "WIKI_TOC.en.md",
+    "README.en.md",
+    "docs/student-quickstart.md"
+  ],
+  "docs": [
+    "README.md",
+    "WIKI_TREE.md",
+    "WIKI_TOC.md",
+    "WIKI_TOC.en.md",
+    "README.en.md",
+    "docs/student-quickstart.md"
+  ],
+  "pairs": [
+    [
+      "README.md",
+      "README.en.md"
+    ],
+    [
+      "WIKI_TOC.md",
+      "WIKI_TOC.en.md"
+    ],
+    [
+      "docs/lab-infrastructure.md",
+      "docs/lab-infrastructure.en.md"
+    ]
+  ]
+}

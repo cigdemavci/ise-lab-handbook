@@ -39,6 +39,8 @@ Before writing code, open these two zero-install browser demonstrators:
 
 ### Step 1 (2 min) — Create Your Project Repo from the Template
 
+> **Before merging**, check the [SPEC-001](https://github.com/cigdemavci/ise-project-template/blob/main/docs/specs/SPEC-001-assurance-gate-hardening.md) standalone targets with your advisor. Deterministic CI, risk-based approval and static analysis must all be required. The [sample ruleset](https://github.com/cigdemavci/ise-project-template/blob/main/docs/ci/org-ruleset-main.json) requires only the first. For reusable workflows, match the actual check names on a PR. Report missing protection to your advisor.
+
 1. Open [**ise-project-template → Use this template**](https://github.com/cigdemavci/ise-project-template/generate).
 2. Name your repository (e.g. `quantum-reliability-benchmark` or `explainable-adr-engine`), pick visibility (*Private* or *Public*) per your advisor's instruction, and click **Create repository**.
 3. Clone locally:

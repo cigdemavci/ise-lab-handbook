@@ -36,7 +36,7 @@ flowchart LR
 | **Laboratuvara yeni katılan öğrenci** | 1. [Tek Sayfalık Hızlı Başlangıç](docs/student-quickstart.md) → 2. [Tam Başlangıç Rehberi](README.md) → 3. [UML Mimari & İş Akışları](docs/visual-architecture-uml.md) |
 | **Ders / Lab ödevi yapan öğrenci** | 1. [5 Haftalık Lab Dizini](labs/README.md) → 2. İlgili haftanın labı (`labs/lab-01..05`) → 3. [Bölüm 8 Yetkinlik Rubriği](rubric/competency-rubric-tr.md) |
 | **PR açan / proje geliştiren öğrenci** | 1. [`AGENTS.md`](https://github.com/cigdemavci/ise-project-template/blob/main/AGENTS.md) → 2. [PR Şablonu](https://github.com/cigdemavci/ise-project-template/blob/main/.github/PULL_REQUEST_TEMPLATE.md) → 3. [Spec / ADR / GSN Şablonları](#4-proje-şablonu--agent-kuralları-politikalar-adr-ve-şablonlar) |
-| **Agent iş akışı kuran / proje sorumlusu** | 1. [Human-on-the-Loop Tutorial](docs/human-on-the-loop-tutorial.md) → 2. [HOTL İş Akışı Tanımı](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/process/human-on-the-loop.md) → 3. [Otonomi Politikası `autonomy.json`](https://github.com/cigdemavci/agentic-pattern-library/blob/main/policy/autonomy.json) |
+| **Agent iş akışı kuran / proje sorumlusu** | 1. [İnsan gözetimi](docs/human-on-the-loop-tutorial.md) → 2. [Açık örüntü kataloğu](docs/patterns/README.md) → 3. [Araç şeması ve sürüm sabitleme](docs/patterns/SP-09.md) |
 | **Uluslararası işbirlikçi / hakem (EN)** | 1. [English Profile](https://github.com/cigdemavci/cigdemavci/blob/main/README.en.md) → 2. [English Handbook](README.en.md) → 3. [English Competency Rubric](rubric/competency-rubric-en.md) |
 
 ---
@@ -110,6 +110,8 @@ flowchart LR
 
 ## 4. Proje Şablonu — Agent Kuralları, Politikalar, ADR ve Şablonlar
 
+**Birleştirmeden önce** [SPEC-001](https://github.com/cigdemavci/ise-project-template/blob/main/docs/specs/SPEC-001-assurance-gate-hardening.md) için standalone modda deterministik CI, risk düzeyine göre onay ve statik analiz birlikte gereklidir. [Örnek kural dosyası](https://github.com/cigdemavci/ise-project-template/blob/main/docs/ci/org-ruleset-main.json) yalnızca ilkini zorunlu kılıyor. Danışmanınla her üçünün de etkin kurallarda yer aldığını doğrula. Reusable modda adları gerçek PR üzerinden eşleştir. Eksik korumayı danışmanına bildir.
+
 | Belge | Repo | Koruma | Açıklama |
 | :--- | :--- | :---: | :--- |
 | [**`README.md`**](https://github.com/cigdemavci/ise-project-template/blob/main/README.md) | `ise-project-template` | — | Şablon deposu ana dokümantasyonu, zorunlu ilk 2 adım, Ruleset bypass ve komut referansı |
@@ -129,6 +131,14 @@ flowchart LR
 
 ---
 
+## 5. Araştırma ve Ampirik Deney Belgeleri
+
+- [Araştırma oturumu şablonu (EN)](docs/ai-native-research-working-session.md) ile hipotezi, beklenen kanıtı ve inceleme sorumlusunu belirleyin.
+- [Ek H deney protokolünde](https://github.com/cigdemavci/ise-project-template/blob/main/experiments/appendix_h/protocol.md) karşılaştırma gruplarını ve başarı ölçütlerini inceleyin.
+- [Araştırma sonuçlarını okuma rehberi](docs/lab-infrastructure.md) ile ölçümü, yorumu ve doğrulanması gereken iddiayı ayırın.
+
+---
+
 ## 6. Canlı Web Demonstratör Dokümantasyonları
 
 | Belge | Repo | Canlı Web Sayfası | Açıklama |
@@ -139,20 +149,14 @@ flowchart LR
 
 ## 7. Agentic Pattern Library — Örüntü Kataloğu ve Güvence
 
-| Belge | Repo | Kapsam | Açıklama |
-| :--- | :--- | :---: | :--- |
-| [**`README.md`**](https://github.com/cigdemavci/agentic-pattern-library/blob/main/README.md) | `agentic-pattern-library` | — | Katalog v1.2'nin (54 örüntü: 29 DP, 16 AP, 9 SP) makinece okunur, doğrulanabilir kütüphane hali; klasör yapısı ve katkı kuralları |
-| [**`CATALOGUE.md`**](https://github.com/cigdemavci/agentic-pattern-library/blob/main/CATALOGUE.md) | `agentic-pattern-library` | Üretilir | Tüm örüntülerin dizini ve güvence seviyesi dağılımı |
-| [**`docs/assurance-model.md`**](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/assurance-model.md) | `agentic-pattern-library` | L0–L4 | Kanıta bağlı güvence seviyeleri, yükümlülük ve karar (verdict) kayıtları |
-| [**`docs/process/human-on-the-loop.md`**](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/process/human-on-the-loop.md) | `agentic-pattern-library` | Süreç | Human-on-the-loop iş akışı: roller, A/B/C sınıfları, yaşam döngüsü, izleme, tetikleyiciler (T1–T6) |
-| [**`policy/autonomy.json`**](https://github.com/cigdemavci/agentic-pattern-library/blob/main/policy/autonomy.json) | `agentic-pattern-library` | Politika · C | Otonomi politikasının makinece okunur hali (sınıflar, yollar, bütçe, tetikleyiciler) |
-| [**`docs/roadmap.md`**](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/roadmap.md) | `agentic-pattern-library` | Yol haritası | Çalıştırılabilir örüntüler: harness, referans uygulamalar, kompozisyonlar ve L4 kararları |
-| [**`docs/adr/ADR-0001-library-structure.md`**](https://github.com/cigdemavci/agentic-pattern-library/blob/main/docs/adr/ADR-0001-library-structure.md) | `agentic-pattern-library` | ADR | JSON tek kaynak + üretilmiş Markdown ve kanıta bağlı seviye kararı |
-| [**Human-on-the-Loop Tutorial**](docs/human-on-the-loop-tutorial.md) · [English](docs/human-on-the-loop-tutorial.en.md) | `ise-lab-handbook` | Tutorial | Bu iş akışının adım adım anlatımı ve sınıflandırma alıştırması |
+- [Açık örüntü kataloğu](docs/patterns/README.md) tasarım, mimari ve güvenlik örüntülerini diyagramlarla açıklar.
+- [İnsan gözetimi rehberi](docs/human-on-the-loop-tutorial.md) · [English](docs/human-on-the-loop-tutorial.en.md)
+
+Uygulamaya özgü politika ve karar kayıtları için ayrıca erişim gerekir. Bu eğitim yolunu açık kaynaklarla tamamlayabilirsiniz.
 
 ---
 
-*Son güncelleme: 2026-12-08 · Yeni bir `.md` belgesi eklendiğinde bu `WIKI_TOC.md` dizinine ilgili kategori altından eklenmesi önerilir.*
+*Son güncelleme: 2027-01-01 · Yeni bir `.md` belgesi eklendiğinde bu `WIKI_TOC.md` dizinine ilgili kategori altından eklenmesi önerilir.*
 
 
 # AI-native mühendislik bilgi tabanı
